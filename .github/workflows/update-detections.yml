@@ -23,6 +23,7 @@ env:
     defense-impairment|MITRE ATT&CK Detection Rules - Defense Impairment.csv
     credential-access|MITRE ATT&CK Detection Rules - Credential Access.csv
     discovery|MITRE ATT&CK Detection Rules - Discovery.csv
+    lateral-movement|MITRE ATT&CK Detection Rules - Lateral Movement.csv
 
 concurrency:
   group: update-detections
