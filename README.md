@@ -8,6 +8,7 @@ One CSV per ATT&CK tactic lists the public detection rules that cover it:
 | Initial Access (TA0001) | `MITRE ATT&CK Detection Rules - Initial Access.csv` | [coverage/initial-access.md](coverage/initial-access.md) |
 | Execution (TA0002) | `MITRE ATT&CK Detection Rules - Execution.csv` | [coverage/execution.md](coverage/execution.md) |
 | Persistence (TA0003) | `MITRE ATT&CK Detection Rules - Persistence.csv` | [coverage/persistence.md](coverage/persistence.md) |
+| Privilege Escalation (TA0004) | `MITRE ATT&CK Detection Rules - Privilege Escalation.csv` | [coverage/privilege-escalation.md](coverage/privilege-escalation.md) |
 
 They are refreshed automatically every Monday and Thursday at 06:00 Swedish time by a
 GitHub Action. To add a tactic, add a `<tactic>|<CSV file>` line to `TACTICS` in
