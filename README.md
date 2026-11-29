@@ -18,6 +18,7 @@ One CSV per ATT&CK tactic lists the public detection rules that cover it:
 | Exfiltration (TA0010) | `MITRE ATT&CK Detection Rules - Exfiltration.csv` | [coverage/exfiltration.md](coverage/exfiltration.md) |
 | Impact (TA0040) | `MITRE ATT&CK Detection Rules - Impact.csv` | [coverage/impact.md](coverage/impact.md) |
 | Reconnaissance (TA0043) | `MITRE ATT&CK Detection Rules - Reconnaissance.csv` | [coverage/reconnaissance.md](coverage/reconnaissance.md) |
+| Resource Development (TA0042) | `MITRE ATT&CK Detection Rules - Resource Development.csv` | [coverage/resource-development.md](coverage/resource-development.md) |
 
 They are refreshed automatically every Monday and Thursday at 06:00 Swedish time by a
 GitHub Action. To add a tactic, add a `<tactic>|<CSV file>` line to `TACTICS` in
