@@ -1,0 +1,223 @@
+#!/usr/bin/env python3
+"""Jämför två versioner av regel-CSV:n (på Source + Rule ID, reserv Source URL) och skapar ett mail
+med förändringarna sorterade efter MITRE ATT&CK-taktik.
+
+Exempel:
+  python3 scripts/change_email.py gammal.csv ny.csv --out utskick/2026-11-29
+  -> utskick/2026-11-29.html, .txt och .eml (öppnas direkt i Outlook/Mail)
+
+CSV-kolumner: Rule ID, Title, Source, Technique IDs, Technique Names, Severity,
+Platform / Log Source, Created, Source URL, Ingested At
+"""
+import argparse, csv, html, json, pathlib, re, sys
+from datetime import date
+from email.message import EmailMessage
+from email.utils import formatdate
+from string import Template
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+IGNORE = {"Ingested At"}            # fält som inte räknas som ändring
+SEV_ORDER = ["Critical", "High", "Medium", "Low", "Info", ""]
+SEV_COLOR = {"Critical": "#9b1c1c", "High": "#c2410c", "Medium": "#b7791f", "Low": "#2f855a", "Info": "#4a5568", "": "#718096"}
+TECH_RE = re.compile(r"T\d{4}(?:\.\d{3})?")
+
+
+def load(path):
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        rows = list(csv.DictReader(f))
+    # Nyckel: (Source, Rule ID), samma som uppdateringsautomatiseringen använder
+    return {(r.get("Source", "").strip(), r["Rule ID"].strip()): r for r in rows if r.get("Rule ID", "").strip()}
+
+
+def techs(row):
+    return TECH_RE.findall(row.get("Technique IDs", ""))
+
+
+def diff(old, new):
+    only_new = [k for k in new if k not in old]
+    only_old = [k for k in old if k not in new]
+    # Reserv: samma Source URL men nytt Rule ID räknas som ändring, inte borttagen + ny
+    by_url = {(k[0], (old[k].get("Source URL") or "").strip()): k for k in only_old if (old[k].get("Source URL") or "").strip()}
+    pairs = []
+    for k in list(only_new):
+        ok = by_url.pop((k[0], (new[k].get("Source URL") or "").strip()), None)
+        if ok:
+            pairs.append((ok, k)); only_new.remove(k); only_old.remove(ok)
+    added = [new[k] for k in only_new]
+    removed = [old[k] for k in only_old]
+    changed = []
+    for ok, nk in pairs + [(k, k) for k in new.keys() & old.keys()]:
+        k = nk
+        fields = [(c, old[ok].get(c, ""), new[nk].get(c, "")) for c in new[nk]
+                  if c not in IGNORE and (old[ok].get(c, "") or "").strip() != (new[nk].get(c, "") or "").strip()]
+        if fields:
+            changed.append((new[nk], fields))
+    return added, changed, removed
+
+
+def tactics_for(row, attack):
+    out = set()
+    for t in techs(row):
+        info = attack["techniques"].get(t) or attack["techniques"].get(t.split(".")[0])
+        if info:
+            out.update(info["tactics"])
+    return out or {"_okänd"}
+
+
+def coverage(rows, attack):
+    cov = {}
+    for r in rows.values():
+        for t in techs(r):
+            cov[t] = cov.get(t, 0) + 1
+    return cov
+
+
+def sev(row):
+    return (row.get("Severity") or "").strip()
+
+
+def sev_key(row):
+    s = sev(row)
+    return (SEV_ORDER.index(s) if s in SEV_ORDER else len(SEV_ORDER), row.get("Title", ""))
+
+
+e = html.escape
+TH = 'style="text-align:left;padding:6px 8px;background:#eef1f5;font-size:12px;border-bottom:1px solid #dde1e6;"'
+TD = 'style="padding:6px 8px;font-size:13px;border-bottom:1px solid #eef1f5;vertical-align:top;"'
+
+
+def badge(s):
+    return f'<span style="display:inline-block;padding:1px 6px;border-radius:3px;font-size:11px;color:#fff;background:{SEV_COLOR.get(s, "#718096")};">{e(s or "Ej angiven")}</span>'
+
+
+def title_link(r):
+    url = (r.get("Source URL") or "").strip()
+    t = e(r.get("Title", ""))
+    return f'<a href="{e(url)}" style="color:#1d4ed8;text-decoration:none;">{t}</a>' if url.startswith("http") else t
+
+
+def table(head, rows):
+    h = "".join(f"<th {TH}>{x}</th>" for x in head)
+    b = "".join("<tr>" + "".join(f"<td {TD}>{c}</td>" for c in r) + "</tr>" for r in rows)
+    return f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:4px 0 14px 0;"><tr>{h}</tr>{b}</table>'
+
+
+def build(old, new, attack, args):
+    added, changed, removed = diff(old, new)
+    tnames = {t["short"]: (t["id"], t["name"]) for t in attack["tactics"]}
+    order = [t["short"] for t in attack["tactics"]] + ["_okänd"]
+    tnames["_okänd"] = ("", "Saknar giltig teknik-ID")
+    groups = {s: {"new": [], "chg": [], "rem": []} for s in order}
+    for r in added:
+        for s in tactics_for(r, attack): groups[s]["new"].append(r)
+    for r, f in changed:
+        for s in tactics_for(r, attack): groups[s]["chg"].append((r, f))
+    for r in removed:
+        for s in tactics_for(r, attack): groups[s]["rem"].append(r)
+    active = [s for s in order if any(groups[s].values())]
+
+    # Summering
+    srows = [[e(f"{tnames[s][0]} {tnames[s][1]}".strip()), len(groups[s]["new"]), len(groups[s]["chg"]), len(groups[s]["rem"])] for s in active]
+    summary = table(["Taktik", "Nya", "Ändrade", "Borttagna"], srows) if srows else "<p>Inga förändringar.</p>"
+
+    # Höjdpunkter: nya/ändrade Critical/High
+    hi = sorted([r for r in added if sev(r) in ("Critical", "High")], key=sev_key)
+    highlights = ""
+    if hi:
+        rows = [[badge(sev(r)), title_link(r), e(", ".join(techs(r))), e(r.get("Source", ""))] for r in hi[:args.max_highlights]]
+        more = f'<p style="font-size:12px;color:#616e7c;margin:0;">…och {len(hi) - args.max_highlights} till.</p>' if len(hi) > args.max_highlights else ""
+        highlights = ('<tr><td style="padding:8px 24px;"><h3 style="margin:8px 0;font-size:16px;color:#1f3864;">Att uppmärksamma: nya regler med hög allvarlighetsgrad</h3>'
+                      + table(["Allvar", "Regel", "Teknik", "Källa"], rows) + more + "</td></tr>")
+
+    # Täckningsförändring
+    c_old, c_new = coverage(old, attack), coverage(new, attack)
+    gained = sorted(t for t in c_new if t not in c_old)
+    lost = sorted(t for t in c_old if t not in c_new)
+    name = lambda t: attack["techniques"].get(t, {}).get("name", "")
+    cov_html = ""
+    if gained or lost:
+        rows = [["Ny täckning", e(t), e(name(t)), c_new[t]] for t in gained] + [["<b style=\"color:#9b1c1c;\">Tappad täckning</b>", e(t), e(name(t)), 0] for t in lost]
+        cov_html = ('<tr><td style="padding:8px 24px;"><h3 style="margin:8px 0;font-size:16px;color:#1f3864;">Förändrad täckning av tekniker</h3>'
+                    + table(["", "Teknik-ID", "Namn", "Regler nu"], rows) + "</td></tr>")
+
+    # Per taktik
+    sec = []
+    for s in active:
+        g = groups[s]
+        tid, tname = tnames[s]
+        part = f'<h2 style="margin:18px 0 6px 0;font-size:18px;color:#1f3864;border-bottom:2px solid #1f3864;padding-bottom:4px;">{e(tname)} <span style="font-size:12px;color:#616e7c;font-weight:normal;">{e(tid)}</span></h2>'
+        if g["new"]:
+            part += f'<h4 style="margin:8px 0 2px 0;font-size:14px;color:#2f855a;">Nya regler ({len(g["new"])})</h4>'
+            part += table(["Allvar", "Regel", "Teknik", "Källa", "Loggkälla"],
+                          [[badge(sev(r)), title_link(r), e(", ".join(techs(r))), e(r.get("Source", "")), e(r.get("Platform / Log Source", ""))] for r in sorted(g["new"], key=sev_key)])
+        if g["chg"]:
+            part += f'<h4 style="margin:8px 0 2px 0;font-size:14px;color:#b7791f;">Ändrade regler ({len(g["chg"])})</h4>'
+            part += table(["Allvar", "Regel", "Ändring"],
+                          [[badge(sev(r)), title_link(r), "<br>".join(f"<b>{e(c)}</b>: <s style=\"color:#9b1c1c;\">{e(o or '–')}</s> → {e(n or '–')}" for c, o, n in f)] for r, f in sorted(g["chg"], key=lambda x: sev_key(x[0]))])
+        if g["rem"]:
+            part += f'<h4 style="margin:8px 0 2px 0;font-size:14px;color:#9b1c1c;">Borttagna regler ({len(g["rem"])})</h4>'
+            part += table(["Allvar", "Regel", "Teknik", "Källa"],
+                          [[badge(sev(r)), title_link(r), e(", ".join(techs(r))), e(r.get("Source", ""))] for r in sorted(g["rem"], key=sev_key)])
+        sec.append(part)
+
+    n = (len(added), len(changed), len(removed))
+    period = args.period or f"Utskick {date.today().isoformat()}"
+    subject = args.subject or f"Detektionsregler: {n[0]} nya, {n[1]} ändrade, {n[2]} borttagna ({period})"
+    vals = dict(subject=e(subject), period=e(period), n_new=n[0], n_changed=n[1], n_removed=n[2],
+                intro_extra=f'<p style="margin:0 0 12px 0;">{e(args.intro)}</p>' if args.intro else "",
+                summary_table=summary, highlights=highlights, coverage=cov_html, tactic_sections="".join(sec),
+                old_name=e(pathlib.Path(args.old).name), new_name=e(pathlib.Path(args.new).name),
+                attack_version=e(str(attack["version"])), signature=e(args.signature or ""))
+    html_out = Template(pathlib.Path(args.template).read_text(encoding="utf-8")).safe_substitute(vals)
+
+    # Textversion
+    L = [subject, "=" * len(subject), "", f"Totalt {n[0]} nya, {n[1]} ändrade och {n[2]} borttagna regler.", ""]
+    if args.intro: L += [args.intro, ""]
+    for s in active:
+        g = groups[s]
+        L += [f"## {tnames[s][1]} {tnames[s][0]}".rstrip()]
+        for r in sorted(g["new"], key=sev_key):
+            L.append(f"  + [{sev(r) or '-'}] {r.get('Title','')} ({', '.join(techs(r))}) {r.get('Source URL','')}")
+        for r, f in sorted(g["chg"], key=lambda x: sev_key(x[0])):
+            L.append(f"  ~ [{sev(r) or '-'}] {r.get('Title','')}: " + "; ".join(f"{c}: {o or '-'} -> {nv or '-'}" for c, o, nv in f))
+        for r in sorted(g["rem"], key=sev_key):
+            L.append(f"  - [{sev(r) or '-'}] {r.get('Title','')} ({', '.join(techs(r))})")
+        L.append("")
+    if gained: L.append("Ny täckning: " + ", ".join(gained))
+    if lost: L.append("Tappad täckning: " + ", ".join(lost))
+    if args.signature: L += ["", args.signature]
+    return subject, html_out, "\n".join(L) + "\n", n
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("old", help="föregående CSV")
+    p.add_argument("new", help="aktuell CSV")
+    p.add_argument("--out", required=True, help="filnamn utan ändelse, t.ex. utskick/2026-11-29")
+    p.add_argument("--period", help='t.ex. "Vecka 48, 2026"')
+    p.add_argument("--subject")
+    p.add_argument("--intro", help="extra stycke överst i mailet")
+    p.add_argument("--signature", default="Med vänlig hälsning, Adam Fem Sju", help="avslutning/avsändare i sidfoten")
+    p.add_argument("--to", default="", help="mottagare i .eml (kommaseparerat)")
+    p.add_argument("--from", dest="sender", default="")
+    p.add_argument("--max-highlights", type=int, default=15)
+    p.add_argument("--template", default=str(ROOT / "templates" / "change_email.html"))
+    p.add_argument("--attack", default=str(ROOT / "data" / "attack_enterprise.json"))
+    args = p.parse_args()
+    attack = json.loads(pathlib.Path(args.attack).read_text(encoding="utf-8"))
+    subject, h, t, n = build(load(args.old), load(args.new), attack, args)
+    out = pathlib.Path(args.out); out.parent.mkdir(parents=True, exist_ok=True)
+    out.with_suffix(".html").write_text(h, encoding="utf-8")
+    out.with_suffix(".txt").write_text(t, encoding="utf-8")
+    m = EmailMessage(); m["Subject"] = subject; m["Date"] = formatdate(localtime=True)
+    if args.to: m["To"] = args.to
+    if args.sender: m["From"] = args.sender
+    m["X-Unsent"] = "1"   # öppnas som utkast i Outlook
+    m.set_content(t); m.add_alternative(h, subtype="html")
+    out.with_suffix(".eml").write_bytes(bytes(m))
+    print(f"{subject}\n-> {out}.html / .txt / .eml")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

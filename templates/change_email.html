@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head><meta charset="utf-8"><title>$subject</title></head>
+<body style="margin:0;padding:0;background:#f4f5f7;font-family:Arial,Helvetica,sans-serif;color:#1f2933;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f5f7;"><tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="760" cellpadding="0" cellspacing="0" style="max-width:760px;width:100%;background:#ffffff;border:1px solid #dde1e6;">
+  <tr><td style="background:#1f3864;color:#ffffff;padding:20px 24px;">
+    <div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;opacity:.8;">Övervakningsunderlag · MITRE ATT&amp;CK</div>
+    <div style="font-size:22px;font-weight:bold;margin-top:4px;">Förändringar i detektionsregler</div>
+    <div style="font-size:13px;margin-top:6px;opacity:.9;">$period</div>
+  </td></tr>
+  <tr><td style="padding:20px 24px 4px 24px;font-size:14px;line-height:1.5;">
+    <p style="margin:0 0 12px 0;">Hej,</p>
+    <p style="margin:0 0 12px 0;">Här är förändringarna i övervakningsunderlaget sedan förra utskicket, sorterade efter taktik i MITRE ATT&amp;CK.
+    Totalt <b>$n_new nya</b>, <b>$n_changed ändrade</b> och <b>$n_removed borttagna</b> regler.</p>
+    $intro_extra
+  </td></tr>
+  <tr><td style="padding:8px 24px;">$summary_table</td></tr>
+  $highlights
+  $coverage
+  <tr><td style="padding:8px 24px;">$tactic_sections</td></tr>
+  <tr><td style="padding:16px 24px 24px 24px;font-size:12px;color:#616e7c;border-top:1px solid #dde1e6;">
+    En regel som mappar till tekniker i flera taktiker visas under varje berörd taktik. Summeringen ovan räknar varje regel en gång.<br>
+    Jämförelse på källa och Rule ID mellan $old_name och $new_name. ATT&amp;CK Enterprise v$attack_version.<br>
+    $signature
+  </td></tr>
+</table>
+</td></tr></table>
+</body>
+</html>
