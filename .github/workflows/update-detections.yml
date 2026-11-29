@@ -17,6 +17,7 @@ env:
     command-and-control|MITRE ATT&CK Detection Rules - Command and Control.csv
     initial-access|MITRE ATT&CK Detection Rules - Initial Access.csv
     execution|MITRE ATT&CK Detection Rules - Execution.csv
+    persistence|MITRE ATT&CK Detection Rules - Persistence.csv
 
 concurrency:
   group: update-detections
