@@ -16,6 +16,7 @@ env:
   TACTICS: |
     command-and-control|MITRE ATT&CK Detection Rules - Command and Control.csv
     initial-access|MITRE ATT&CK Detection Rules - Initial Access.csv
+    execution|MITRE ATT&CK Detection Rules - Execution.csv
 
 concurrency:
   group: update-detections
@@ -24,7 +25,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - name: Check Swedish local time
         id: gate

@@ -73,6 +73,7 @@ TACTICS = {
     "privilege-escalation": ("TA0004", "Privilege Escalation"),
     "defense-evasion": ("TA0005", "Defense Evasion"),
     "stealth": ("TA0005", "Stealth"),
+    "defense-impairment": ("TA0112", "Defense Impairment"),
     "credential-access": ("TA0006", "Credential Access"),
     "discovery": ("TA0007", "Discovery"),
     "lateral-movement": ("TA0008", "Lateral Movement"),
