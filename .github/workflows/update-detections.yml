@@ -24,6 +24,7 @@ env:
     credential-access|MITRE ATT&CK Detection Rules - Credential Access.csv
     discovery|MITRE ATT&CK Detection Rules - Discovery.csv
     lateral-movement|MITRE ATT&CK Detection Rules - Lateral Movement.csv
+    collection|MITRE ATT&CK Detection Rules - Collection.csv
 
 concurrency:
   group: update-detections
