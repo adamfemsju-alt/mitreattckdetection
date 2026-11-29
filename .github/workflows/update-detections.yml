@@ -22,6 +22,7 @@ env:
     stealth|MITRE ATT&CK Detection Rules - Stealth.csv
     defense-impairment|MITRE ATT&CK Detection Rules - Defense Impairment.csv
     credential-access|MITRE ATT&CK Detection Rules - Credential Access.csv
+    discovery|MITRE ATT&CK Detection Rules - Discovery.csv
 
 concurrency:
   group: update-detections
