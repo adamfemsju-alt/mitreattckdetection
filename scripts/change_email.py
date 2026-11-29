@@ -7,7 +7,10 @@ Exempel:
   -> utskick/2026-11-29.html, .txt och .eml (öppnas direkt i Outlook/Mail)
 
 CSV-kolumner: Rule ID, Title, Source, Technique IDs, Technique Names, Severity,
-Platform / Log Source, Created, Source URL, Ingested At
+Platform / Log Source, Created, Source URL, Ingested At (+ mappningskolumnerna från attack_mapping.py)
+
+Sektionen "Förändrad täckning per detection strategy" räknas fram för båda versionerna med
+samma ATT&CK-data (attack_mapping.py), så den visar förändringar som beror på reglerna.
 """
 import argparse, csv, html, json, pathlib, re, sys
 from datetime import date
@@ -15,8 +18,10 @@ from email.message import EmailMessage
 from email.utils import formatdate
 from string import Template
 
+from attack_mapping import MAPPING_COLUMNS, Mapper, strategy_coverage
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-IGNORE = {"Ingested At"}            # fält som inte räknas som ändring
+IGNORE = {"Ingested At", *MAPPING_COLUMNS}   # fält som inte räknas som ändring (mappningen visas i täckningssektionen)
 SEV_ORDER = ["Critical", "High", "Medium", "Low", "Info", ""]
 SEV_COLOR = {"Critical": "#9b1c1c", "High": "#c2410c", "Medium": "#b7791f", "Low": "#2f855a", "Info": "#4a5568", "": "#718096"}
 TECH_RE = re.compile(r"T\d{4}(?:\.\d{3})?")
@@ -102,6 +107,45 @@ def table(head, rows):
     return f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:4px 0 14px 0;"><tr>{h}</tr>{b}</table>'
 
 
+def strategy_changes(old, new, attack, tactics):
+    """Förändrad täckning per detection strategy och plattform (analys) för valda taktiker."""
+    if not attack.get("detection_strategies"):
+        return [], []
+    m = Mapper(attack)
+    rows, totals = [], []
+    for tac in tactics:
+        if not m.tactic_strategies(tac):
+            continue
+        co, cn = strategy_coverage(old.values(), m, tac), strategy_coverage(new.values(), m, tac)
+        name = next((t["name"] for t in attack["tactics"] if t["short"] == tac), tac)
+        totals.append((name, sum(1 for c in co.values() if c["rules"]), sum(1 for c in cn.values() if c["rules"]), len(cn),
+                       sum(1 for c in co.values() for k in c["analytics"].values() if k),
+                       sum(1 for c in cn.values() for k in c["analytics"].values() if k),
+                       sum(len(c["analytics"]) for c in cn.values())))
+        for det in cn:
+            o, n = co[det], cn[det]
+            plat = lambda a: ", ".join(m.analytics[a]["platforms"])
+            gained = [plat(a) for a in n["analytics"] if n["analytics"][a] and not o["analytics"][a]]
+            lost = [plat(a) for a in n["analytics"] if o["analytics"][a] and not n["analytics"][a]]
+            if o["rules"] == n["rules"]:
+                continue
+            if not o["rules"] and n["rules"]:
+                status = "Ny täckning"
+            elif o["rules"] and not n["rules"]:
+                status = "Tappad täckning"
+            elif lost:
+                status = "Tappad plattform"
+            elif gained:
+                status = "Ny plattform"
+            else:
+                status = "Ändrade regler"
+            rows.append(dict(tactic=name, det=det, name=m.strategies[det]["name"], techs=", ".join(m.strategies[det]["techniques"]),
+                             before=len(o["rules"]), after=len(n["rules"]), gained=gained, lost=lost, status=status))
+    order = ["Tappad täckning", "Tappad plattform", "Ny täckning", "Ny plattform", "Ändrade regler"]
+    rows.sort(key=lambda r: (order.index(r["status"]), r["det"]))
+    return rows, totals
+
+
 def build(old, new, attack, args):
     added, changed, removed = diff(old, new)
     tnames = {t["short"]: (t["id"], t["name"]) for t in attack["tactics"]}
@@ -140,6 +184,26 @@ def build(old, new, attack, args):
         cov_html = ('<tr><td style="padding:8px 24px;"><h3 style="margin:8px 0;font-size:16px;color:#1f3864;">Förändrad täckning av tekniker</h3>'
                     + table(["", "Teknik-ID", "Namn", "Regler nu"], rows) + "</td></tr>")
 
+    # Täckning per detection strategy
+    st_rows, st_totals = strategy_changes(old, new, attack, args.coverage_tactic)
+    strat_html = ""
+    if st_totals:
+        STC = {"Tappad täckning": "#9b1c1c", "Tappad plattform": "#c2410c", "Ny täckning": "#2f855a", "Ny plattform": "#2f855a", "Ändrade regler": "#4a5568"}
+        intro = "".join(f'<p style="margin:0 0 6px 0;font-size:13px;">{e(t)}: <b>{a} av {tot}</b> detection strategies har regler (före: {b}), '
+                        f'<b>{an} av {atot}</b> analyser/plattformar (före: {ab}).</p>' for t, b, a, tot, ab, an, atot in st_totals)
+        if st_rows:
+            body = table(["", "Strategi", "Teknik", "Regler", "Plattformar"],
+                         [[f'<b style="color:{STC[r["status"]]};">{e(r["status"])}</b>',
+                           f'<a href="https://attack.mitre.org/detectionstrategies/{e(r["det"])}" style="color:#1d4ed8;text-decoration:none;">{e(r["det"])}</a> {e(r["name"])}',
+                           e(r["techs"]), f'{r["before"]}&nbsp;→&nbsp;{r["after"]}',
+                           "<br>".join([f'<span style="color:#2f855a;">+ {e(p)}</span>' for p in r["gained"]]
+                                       + [f'<span style="color:#9b1c1c;">− {e(p)}</span>' for p in r["lost"]])]
+                          for r in st_rows])
+        else:
+            body = '<p style="margin:0 0 12px 0;font-size:13px;">Ingen förändring i täckningen per strategi.</p>'
+        strat_html = ('<tr><td style="padding:8px 24px;"><h3 style="margin:8px 0;font-size:16px;color:#1f3864;">Förändrad täckning per detection strategy</h3>'
+                      + intro + body + "</td></tr>")
+
     # Per taktik
     sec = []
     for s in active:
@@ -165,7 +229,7 @@ def build(old, new, attack, args):
     subject = args.subject or f"Detektionsregler: {n[0]} nya, {n[1]} ändrade, {n[2]} borttagna ({period})"
     vals = dict(subject=e(subject), period=e(period), n_new=n[0], n_changed=n[1], n_removed=n[2],
                 intro_extra=f'<p style="margin:0 0 12px 0;">{e(args.intro)}</p>' if args.intro else "",
-                summary_table=summary, highlights=highlights, coverage=cov_html, tactic_sections="".join(sec),
+                summary_table=summary, highlights=highlights, coverage=cov_html, strategy_coverage=strat_html, tactic_sections="".join(sec),
                 old_name=e(pathlib.Path(args.old).name), new_name=e(pathlib.Path(args.new).name),
                 attack_version=e(str(attack["version"])), signature=e(args.signature or ""))
     html_out = Template(pathlib.Path(args.template).read_text(encoding="utf-8")).safe_substitute(vals)
@@ -185,6 +249,15 @@ def build(old, new, attack, args):
         L.append("")
     if gained: L.append("Ny täckning: " + ", ".join(gained))
     if lost: L.append("Tappad täckning: " + ", ".join(lost))
+    if st_totals:
+        L += ["", "## Täckning per detection strategy"]
+        L += [f"{t}: {a} av {tot} strategier har regler (före: {b}), {an} av {atot} analyser/plattformar (före: {ab})."
+              for t, b, a, tot, ab, an, atot in st_totals]
+        for r in st_rows:
+            plats = " ".join([f"+{p}" for p in r["gained"]] + [f"-{p}" for p in r["lost"]])
+            L.append(f"  {r['status']}: {r['det']} {r['name']} ({r['techs']}) regler {r['before']} -> {r['after']} {plats}".rstrip())
+        if not st_rows:
+            L.append("  Ingen förändring.")
     if args.signature: L += ["", args.signature]
     return subject, html_out, "\n".join(L) + "\n", n
 
@@ -203,7 +276,10 @@ def main():
     p.add_argument("--max-highlights", type=int, default=15)
     p.add_argument("--template", default=str(ROOT / "templates" / "change_email.html"))
     p.add_argument("--attack", default=str(ROOT / "data" / "attack_enterprise.json"))
+    p.add_argument("--coverage-tactic", action="append",
+                   help="taktik (short name) för täckning per detection strategy; kan anges flera gånger (standard: command-and-control)")
     args = p.parse_args()
+    args.coverage_tactic = args.coverage_tactic or ["command-and-control"]
     attack = json.loads(pathlib.Path(args.attack).read_text(encoding="utf-8"))
     subject, h, t, n = build(load(args.old), load(args.new), attack, args)
     out = pathlib.Path(args.out); out.parent.mkdir(parents=True, exist_ok=True)

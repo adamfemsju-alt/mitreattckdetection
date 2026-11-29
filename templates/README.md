@@ -21,12 +21,13 @@ med både HTML- och textdel, redo att skickas.
 1. Summering per taktik: antal nya, ändrade och borttagna regler.
 2. Att uppmärksamma: nya regler med allvarlighetsgrad Critical/High.
 3. Förändrad täckning: tekniker som fått sin första regel, eller tappat sin sista.
-4. En sektion per taktik (i ATT&CK-ordning) med nya, ändrade (fält: gammalt → nytt) och borttagna regler, med länk till källregeln.
+4. Förändrad täckning per detection strategy (ATT&CK DET/AN): antal strategier och analyser med regler före/efter, och vilka strategier eller plattformar som fått sin första regel eller tappat sin sista. Räknas med `scripts/attack_mapping.py` för båda versionerna, så även en gammal CSV utan mappningskolumner fungerar. Taktik väljs med `--coverage-tactic` (standard `command-and-control`).
+5. En sektion per taktik (i ATT&CK-ordning) med nya, ändrade (fält: gammalt → nytt) och borttagna regler, med länk till källregeln.
 
 ## Hur jämförelsen görs
 
 - Nyckel: `Source` + `Rule ID`. Om ett ID bytts men `Source URL` är samma räknas det som en ändring, inte som borttagen + ny.
-- `Ingested At` ignoreras.
+- `Ingested At` och mappningskolumnerna (DET/AN m.fl.) ignoreras.
 - Taktik hämtas från teknik-ID:na i `Technique IDs` via `data/attack_enterprise.json`. En regel visas under varje taktik dess tekniker hör till.
 
 ## Anpassa
