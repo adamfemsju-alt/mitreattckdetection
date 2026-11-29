@@ -2,7 +2,7 @@
 
 `MITRE ATT&CK Detection Rules - Command and Control.csv` lists public detection rules
 that cover the ATT&CK tactic **Command and Control (TA0011)**. It is refreshed
-automatically every Monday by a GitHub Action.
+automatically every Monday and Thursday at 06:00 Swedish time by a GitHub Action.
 
 ## Sources
 
