@@ -27,6 +27,7 @@ env:
     collection|MITRE ATT&CK Detection Rules - Collection.csv
     exfiltration|MITRE ATT&CK Detection Rules - Exfiltration.csv
     impact|MITRE ATT&CK Detection Rules - Impact.csv
+    reconnaissance|MITRE ATT&CK Detection Rules - Reconnaissance.csv
 
 concurrency:
   group: update-detections
