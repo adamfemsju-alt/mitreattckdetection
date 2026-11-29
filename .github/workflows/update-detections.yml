@@ -25,6 +25,7 @@ env:
     discovery|MITRE ATT&CK Detection Rules - Discovery.csv
     lateral-movement|MITRE ATT&CK Detection Rules - Lateral Movement.csv
     collection|MITRE ATT&CK Detection Rules - Collection.csv
+    exfiltration|MITRE ATT&CK Detection Rules - Exfiltration.csv
 
 concurrency:
   group: update-detections
