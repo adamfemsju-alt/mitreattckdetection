@@ -46,9 +46,20 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         run: pip install -r requirements.txt
 
+      - name: Refresh ATT&CK data (techniques, detection strategies, analytics)
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          curl -sSfL --retry 3 -o "$RUNNER_TEMP/enterprise-attack.json" \
+            https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
+          python scripts/update_attack_data.py --stix "$RUNNER_TEMP/enterprise-attack.json"
+
       - name: Refresh CSV from source repositories
         if: steps.gate.outputs.run == 'true'
-        run: python scripts/update_detections.py --summary "$RUNNER_TEMP/summary.md"
+        run: python scripts/update_detections.py --attack-json "$RUNNER_TEMP/enterprise-attack.json" --summary "$RUNNER_TEMP/summary.md"
+
+      - name: Build coverage view
+        if: always() && steps.gate.outputs.run == 'true'
+        run: python scripts/coverage.py --tactic command-and-control --csv "$CSV"
 
       - name: Job summary
         if: always() && steps.gate.outputs.run == 'true'
@@ -63,6 +74,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A "$CSV"
+          git add -A "$CSV" data coverage
           git commit -m "Update detection rules CSV ($(date -u +%Y-%m-%d))" -m "$(head -n 7 "$RUNNER_TEMP/summary.md")"
           git push

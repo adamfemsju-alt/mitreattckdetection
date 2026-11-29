@@ -37,6 +37,8 @@ from typing import Callable, Iterable, Iterator
 
 import yaml
 
+from attack_mapping import MAPPING_COLUMNS, Mapper
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CSV = REPO_ROOT / "MITRE ATT&CK Detection Rules - Command and Control.csv"
 ATTACK_URL = (
@@ -55,8 +57,11 @@ COLUMNS = [
     "Created",
     "Source URL",
     "Ingested At",
+    *MAPPING_COLUMNS,
 ]
-COMPARE_COLUMNS = [c for c in COLUMNS if c != "Ingested At"]
+# The mapping columns are derived from ATT&CK (see attack_mapping.py) and are filled in
+# for every row on each run, so a new ATT&CK release does not bump "Ingested At".
+COMPARE_COLUMNS = [c for c in COLUMNS if c != "Ingested At" and c not in MAPPING_COLUMNS]
 
 # Tactic short names as used in ATT&CK kill_chain_phases, with ids and display names.
 TACTICS = {
@@ -469,10 +474,25 @@ def main() -> int:
                     help="ATT&CK tactic to select (default: command-and-control)")
     ap.add_argument("--sources-dir", type=Path, help="directory with (or for) source clones")
     ap.add_argument("--attack-json", type=Path, help="local enterprise-attack.json (else downloaded)")
+    ap.add_argument("--attack-data", type=Path, default=REPO_ROOT / "data" / "attack_enterprise.json",
+                    help="compact ATT&CK data with detection strategies (scripts/update_attack_data.py)")
     ap.add_argument("--only", nargs="*", help="limit to these source names")
     ap.add_argument("--dry-run", action="store_true", help="print summary without writing")
+    ap.add_argument("--map-only", action="store_true",
+                    help="only refresh the detection strategy/analytic columns; do not fetch sources")
     ap.add_argument("--summary", type=Path, help="write a Markdown change summary here")
     args = ap.parse_args()
+
+    if args.map_only:
+        rows = read_csv(args.csv)
+        mapper = Mapper(path=args.attack_data)
+        for row in rows:
+            mapped = mapper.map_row(row)
+            row.update({c: mapped[c] for c in MAPPING_COLUMNS})
+        if not args.dry_run:
+            write_csv(args.csv, rows)
+        print(f"Mapped {len(rows)} rules to ATT&CK v{mapper.version} detection strategies")
+        return 0
 
     attack = Attack(args.attack_json)
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
@@ -504,6 +524,14 @@ def main() -> int:
     old = read_csv(args.csv)
     rows, added, changed, removed = merge(old, new_rows, now, failed)
 
+    # Detection strategy / analytic mapping for every row (also rows kept from failed sources).
+    mapper = Mapper(path=args.attack_data)
+    bases: dict[str, int] = {}
+    for row in rows:
+        mapped = mapper.map_row(row)
+        row.update({c: mapped[c] for c in MAPPING_COLUMNS})
+        bases[mapped["Mapping Basis"]] = bases.get(mapped["Mapping Basis"], 0) + 1
+
     summary = [
         f"## Detection rules refresh ({TACTICS[args.tactic][1]})",
         "",
@@ -512,6 +540,8 @@ def main() -> int:
         f"- Changed: {len(changed)}",
         f"- Removed: {len(removed)}",
     ]
+    summary.append(f"- Mapped to ATT&CK v{mapper.version} analytics: "
+                   + ", ".join(f"{k}: {v}" for k, v in sorted(bases.items())))
     errors = sorted(failed - skipped)
     if errors:
         summary.append(f"- Sources that failed and were kept as-is: {', '.join(errors)}")

@@ -16,6 +16,8 @@ automatically every Monday and Thursday at 06:00 Swedish time by a GitHub Action
 
 Technique names and the technique-to-tactic mapping come from MITRE's
 [attack-stix-data](https://github.com/mitre-attack/attack-stix-data) (Enterprise ATT&CK).
+The workflow refreshes `data/attack_enterprise.json` (tactics, techniques, detection
+strategies, analytics, data components) from the same package on every run.
 
 ## How a rule is selected
 
@@ -36,6 +38,37 @@ A rule is included when **either**
 | Created | `date` | `creation_date` | `creation_date` | – | – |
 
 Severity is normalized to Info / Low / Medium / High / Critical.
+
+### Detection strategy mapping
+
+Each rule is also mapped to ATT&CK **detection strategies** (DET####) and their
+**analytics** (AN####, one per platform), using `data/attack_enterprise.json`.
+The logic is in `scripts/attack_mapping.py`:
+
+1. technique → detection strategy (sub-techniques without one fall back to the parent),
+2. `Platform / Log Source` → ATT&CK platforms and data components (keyword table
+   `LOG_SOURCE_RULES`; network sensors such as proxy, DNS, Zeek and flow logs are
+   marked as platform-independent),
+3. strategy → the analytics whose platform matches the rule (preferring those that
+   share a data component), or, for network sensors, whose data components match.
+
+| Column | Content |
+|---|---|
+| Detection Strategy IDs | DET ids for the rule's techniques (all tactics) |
+| Analytic IDs | AN ids the rule maps to |
+| Mapped Platforms | platforms of those analytics |
+| Data Components | data components derived from `Platform / Log Source` |
+| Mapping Basis | `platform+data component`, `platform`, `data component`, `technique only` (no analytic could be chosen, e.g. cloud/SaaS or no OS given) or `no strategy` (no technique id) |
+
+The mapping columns are recomputed on every run and do not change **Ingested At**.
+`python scripts/update_detections.py --map-only` refreshes only these columns.
+
+## Coverage view
+
+`scripts/coverage.py` writes `coverage/command-and-control.md` (matrix strategy × platform,
+gaps, mapping statistics) and `coverage/command-and-control.csv` (one row per analytic with
+rule counts). Both are rebuilt by the workflow. For another tactic:
+`python scripts/coverage.py --tactic exfiltration --csv exfil.csv`.
 
 ## Change tracking
 
@@ -64,4 +97,6 @@ The workflow can also be started by hand under **Actions → Update detection ru
 The change report is not sent from GitHub. A scheduled Claude task runs on Mondays and
 Thursdays shortly after the 06:00 update. It compares the CSV on `main` with the CSV as
 it was before the update, builds the report with `scripts/change_email.py` and sends it
-through the Gmail connector.
+through the Gmail connector. The report includes a section on changed coverage per
+detection strategy (strategies or platforms that gained their first rule or lost their
+last one); choose tactics with `--coverage-tactic` (default `command-and-control`).
