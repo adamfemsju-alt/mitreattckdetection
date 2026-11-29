@@ -1,0 +1,14 @@
+SIEM,Source,Log source contains,How,Note
+Splunk Enterprise Security,Splunk Security Content,,native,Splunk ESCU detections (SPL)
+Splunk Enterprise Security,Anvilogic Forge,/ Splunk,native,Anvilogic rules written in SPL
+Splunk Enterprise Security,Sigma Rules,,sigma,pySigma-backend-splunk
+Microsoft Sentinel,Sigma Rules,,sigma,pySigma-backend-kusto (KQL)
+Google SecOps,Sigma Rules,,sigma,pySigma-backend-secops (YARA-L)
+Elastic Security,Elastic Detection Rules,,native,Elastic detection-rules (EQL / KQL / ES|QL)
+Elastic Security,Sigma Rules,,sigma,pySigma-backend-elasticsearch
+IBM QRadar,Sigma Rules,,sigma,pySigma-backend-QRadar-AQL (community)
+CrowdStrike Falcon Next-Gen SIEM,Sigma Rules,,sigma,pySigma-backend-crowdstrike (LogScale)
+Palo Alto Cortex XSIAM,Sigma Rules,,sigma,pySigma-backend-cortexxdr (XQL; community)
+Sumo Logic Cloud SIEM,Sigma Rules,,sigma,pySigma-backend-sumologic
+Exabeam (incl. LogRhythm),,,none,No public rule source in this repository and no maintained pySigma backend
+Securonix,,,none,No public rule source in this repository and no maintained pySigma backend

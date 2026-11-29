@@ -1,0 +1,151 @@
+siem,order,tactic,strategies,strategies_covered,analytics,analytics_covered,rules
+Splunk Enterprise Security,1,Reconnaissance,46,18,46,4,54
+Microsoft Sentinel,1,Reconnaissance,46,10,46,2,23
+Google SecOps,1,Reconnaissance,46,10,46,2,23
+Elastic Security,1,Reconnaissance,46,12,46,4,46
+IBM QRadar,1,Reconnaissance,46,10,46,2,23
+CrowdStrike Falcon Next-Gen SIEM,1,Reconnaissance,46,10,46,2,23
+Palo Alto Cortex XSIAM,1,Reconnaissance,46,10,46,2,23
+Sumo Logic Cloud SIEM,1,Reconnaissance,46,10,46,2,23
+Exabeam (incl. LogRhythm),1,Reconnaissance,46,0,46,0,0
+Securonix,1,Reconnaissance,46,0,46,0,0
+Splunk Enterprise Security,2,Resource Development,51,17,51,0,85
+Microsoft Sentinel,2,Resource Development,51,10,51,0,31
+Google SecOps,2,Resource Development,51,10,51,0,31
+Elastic Security,2,Resource Development,51,15,51,0,46
+IBM QRadar,2,Resource Development,51,10,51,0,31
+CrowdStrike Falcon Next-Gen SIEM,2,Resource Development,51,10,51,0,31
+Palo Alto Cortex XSIAM,2,Resource Development,51,10,51,0,31
+Sumo Logic Cloud SIEM,2,Resource Development,51,10,51,0,31
+Exabeam (incl. LogRhythm),2,Resource Development,51,0,51,0,0
+Securonix,2,Resource Development,51,0,51,0,0
+Splunk Enterprise Security,3,Initial Access,22,17,86,54,652
+Microsoft Sentinel,3,Initial Access,22,17,86,41,203
+Google SecOps,3,Initial Access,22,17,86,41,203
+Elastic Security,3,Initial Access,22,18,86,57,599
+IBM QRadar,3,Initial Access,22,17,86,41,203
+CrowdStrike Falcon Next-Gen SIEM,3,Initial Access,22,17,86,41,203
+Palo Alto Cortex XSIAM,3,Initial Access,22,17,86,41,203
+Sumo Logic Cloud SIEM,3,Initial Access,22,17,86,41,203
+Exabeam (incl. LogRhythm),3,Initial Access,22,0,86,0,0
+Securonix,3,Initial Access,22,0,86,0,0
+Splunk Enterprise Security,4,Execution,66,50,127,84,1504
+Microsoft Sentinel,4,Execution,66,40,127,52,805
+Google SecOps,4,Execution,66,40,127,52,805
+Elastic Security,4,Execution,66,52,127,95,1431
+IBM QRadar,4,Execution,66,40,127,52,805
+CrowdStrike Falcon Next-Gen SIEM,4,Execution,66,40,127,52,805
+Palo Alto Cortex XSIAM,4,Execution,66,40,127,52,805
+Sumo Logic Cloud SIEM,4,Execution,66,40,127,52,805
+Exabeam (incl. LogRhythm),4,Execution,66,0,127,0,0
+Securonix,4,Execution,66,0,127,0,0
+Splunk Enterprise Security,5,Persistence,113,85,253,144,1550
+Microsoft Sentinel,5,Persistence,113,73,253,102,730
+Google SecOps,5,Persistence,113,73,253,102,730
+Elastic Security,5,Persistence,113,101,253,181,1537
+IBM QRadar,5,Persistence,113,73,253,102,730
+CrowdStrike Falcon Next-Gen SIEM,5,Persistence,113,73,253,102,730
+Palo Alto Cortex XSIAM,5,Persistence,113,73,253,102,730
+Sumo Logic Cloud SIEM,5,Persistence,113,73,253,102,730
+Exabeam (incl. LogRhythm),5,Persistence,113,0,253,0,0
+Securonix,5,Persistence,113,0,253,0,0
+Splunk Enterprise Security,6,Privilege Escalation,96,78,177,120,1422
+Microsoft Sentinel,6,Privilege Escalation,96,67,177,86,659
+Google SecOps,6,Privilege Escalation,96,67,177,86,659
+Elastic Security,6,Privilege Escalation,96,89,177,144,1500
+IBM QRadar,6,Privilege Escalation,96,67,177,86,659
+CrowdStrike Falcon Next-Gen SIEM,6,Privilege Escalation,96,67,177,86,659
+Palo Alto Cortex XSIAM,6,Privilege Escalation,96,67,177,86,659
+Sumo Logic Cloud SIEM,6,Privilege Escalation,96,67,177,86,659
+Exabeam (incl. LogRhythm),6,Privilege Escalation,96,0,177,0,0
+Securonix,6,Privilege Escalation,96,0,177,0,0
+Splunk Enterprise Security,7,Stealth,151,101,346,183,1816
+Microsoft Sentinel,7,Stealth,151,81,346,113,951
+Google SecOps,7,Stealth,151,81,346,113,951
+Elastic Security,7,Stealth,151,102,346,169,1939
+IBM QRadar,7,Stealth,151,81,346,113,951
+CrowdStrike Falcon Next-Gen SIEM,7,Stealth,151,81,346,113,951
+Palo Alto Cortex XSIAM,7,Stealth,151,81,346,113,951
+Sumo Logic Cloud SIEM,7,Stealth,151,81,346,113,951
+Exabeam (incl. LogRhythm),7,Stealth,151,0,346,0,0
+Securonix,7,Stealth,151,0,346,0,0
+Splunk Enterprise Security,8,Defense Impairment,57,40,111,59,816
+Microsoft Sentinel,8,Defense Impairment,57,33,111,42,387
+Google SecOps,8,Defense Impairment,57,33,111,42,387
+Elastic Security,8,Defense Impairment,57,45,111,63,585
+IBM QRadar,8,Defense Impairment,57,33,111,42,387
+CrowdStrike Falcon Next-Gen SIEM,8,Defense Impairment,57,33,111,42,387
+Palo Alto Cortex XSIAM,8,Defense Impairment,57,33,111,42,387
+Sumo Logic Cloud SIEM,8,Defense Impairment,57,33,111,42,387
+Exabeam (incl. LogRhythm),8,Defense Impairment,57,0,111,0,0
+Securonix,8,Defense Impairment,57,0,111,0,0
+Splunk Enterprise Security,9,Credential Access,68,53,201,111,792
+Microsoft Sentinel,9,Credential Access,68,42,201,68,353
+Google SecOps,9,Credential Access,68,42,201,68,353
+Elastic Security,9,Credential Access,68,56,201,130,743
+IBM QRadar,9,Credential Access,68,42,201,68,353
+CrowdStrike Falcon Next-Gen SIEM,9,Credential Access,68,42,201,68,353
+Palo Alto Cortex XSIAM,9,Credential Access,68,42,201,68,353
+Sumo Logic Cloud SIEM,9,Credential Access,68,42,201,68,353
+Exabeam (incl. LogRhythm),9,Credential Access,68,0,201,0,0
+Securonix,9,Credential Access,68,0,201,0,0
+Splunk Enterprise Security,10,Discovery,49,44,175,115,649
+Microsoft Sentinel,10,Discovery,49,36,175,73,248
+Google SecOps,10,Discovery,49,36,175,73,248
+Elastic Security,10,Discovery,49,41,175,105,474
+IBM QRadar,10,Discovery,49,36,175,73,248
+CrowdStrike Falcon Next-Gen SIEM,10,Discovery,49,36,175,73,248
+Palo Alto Cortex XSIAM,10,Discovery,49,36,175,73,248
+Sumo Logic Cloud SIEM,10,Discovery,49,36,175,73,248
+Exabeam (incl. LogRhythm),10,Discovery,49,0,175,0,0
+Securonix,10,Discovery,49,0,175,0,0
+Splunk Enterprise Security,11,Lateral Movement,23,20,67,31,333
+Microsoft Sentinel,11,Lateral Movement,23,17,67,24,145
+Google SecOps,11,Lateral Movement,23,17,67,24,145
+Elastic Security,11,Lateral Movement,23,23,67,48,345
+IBM QRadar,11,Lateral Movement,23,17,67,24,145
+CrowdStrike Falcon Next-Gen SIEM,11,Lateral Movement,23,17,67,24,145
+Palo Alto Cortex XSIAM,11,Lateral Movement,23,17,67,24,145
+Sumo Logic Cloud SIEM,11,Lateral Movement,23,17,67,24,145
+Exabeam (incl. LogRhythm),11,Lateral Movement,23,0,67,0,0
+Securonix,11,Lateral Movement,23,0,67,0,0
+Splunk Enterprise Security,12,Collection,41,29,115,64,279
+Microsoft Sentinel,12,Collection,41,23,115,38,110
+Google SecOps,12,Collection,41,23,115,38,110
+Elastic Security,12,Collection,41,31,115,69,267
+IBM QRadar,12,Collection,41,23,115,38,110
+CrowdStrike Falcon Next-Gen SIEM,12,Collection,41,23,115,38,110
+Palo Alto Cortex XSIAM,12,Collection,41,23,115,38,110
+Sumo Logic Cloud SIEM,12,Collection,41,23,115,38,110
+Exabeam (incl. LogRhythm),12,Collection,41,0,115,0,0
+Securonix,12,Collection,41,0,115,0,0
+Splunk Enterprise Security,13,Command and Control,45,28,184,107,539
+Microsoft Sentinel,13,Command and Control,45,23,184,60,250
+Google SecOps,13,Command and Control,45,23,184,60,250
+Elastic Security,13,Command and Control,45,30,184,99,509
+IBM QRadar,13,Command and Control,45,23,184,60,250
+CrowdStrike Falcon Next-Gen SIEM,13,Command and Control,45,23,184,60,250
+Palo Alto Cortex XSIAM,13,Command and Control,45,23,184,60,250
+Sumo Logic Cloud SIEM,13,Command and Control,45,23,184,60,250
+Exabeam (incl. LogRhythm),13,Command and Control,45,0,184,0,0
+Securonix,13,Command and Control,45,0,184,0,0
+Splunk Enterprise Security,14,Exfiltration,20,13,73,41,188
+Microsoft Sentinel,14,Exfiltration,20,10,73,28,77
+Google SecOps,14,Exfiltration,20,10,73,28,77
+Elastic Security,14,Exfiltration,20,16,73,43,186
+IBM QRadar,14,Exfiltration,20,10,73,28,77
+CrowdStrike Falcon Next-Gen SIEM,14,Exfiltration,20,10,73,28,77
+Palo Alto Cortex XSIAM,14,Exfiltration,20,10,73,28,77
+Sumo Logic Cloud SIEM,14,Exfiltration,20,10,73,28,77
+Exabeam (incl. LogRhythm),14,Exfiltration,20,0,73,0,0
+Securonix,14,Exfiltration,20,0,73,0,0
+Splunk Enterprise Security,15,Impact,33,21,130,53,289
+Microsoft Sentinel,15,Impact,33,18,130,35,154
+Google SecOps,15,Impact,33,18,130,35,154
+Elastic Security,15,Impact,33,27,130,56,306
+IBM QRadar,15,Impact,33,18,130,35,154
+CrowdStrike Falcon Next-Gen SIEM,15,Impact,33,18,130,35,154
+Palo Alto Cortex XSIAM,15,Impact,33,18,130,35,154
+Sumo Logic Cloud SIEM,15,Impact,33,18,130,35,154
+Exabeam (incl. LogRhythm),15,Impact,33,0,130,0,0
+Securonix,15,Impact,33,0,130,0,0

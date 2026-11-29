@@ -1,0 +1,1201 @@
+siem,tactic,platform,analytics,covered
+Splunk Enterprise Security,Reconnaissance,PRE,46,4
+Microsoft Sentinel,Reconnaissance,PRE,46,2
+Google SecOps,Reconnaissance,PRE,46,2
+Elastic Security,Reconnaissance,PRE,46,4
+IBM QRadar,Reconnaissance,PRE,46,2
+CrowdStrike Falcon Next-Gen SIEM,Reconnaissance,PRE,46,2
+Palo Alto Cortex XSIAM,Reconnaissance,PRE,46,2
+Sumo Logic Cloud SIEM,Reconnaissance,PRE,46,2
+Exabeam (incl. LogRhythm),Reconnaissance,PRE,46,0
+Securonix,Reconnaissance,PRE,46,0
+Splunk Enterprise Security,Resource Development,PRE,51,0
+Microsoft Sentinel,Resource Development,PRE,51,0
+Google SecOps,Resource Development,PRE,51,0
+Elastic Security,Resource Development,PRE,51,0
+IBM QRadar,Resource Development,PRE,51,0
+CrowdStrike Falcon Next-Gen SIEM,Resource Development,PRE,51,0
+Palo Alto Cortex XSIAM,Resource Development,PRE,51,0
+Sumo Logic Cloud SIEM,Resource Development,PRE,51,0
+Exabeam (incl. LogRhythm),Resource Development,PRE,51,0
+Securonix,Resource Development,PRE,51,0
+Splunk Enterprise Security,Initial Access,Windows,21,15
+Splunk Enterprise Security,Initial Access,Linux,20,12
+Splunk Enterprise Security,Initial Access,macOS,19,11
+Splunk Enterprise Security,Initial Access,ESXi,3,1
+Splunk Enterprise Security,Initial Access,Network Devices,3,1
+Splunk Enterprise Security,Initial Access,Containers,3,3
+Splunk Enterprise Security,Initial Access,IaaS,3,2
+Splunk Enterprise Security,Initial Access,SaaS,3,2
+Splunk Enterprise Security,Initial Access,Office Suite,3,2
+Splunk Enterprise Security,Initial Access,Identity Provider,8,5
+Microsoft Sentinel,Initial Access,Windows,21,14
+Microsoft Sentinel,Initial Access,Linux,20,4
+Microsoft Sentinel,Initial Access,macOS,19,8
+Microsoft Sentinel,Initial Access,ESXi,3,1
+Microsoft Sentinel,Initial Access,Network Devices,3,1
+Microsoft Sentinel,Initial Access,Containers,3,3
+Microsoft Sentinel,Initial Access,IaaS,3,2
+Microsoft Sentinel,Initial Access,SaaS,3,2
+Microsoft Sentinel,Initial Access,Office Suite,3,2
+Microsoft Sentinel,Initial Access,Identity Provider,8,4
+Google SecOps,Initial Access,Windows,21,14
+Google SecOps,Initial Access,Linux,20,4
+Google SecOps,Initial Access,macOS,19,8
+Google SecOps,Initial Access,ESXi,3,1
+Google SecOps,Initial Access,Network Devices,3,1
+Google SecOps,Initial Access,Containers,3,3
+Google SecOps,Initial Access,IaaS,3,2
+Google SecOps,Initial Access,SaaS,3,2
+Google SecOps,Initial Access,Office Suite,3,2
+Google SecOps,Initial Access,Identity Provider,8,4
+Elastic Security,Initial Access,Windows,21,15
+Elastic Security,Initial Access,Linux,20,11
+Elastic Security,Initial Access,macOS,19,11
+Elastic Security,Initial Access,ESXi,3,1
+Elastic Security,Initial Access,Network Devices,3,1
+Elastic Security,Initial Access,Containers,3,3
+Elastic Security,Initial Access,IaaS,3,3
+Elastic Security,Initial Access,SaaS,3,3
+Elastic Security,Initial Access,Office Suite,3,3
+Elastic Security,Initial Access,Identity Provider,8,6
+IBM QRadar,Initial Access,Windows,21,14
+IBM QRadar,Initial Access,Linux,20,4
+IBM QRadar,Initial Access,macOS,19,8
+IBM QRadar,Initial Access,ESXi,3,1
+IBM QRadar,Initial Access,Network Devices,3,1
+IBM QRadar,Initial Access,Containers,3,3
+IBM QRadar,Initial Access,IaaS,3,2
+IBM QRadar,Initial Access,SaaS,3,2
+IBM QRadar,Initial Access,Office Suite,3,2
+IBM QRadar,Initial Access,Identity Provider,8,4
+CrowdStrike Falcon Next-Gen SIEM,Initial Access,Windows,21,14
+CrowdStrike Falcon Next-Gen SIEM,Initial Access,Linux,20,4
+CrowdStrike Falcon Next-Gen SIEM,Initial Access,macOS,19,8
+CrowdStrike Falcon Next-Gen SIEM,Initial Access,ESXi,3,1
+CrowdStrike Falcon Next-Gen SIEM,Initial Access,Network Devices,3,1
+CrowdStrike Falcon Next-Gen SIEM,Initial Access,Containers,3,3
+CrowdStrike Falcon Next-Gen SIEM,Initial Access,IaaS,3,2
+CrowdStrike Falcon Next-Gen SIEM,Initial Access,SaaS,3,2
+CrowdStrike Falcon Next-Gen SIEM,Initial Access,Office Suite,3,2
+CrowdStrike Falcon Next-Gen SIEM,Initial Access,Identity Provider,8,4
+Palo Alto Cortex XSIAM,Initial Access,Windows,21,14
+Palo Alto Cortex XSIAM,Initial Access,Linux,20,4
+Palo Alto Cortex XSIAM,Initial Access,macOS,19,8
+Palo Alto Cortex XSIAM,Initial Access,ESXi,3,1
+Palo Alto Cortex XSIAM,Initial Access,Network Devices,3,1
+Palo Alto Cortex XSIAM,Initial Access,Containers,3,3
+Palo Alto Cortex XSIAM,Initial Access,IaaS,3,2
+Palo Alto Cortex XSIAM,Initial Access,SaaS,3,2
+Palo Alto Cortex XSIAM,Initial Access,Office Suite,3,2
+Palo Alto Cortex XSIAM,Initial Access,Identity Provider,8,4
+Sumo Logic Cloud SIEM,Initial Access,Windows,21,14
+Sumo Logic Cloud SIEM,Initial Access,Linux,20,4
+Sumo Logic Cloud SIEM,Initial Access,macOS,19,8
+Sumo Logic Cloud SIEM,Initial Access,ESXi,3,1
+Sumo Logic Cloud SIEM,Initial Access,Network Devices,3,1
+Sumo Logic Cloud SIEM,Initial Access,Containers,3,3
+Sumo Logic Cloud SIEM,Initial Access,IaaS,3,2
+Sumo Logic Cloud SIEM,Initial Access,SaaS,3,2
+Sumo Logic Cloud SIEM,Initial Access,Office Suite,3,2
+Sumo Logic Cloud SIEM,Initial Access,Identity Provider,8,4
+Exabeam (incl. LogRhythm),Initial Access,Windows,21,0
+Exabeam (incl. LogRhythm),Initial Access,Linux,20,0
+Exabeam (incl. LogRhythm),Initial Access,macOS,19,0
+Exabeam (incl. LogRhythm),Initial Access,ESXi,3,0
+Exabeam (incl. LogRhythm),Initial Access,Network Devices,3,0
+Exabeam (incl. LogRhythm),Initial Access,Containers,3,0
+Exabeam (incl. LogRhythm),Initial Access,IaaS,3,0
+Exabeam (incl. LogRhythm),Initial Access,SaaS,3,0
+Exabeam (incl. LogRhythm),Initial Access,Office Suite,3,0
+Exabeam (incl. LogRhythm),Initial Access,Identity Provider,8,0
+Securonix,Initial Access,Windows,21,0
+Securonix,Initial Access,Linux,20,0
+Securonix,Initial Access,macOS,19,0
+Securonix,Initial Access,ESXi,3,0
+Securonix,Initial Access,Network Devices,3,0
+Securonix,Initial Access,Containers,3,0
+Securonix,Initial Access,IaaS,3,0
+Securonix,Initial Access,SaaS,3,0
+Securonix,Initial Access,Office Suite,3,0
+Securonix,Initial Access,Identity Provider,8,0
+Splunk Enterprise Security,Execution,Windows,44,35
+Splunk Enterprise Security,Execution,Linux,27,21
+Splunk Enterprise Security,Execution,macOS,28,20
+Splunk Enterprise Security,Execution,ESXi,7,0
+Splunk Enterprise Security,Execution,Network Devices,5,1
+Splunk Enterprise Security,Execution,Containers,6,4
+Splunk Enterprise Security,Execution,IaaS,4,3
+Splunk Enterprise Security,Execution,SaaS,5,0
+Splunk Enterprise Security,Execution,Office Suite,1,0
+Microsoft Sentinel,Execution,Windows,44,32
+Microsoft Sentinel,Execution,Linux,27,9
+Microsoft Sentinel,Execution,macOS,28,9
+Microsoft Sentinel,Execution,ESXi,7,0
+Microsoft Sentinel,Execution,Network Devices,5,0
+Microsoft Sentinel,Execution,Containers,6,1
+Microsoft Sentinel,Execution,IaaS,4,1
+Microsoft Sentinel,Execution,SaaS,5,0
+Microsoft Sentinel,Execution,Office Suite,1,0
+Google SecOps,Execution,Windows,44,32
+Google SecOps,Execution,Linux,27,9
+Google SecOps,Execution,macOS,28,9
+Google SecOps,Execution,ESXi,7,0
+Google SecOps,Execution,Network Devices,5,0
+Google SecOps,Execution,Containers,6,1
+Google SecOps,Execution,IaaS,4,1
+Google SecOps,Execution,SaaS,5,0
+Google SecOps,Execution,Office Suite,1,0
+Elastic Security,Execution,Windows,44,37
+Elastic Security,Execution,Linux,27,24
+Elastic Security,Execution,macOS,28,21
+Elastic Security,Execution,ESXi,7,0
+Elastic Security,Execution,Network Devices,5,2
+Elastic Security,Execution,Containers,6,5
+Elastic Security,Execution,IaaS,4,4
+Elastic Security,Execution,SaaS,5,2
+Elastic Security,Execution,Office Suite,1,0
+IBM QRadar,Execution,Windows,44,32
+IBM QRadar,Execution,Linux,27,9
+IBM QRadar,Execution,macOS,28,9
+IBM QRadar,Execution,ESXi,7,0
+IBM QRadar,Execution,Network Devices,5,0
+IBM QRadar,Execution,Containers,6,1
+IBM QRadar,Execution,IaaS,4,1
+IBM QRadar,Execution,SaaS,5,0
+IBM QRadar,Execution,Office Suite,1,0
+CrowdStrike Falcon Next-Gen SIEM,Execution,Windows,44,32
+CrowdStrike Falcon Next-Gen SIEM,Execution,Linux,27,9
+CrowdStrike Falcon Next-Gen SIEM,Execution,macOS,28,9
+CrowdStrike Falcon Next-Gen SIEM,Execution,ESXi,7,0
+CrowdStrike Falcon Next-Gen SIEM,Execution,Network Devices,5,0
+CrowdStrike Falcon Next-Gen SIEM,Execution,Containers,6,1
+CrowdStrike Falcon Next-Gen SIEM,Execution,IaaS,4,1
+CrowdStrike Falcon Next-Gen SIEM,Execution,SaaS,5,0
+CrowdStrike Falcon Next-Gen SIEM,Execution,Office Suite,1,0
+Palo Alto Cortex XSIAM,Execution,Windows,44,32
+Palo Alto Cortex XSIAM,Execution,Linux,27,9
+Palo Alto Cortex XSIAM,Execution,macOS,28,9
+Palo Alto Cortex XSIAM,Execution,ESXi,7,0
+Palo Alto Cortex XSIAM,Execution,Network Devices,5,0
+Palo Alto Cortex XSIAM,Execution,Containers,6,1
+Palo Alto Cortex XSIAM,Execution,IaaS,4,1
+Palo Alto Cortex XSIAM,Execution,SaaS,5,0
+Palo Alto Cortex XSIAM,Execution,Office Suite,1,0
+Sumo Logic Cloud SIEM,Execution,Windows,44,32
+Sumo Logic Cloud SIEM,Execution,Linux,27,9
+Sumo Logic Cloud SIEM,Execution,macOS,28,9
+Sumo Logic Cloud SIEM,Execution,ESXi,7,0
+Sumo Logic Cloud SIEM,Execution,Network Devices,5,0
+Sumo Logic Cloud SIEM,Execution,Containers,6,1
+Sumo Logic Cloud SIEM,Execution,IaaS,4,1
+Sumo Logic Cloud SIEM,Execution,SaaS,5,0
+Sumo Logic Cloud SIEM,Execution,Office Suite,1,0
+Exabeam (incl. LogRhythm),Execution,Windows,44,0
+Exabeam (incl. LogRhythm),Execution,Linux,27,0
+Exabeam (incl. LogRhythm),Execution,macOS,28,0
+Exabeam (incl. LogRhythm),Execution,ESXi,7,0
+Exabeam (incl. LogRhythm),Execution,Network Devices,5,0
+Exabeam (incl. LogRhythm),Execution,Containers,6,0
+Exabeam (incl. LogRhythm),Execution,IaaS,4,0
+Exabeam (incl. LogRhythm),Execution,SaaS,5,0
+Exabeam (incl. LogRhythm),Execution,Office Suite,1,0
+Securonix,Execution,Windows,44,0
+Securonix,Execution,Linux,27,0
+Securonix,Execution,macOS,28,0
+Securonix,Execution,ESXi,7,0
+Securonix,Execution,Network Devices,5,0
+Securonix,Execution,Containers,6,0
+Securonix,Execution,IaaS,4,0
+Securonix,Execution,SaaS,5,0
+Securonix,Execution,Office Suite,1,0
+Splunk Enterprise Security,Persistence,Windows,79,58
+Splunk Enterprise Security,Persistence,Linux,47,29
+Splunk Enterprise Security,Persistence,macOS,46,26
+Splunk Enterprise Security,Persistence,ESXi,12,0
+Splunk Enterprise Security,Persistence,Network Devices,12,3
+Splunk Enterprise Security,Persistence,Containers,9,3
+Splunk Enterprise Security,Persistence,IaaS,12,8
+Splunk Enterprise Security,Persistence,SaaS,8,4
+Splunk Enterprise Security,Persistence,Office Suite,15,4
+Splunk Enterprise Security,Persistence,Identity Provider,13,9
+Microsoft Sentinel,Persistence,Windows,79,52
+Microsoft Sentinel,Persistence,Linux,47,13
+Microsoft Sentinel,Persistence,macOS,46,9
+Microsoft Sentinel,Persistence,ESXi,12,0
+Microsoft Sentinel,Persistence,Network Devices,12,2
+Microsoft Sentinel,Persistence,Containers,9,2
+Microsoft Sentinel,Persistence,IaaS,12,8
+Microsoft Sentinel,Persistence,SaaS,8,4
+Microsoft Sentinel,Persistence,Office Suite,15,4
+Microsoft Sentinel,Persistence,Identity Provider,13,8
+Google SecOps,Persistence,Windows,79,52
+Google SecOps,Persistence,Linux,47,13
+Google SecOps,Persistence,macOS,46,9
+Google SecOps,Persistence,ESXi,12,0
+Google SecOps,Persistence,Network Devices,12,2
+Google SecOps,Persistence,Containers,9,2
+Google SecOps,Persistence,IaaS,12,8
+Google SecOps,Persistence,SaaS,8,4
+Google SecOps,Persistence,Office Suite,15,4
+Google SecOps,Persistence,Identity Provider,13,8
+Elastic Security,Persistence,Windows,79,65
+Elastic Security,Persistence,Linux,47,37
+Elastic Security,Persistence,macOS,46,32
+Elastic Security,Persistence,ESXi,12,1
+Elastic Security,Persistence,Network Devices,12,2
+Elastic Security,Persistence,Containers,9,7
+Elastic Security,Persistence,IaaS,12,12
+Elastic Security,Persistence,SaaS,8,6
+Elastic Security,Persistence,Office Suite,15,7
+Elastic Security,Persistence,Identity Provider,13,12
+IBM QRadar,Persistence,Windows,79,52
+IBM QRadar,Persistence,Linux,47,13
+IBM QRadar,Persistence,macOS,46,9
+IBM QRadar,Persistence,ESXi,12,0
+IBM QRadar,Persistence,Network Devices,12,2
+IBM QRadar,Persistence,Containers,9,2
+IBM QRadar,Persistence,IaaS,12,8
+IBM QRadar,Persistence,SaaS,8,4
+IBM QRadar,Persistence,Office Suite,15,4
+IBM QRadar,Persistence,Identity Provider,13,8
+CrowdStrike Falcon Next-Gen SIEM,Persistence,Windows,79,52
+CrowdStrike Falcon Next-Gen SIEM,Persistence,Linux,47,13
+CrowdStrike Falcon Next-Gen SIEM,Persistence,macOS,46,9
+CrowdStrike Falcon Next-Gen SIEM,Persistence,ESXi,12,0
+CrowdStrike Falcon Next-Gen SIEM,Persistence,Network Devices,12,2
+CrowdStrike Falcon Next-Gen SIEM,Persistence,Containers,9,2
+CrowdStrike Falcon Next-Gen SIEM,Persistence,IaaS,12,8
+CrowdStrike Falcon Next-Gen SIEM,Persistence,SaaS,8,4
+CrowdStrike Falcon Next-Gen SIEM,Persistence,Office Suite,15,4
+CrowdStrike Falcon Next-Gen SIEM,Persistence,Identity Provider,13,8
+Palo Alto Cortex XSIAM,Persistence,Windows,79,52
+Palo Alto Cortex XSIAM,Persistence,Linux,47,13
+Palo Alto Cortex XSIAM,Persistence,macOS,46,9
+Palo Alto Cortex XSIAM,Persistence,ESXi,12,0
+Palo Alto Cortex XSIAM,Persistence,Network Devices,12,2
+Palo Alto Cortex XSIAM,Persistence,Containers,9,2
+Palo Alto Cortex XSIAM,Persistence,IaaS,12,8
+Palo Alto Cortex XSIAM,Persistence,SaaS,8,4
+Palo Alto Cortex XSIAM,Persistence,Office Suite,15,4
+Palo Alto Cortex XSIAM,Persistence,Identity Provider,13,8
+Sumo Logic Cloud SIEM,Persistence,Windows,79,52
+Sumo Logic Cloud SIEM,Persistence,Linux,47,13
+Sumo Logic Cloud SIEM,Persistence,macOS,46,9
+Sumo Logic Cloud SIEM,Persistence,ESXi,12,0
+Sumo Logic Cloud SIEM,Persistence,Network Devices,12,2
+Sumo Logic Cloud SIEM,Persistence,Containers,9,2
+Sumo Logic Cloud SIEM,Persistence,IaaS,12,8
+Sumo Logic Cloud SIEM,Persistence,SaaS,8,4
+Sumo Logic Cloud SIEM,Persistence,Office Suite,15,4
+Sumo Logic Cloud SIEM,Persistence,Identity Provider,13,8
+Exabeam (incl. LogRhythm),Persistence,Windows,79,0
+Exabeam (incl. LogRhythm),Persistence,Linux,47,0
+Exabeam (incl. LogRhythm),Persistence,macOS,46,0
+Exabeam (incl. LogRhythm),Persistence,ESXi,12,0
+Exabeam (incl. LogRhythm),Persistence,Network Devices,12,0
+Exabeam (incl. LogRhythm),Persistence,Containers,9,0
+Exabeam (incl. LogRhythm),Persistence,IaaS,12,0
+Exabeam (incl. LogRhythm),Persistence,SaaS,8,0
+Exabeam (incl. LogRhythm),Persistence,Office Suite,15,0
+Exabeam (incl. LogRhythm),Persistence,Identity Provider,13,0
+Securonix,Persistence,Windows,79,0
+Securonix,Persistence,Linux,47,0
+Securonix,Persistence,macOS,46,0
+Securonix,Persistence,ESXi,12,0
+Securonix,Persistence,Network Devices,12,0
+Securonix,Persistence,Containers,9,0
+Securonix,Persistence,IaaS,12,0
+Securonix,Persistence,SaaS,8,0
+Securonix,Persistence,Office Suite,15,0
+Securonix,Persistence,Identity Provider,13,0
+Splunk Enterprise Security,Privilege Escalation,Windows,63,55
+Splunk Enterprise Security,Privilege Escalation,Linux,33,23
+Splunk Enterprise Security,Privilege Escalation,macOS,33,22
+Splunk Enterprise Security,Privilege Escalation,ESXi,9,0
+Splunk Enterprise Security,Privilege Escalation,Network Devices,4,0
+Splunk Enterprise Security,Privilege Escalation,Containers,8,3
+Splunk Enterprise Security,Privilege Escalation,IaaS,7,4
+Splunk Enterprise Security,Privilege Escalation,SaaS,4,3
+Splunk Enterprise Security,Privilege Escalation,Office Suite,5,2
+Splunk Enterprise Security,Privilege Escalation,Identity Provider,11,8
+Microsoft Sentinel,Privilege Escalation,Windows,63,48
+Microsoft Sentinel,Privilege Escalation,Linux,33,12
+Microsoft Sentinel,Privilege Escalation,macOS,33,7
+Microsoft Sentinel,Privilege Escalation,ESXi,9,0
+Microsoft Sentinel,Privilege Escalation,Network Devices,4,0
+Microsoft Sentinel,Privilege Escalation,Containers,8,2
+Microsoft Sentinel,Privilege Escalation,IaaS,7,4
+Microsoft Sentinel,Privilege Escalation,SaaS,4,3
+Microsoft Sentinel,Privilege Escalation,Office Suite,5,2
+Microsoft Sentinel,Privilege Escalation,Identity Provider,11,8
+Google SecOps,Privilege Escalation,Windows,63,48
+Google SecOps,Privilege Escalation,Linux,33,12
+Google SecOps,Privilege Escalation,macOS,33,7
+Google SecOps,Privilege Escalation,ESXi,9,0
+Google SecOps,Privilege Escalation,Network Devices,4,0
+Google SecOps,Privilege Escalation,Containers,8,2
+Google SecOps,Privilege Escalation,IaaS,7,4
+Google SecOps,Privilege Escalation,SaaS,4,3
+Google SecOps,Privilege Escalation,Office Suite,5,2
+Google SecOps,Privilege Escalation,Identity Provider,11,8
+Elastic Security,Privilege Escalation,Windows,63,55
+Elastic Security,Privilege Escalation,Linux,33,30
+Elastic Security,Privilege Escalation,macOS,33,28
+Elastic Security,Privilege Escalation,ESXi,9,0
+Elastic Security,Privilege Escalation,Network Devices,4,0
+Elastic Security,Privilege Escalation,Containers,8,7
+Elastic Security,Privilege Escalation,IaaS,7,7
+Elastic Security,Privilege Escalation,SaaS,4,4
+Elastic Security,Privilege Escalation,Office Suite,5,3
+Elastic Security,Privilege Escalation,Identity Provider,11,10
+IBM QRadar,Privilege Escalation,Windows,63,48
+IBM QRadar,Privilege Escalation,Linux,33,12
+IBM QRadar,Privilege Escalation,macOS,33,7
+IBM QRadar,Privilege Escalation,ESXi,9,0
+IBM QRadar,Privilege Escalation,Network Devices,4,0
+IBM QRadar,Privilege Escalation,Containers,8,2
+IBM QRadar,Privilege Escalation,IaaS,7,4
+IBM QRadar,Privilege Escalation,SaaS,4,3
+IBM QRadar,Privilege Escalation,Office Suite,5,2
+IBM QRadar,Privilege Escalation,Identity Provider,11,8
+CrowdStrike Falcon Next-Gen SIEM,Privilege Escalation,Windows,63,48
+CrowdStrike Falcon Next-Gen SIEM,Privilege Escalation,Linux,33,12
+CrowdStrike Falcon Next-Gen SIEM,Privilege Escalation,macOS,33,7
+CrowdStrike Falcon Next-Gen SIEM,Privilege Escalation,ESXi,9,0
+CrowdStrike Falcon Next-Gen SIEM,Privilege Escalation,Network Devices,4,0
+CrowdStrike Falcon Next-Gen SIEM,Privilege Escalation,Containers,8,2
+CrowdStrike Falcon Next-Gen SIEM,Privilege Escalation,IaaS,7,4
+CrowdStrike Falcon Next-Gen SIEM,Privilege Escalation,SaaS,4,3
+CrowdStrike Falcon Next-Gen SIEM,Privilege Escalation,Office Suite,5,2
+CrowdStrike Falcon Next-Gen SIEM,Privilege Escalation,Identity Provider,11,8
+Palo Alto Cortex XSIAM,Privilege Escalation,Windows,63,48
+Palo Alto Cortex XSIAM,Privilege Escalation,Linux,33,12
+Palo Alto Cortex XSIAM,Privilege Escalation,macOS,33,7
+Palo Alto Cortex XSIAM,Privilege Escalation,ESXi,9,0
+Palo Alto Cortex XSIAM,Privilege Escalation,Network Devices,4,0
+Palo Alto Cortex XSIAM,Privilege Escalation,Containers,8,2
+Palo Alto Cortex XSIAM,Privilege Escalation,IaaS,7,4
+Palo Alto Cortex XSIAM,Privilege Escalation,SaaS,4,3
+Palo Alto Cortex XSIAM,Privilege Escalation,Office Suite,5,2
+Palo Alto Cortex XSIAM,Privilege Escalation,Identity Provider,11,8
+Sumo Logic Cloud SIEM,Privilege Escalation,Windows,63,48
+Sumo Logic Cloud SIEM,Privilege Escalation,Linux,33,12
+Sumo Logic Cloud SIEM,Privilege Escalation,macOS,33,7
+Sumo Logic Cloud SIEM,Privilege Escalation,ESXi,9,0
+Sumo Logic Cloud SIEM,Privilege Escalation,Network Devices,4,0
+Sumo Logic Cloud SIEM,Privilege Escalation,Containers,8,2
+Sumo Logic Cloud SIEM,Privilege Escalation,IaaS,7,4
+Sumo Logic Cloud SIEM,Privilege Escalation,SaaS,4,3
+Sumo Logic Cloud SIEM,Privilege Escalation,Office Suite,5,2
+Sumo Logic Cloud SIEM,Privilege Escalation,Identity Provider,11,8
+Exabeam (incl. LogRhythm),Privilege Escalation,Windows,63,0
+Exabeam (incl. LogRhythm),Privilege Escalation,Linux,33,0
+Exabeam (incl. LogRhythm),Privilege Escalation,macOS,33,0
+Exabeam (incl. LogRhythm),Privilege Escalation,ESXi,9,0
+Exabeam (incl. LogRhythm),Privilege Escalation,Network Devices,4,0
+Exabeam (incl. LogRhythm),Privilege Escalation,Containers,8,0
+Exabeam (incl. LogRhythm),Privilege Escalation,IaaS,7,0
+Exabeam (incl. LogRhythm),Privilege Escalation,SaaS,4,0
+Exabeam (incl. LogRhythm),Privilege Escalation,Office Suite,5,0
+Exabeam (incl. LogRhythm),Privilege Escalation,Identity Provider,11,0
+Securonix,Privilege Escalation,Windows,63,0
+Securonix,Privilege Escalation,Linux,33,0
+Securonix,Privilege Escalation,macOS,33,0
+Securonix,Privilege Escalation,ESXi,9,0
+Securonix,Privilege Escalation,Network Devices,4,0
+Securonix,Privilege Escalation,Containers,8,0
+Securonix,Privilege Escalation,IaaS,7,0
+Securonix,Privilege Escalation,SaaS,4,0
+Securonix,Privilege Escalation,Office Suite,5,0
+Securonix,Privilege Escalation,Identity Provider,11,0
+Splunk Enterprise Security,Stealth,Windows,132,90
+Splunk Enterprise Security,Stealth,Linux,83,41
+Splunk Enterprise Security,Stealth,macOS,77,38
+Splunk Enterprise Security,Stealth,ESXi,13,0
+Splunk Enterprise Security,Stealth,Network Devices,13,3
+Splunk Enterprise Security,Stealth,Containers,6,3
+Splunk Enterprise Security,Stealth,IaaS,3,3
+Splunk Enterprise Security,Stealth,SaaS,7,1
+Splunk Enterprise Security,Stealth,Office Suite,8,2
+Splunk Enterprise Security,Stealth,Identity Provider,4,2
+Microsoft Sentinel,Stealth,Windows,132,74
+Microsoft Sentinel,Stealth,Linux,83,18
+Microsoft Sentinel,Stealth,macOS,77,11
+Microsoft Sentinel,Stealth,ESXi,13,0
+Microsoft Sentinel,Stealth,Network Devices,13,1
+Microsoft Sentinel,Stealth,Containers,6,3
+Microsoft Sentinel,Stealth,IaaS,3,1
+Microsoft Sentinel,Stealth,SaaS,7,1
+Microsoft Sentinel,Stealth,Office Suite,8,2
+Microsoft Sentinel,Stealth,Identity Provider,4,2
+Google SecOps,Stealth,Windows,132,74
+Google SecOps,Stealth,Linux,83,18
+Google SecOps,Stealth,macOS,77,11
+Google SecOps,Stealth,ESXi,13,0
+Google SecOps,Stealth,Network Devices,13,1
+Google SecOps,Stealth,Containers,6,3
+Google SecOps,Stealth,IaaS,3,1
+Google SecOps,Stealth,SaaS,7,1
+Google SecOps,Stealth,Office Suite,8,2
+Google SecOps,Stealth,Identity Provider,4,2
+Elastic Security,Stealth,Windows,132,85
+Elastic Security,Stealth,Linux,83,41
+Elastic Security,Stealth,macOS,77,28
+Elastic Security,Stealth,ESXi,13,0
+Elastic Security,Stealth,Network Devices,13,1
+Elastic Security,Stealth,Containers,6,5
+Elastic Security,Stealth,IaaS,3,1
+Elastic Security,Stealth,SaaS,7,1
+Elastic Security,Stealth,Office Suite,8,5
+Elastic Security,Stealth,Identity Provider,4,2
+IBM QRadar,Stealth,Windows,132,74
+IBM QRadar,Stealth,Linux,83,18
+IBM QRadar,Stealth,macOS,77,11
+IBM QRadar,Stealth,ESXi,13,0
+IBM QRadar,Stealth,Network Devices,13,1
+IBM QRadar,Stealth,Containers,6,3
+IBM QRadar,Stealth,IaaS,3,1
+IBM QRadar,Stealth,SaaS,7,1
+IBM QRadar,Stealth,Office Suite,8,2
+IBM QRadar,Stealth,Identity Provider,4,2
+CrowdStrike Falcon Next-Gen SIEM,Stealth,Windows,132,74
+CrowdStrike Falcon Next-Gen SIEM,Stealth,Linux,83,18
+CrowdStrike Falcon Next-Gen SIEM,Stealth,macOS,77,11
+CrowdStrike Falcon Next-Gen SIEM,Stealth,ESXi,13,0
+CrowdStrike Falcon Next-Gen SIEM,Stealth,Network Devices,13,1
+CrowdStrike Falcon Next-Gen SIEM,Stealth,Containers,6,3
+CrowdStrike Falcon Next-Gen SIEM,Stealth,IaaS,3,1
+CrowdStrike Falcon Next-Gen SIEM,Stealth,SaaS,7,1
+CrowdStrike Falcon Next-Gen SIEM,Stealth,Office Suite,8,2
+CrowdStrike Falcon Next-Gen SIEM,Stealth,Identity Provider,4,2
+Palo Alto Cortex XSIAM,Stealth,Windows,132,74
+Palo Alto Cortex XSIAM,Stealth,Linux,83,18
+Palo Alto Cortex XSIAM,Stealth,macOS,77,11
+Palo Alto Cortex XSIAM,Stealth,ESXi,13,0
+Palo Alto Cortex XSIAM,Stealth,Network Devices,13,1
+Palo Alto Cortex XSIAM,Stealth,Containers,6,3
+Palo Alto Cortex XSIAM,Stealth,IaaS,3,1
+Palo Alto Cortex XSIAM,Stealth,SaaS,7,1
+Palo Alto Cortex XSIAM,Stealth,Office Suite,8,2
+Palo Alto Cortex XSIAM,Stealth,Identity Provider,4,2
+Sumo Logic Cloud SIEM,Stealth,Windows,132,74
+Sumo Logic Cloud SIEM,Stealth,Linux,83,18
+Sumo Logic Cloud SIEM,Stealth,macOS,77,11
+Sumo Logic Cloud SIEM,Stealth,ESXi,13,0
+Sumo Logic Cloud SIEM,Stealth,Network Devices,13,1
+Sumo Logic Cloud SIEM,Stealth,Containers,6,3
+Sumo Logic Cloud SIEM,Stealth,IaaS,3,1
+Sumo Logic Cloud SIEM,Stealth,SaaS,7,1
+Sumo Logic Cloud SIEM,Stealth,Office Suite,8,2
+Sumo Logic Cloud SIEM,Stealth,Identity Provider,4,2
+Exabeam (incl. LogRhythm),Stealth,Windows,132,0
+Exabeam (incl. LogRhythm),Stealth,Linux,83,0
+Exabeam (incl. LogRhythm),Stealth,macOS,77,0
+Exabeam (incl. LogRhythm),Stealth,ESXi,13,0
+Exabeam (incl. LogRhythm),Stealth,Network Devices,13,0
+Exabeam (incl. LogRhythm),Stealth,Containers,6,0
+Exabeam (incl. LogRhythm),Stealth,IaaS,3,0
+Exabeam (incl. LogRhythm),Stealth,SaaS,7,0
+Exabeam (incl. LogRhythm),Stealth,Office Suite,8,0
+Exabeam (incl. LogRhythm),Stealth,Identity Provider,4,0
+Securonix,Stealth,Windows,132,0
+Securonix,Stealth,Linux,83,0
+Securonix,Stealth,macOS,77,0
+Securonix,Stealth,ESXi,13,0
+Securonix,Stealth,Network Devices,13,0
+Securonix,Stealth,Containers,6,0
+Securonix,Stealth,IaaS,3,0
+Securonix,Stealth,SaaS,7,0
+Securonix,Stealth,Office Suite,8,0
+Securonix,Stealth,Identity Provider,4,0
+Splunk Enterprise Security,Defense Impairment,Windows,30,21
+Splunk Enterprise Security,Defense Impairment,Linux,15,10
+Splunk Enterprise Security,Defense Impairment,macOS,18,11
+Splunk Enterprise Security,Defense Impairment,ESXi,4,0
+Splunk Enterprise Security,Defense Impairment,Network Devices,13,3
+Splunk Enterprise Security,Defense Impairment,Containers,1,0
+Splunk Enterprise Security,Defense Impairment,IaaS,15,9
+Splunk Enterprise Security,Defense Impairment,SaaS,5,0
+Splunk Enterprise Security,Defense Impairment,Office Suite,3,1
+Splunk Enterprise Security,Defense Impairment,Identity Provider,7,4
+Microsoft Sentinel,Defense Impairment,Windows,30,17
+Microsoft Sentinel,Defense Impairment,Linux,15,7
+Microsoft Sentinel,Defense Impairment,macOS,18,4
+Microsoft Sentinel,Defense Impairment,ESXi,4,0
+Microsoft Sentinel,Defense Impairment,Network Devices,13,3
+Microsoft Sentinel,Defense Impairment,Containers,1,0
+Microsoft Sentinel,Defense Impairment,IaaS,15,7
+Microsoft Sentinel,Defense Impairment,SaaS,5,0
+Microsoft Sentinel,Defense Impairment,Office Suite,3,1
+Microsoft Sentinel,Defense Impairment,Identity Provider,7,3
+Google SecOps,Defense Impairment,Windows,30,17
+Google SecOps,Defense Impairment,Linux,15,7
+Google SecOps,Defense Impairment,macOS,18,4
+Google SecOps,Defense Impairment,ESXi,4,0
+Google SecOps,Defense Impairment,Network Devices,13,3
+Google SecOps,Defense Impairment,Containers,1,0
+Google SecOps,Defense Impairment,IaaS,15,7
+Google SecOps,Defense Impairment,SaaS,5,0
+Google SecOps,Defense Impairment,Office Suite,3,1
+Google SecOps,Defense Impairment,Identity Provider,7,3
+Elastic Security,Defense Impairment,Windows,30,21
+Elastic Security,Defense Impairment,Linux,15,11
+Elastic Security,Defense Impairment,macOS,18,7
+Elastic Security,Defense Impairment,ESXi,4,0
+Elastic Security,Defense Impairment,Network Devices,13,3
+Elastic Security,Defense Impairment,Containers,1,0
+Elastic Security,Defense Impairment,IaaS,15,13
+Elastic Security,Defense Impairment,SaaS,5,1
+Elastic Security,Defense Impairment,Office Suite,3,1
+Elastic Security,Defense Impairment,Identity Provider,7,6
+IBM QRadar,Defense Impairment,Windows,30,17
+IBM QRadar,Defense Impairment,Linux,15,7
+IBM QRadar,Defense Impairment,macOS,18,4
+IBM QRadar,Defense Impairment,ESXi,4,0
+IBM QRadar,Defense Impairment,Network Devices,13,3
+IBM QRadar,Defense Impairment,Containers,1,0
+IBM QRadar,Defense Impairment,IaaS,15,7
+IBM QRadar,Defense Impairment,SaaS,5,0
+IBM QRadar,Defense Impairment,Office Suite,3,1
+IBM QRadar,Defense Impairment,Identity Provider,7,3
+CrowdStrike Falcon Next-Gen SIEM,Defense Impairment,Windows,30,17
+CrowdStrike Falcon Next-Gen SIEM,Defense Impairment,Linux,15,7
+CrowdStrike Falcon Next-Gen SIEM,Defense Impairment,macOS,18,4
+CrowdStrike Falcon Next-Gen SIEM,Defense Impairment,ESXi,4,0
+CrowdStrike Falcon Next-Gen SIEM,Defense Impairment,Network Devices,13,3
+CrowdStrike Falcon Next-Gen SIEM,Defense Impairment,Containers,1,0
+CrowdStrike Falcon Next-Gen SIEM,Defense Impairment,IaaS,15,7
+CrowdStrike Falcon Next-Gen SIEM,Defense Impairment,SaaS,5,0
+CrowdStrike Falcon Next-Gen SIEM,Defense Impairment,Office Suite,3,1
+CrowdStrike Falcon Next-Gen SIEM,Defense Impairment,Identity Provider,7,3
+Palo Alto Cortex XSIAM,Defense Impairment,Windows,30,17
+Palo Alto Cortex XSIAM,Defense Impairment,Linux,15,7
+Palo Alto Cortex XSIAM,Defense Impairment,macOS,18,4
+Palo Alto Cortex XSIAM,Defense Impairment,ESXi,4,0
+Palo Alto Cortex XSIAM,Defense Impairment,Network Devices,13,3
+Palo Alto Cortex XSIAM,Defense Impairment,Containers,1,0
+Palo Alto Cortex XSIAM,Defense Impairment,IaaS,15,7
+Palo Alto Cortex XSIAM,Defense Impairment,SaaS,5,0
+Palo Alto Cortex XSIAM,Defense Impairment,Office Suite,3,1
+Palo Alto Cortex XSIAM,Defense Impairment,Identity Provider,7,3
+Sumo Logic Cloud SIEM,Defense Impairment,Windows,30,17
+Sumo Logic Cloud SIEM,Defense Impairment,Linux,15,7
+Sumo Logic Cloud SIEM,Defense Impairment,macOS,18,4
+Sumo Logic Cloud SIEM,Defense Impairment,ESXi,4,0
+Sumo Logic Cloud SIEM,Defense Impairment,Network Devices,13,3
+Sumo Logic Cloud SIEM,Defense Impairment,Containers,1,0
+Sumo Logic Cloud SIEM,Defense Impairment,IaaS,15,7
+Sumo Logic Cloud SIEM,Defense Impairment,SaaS,5,0
+Sumo Logic Cloud SIEM,Defense Impairment,Office Suite,3,1
+Sumo Logic Cloud SIEM,Defense Impairment,Identity Provider,7,3
+Exabeam (incl. LogRhythm),Defense Impairment,Windows,30,0
+Exabeam (incl. LogRhythm),Defense Impairment,Linux,15,0
+Exabeam (incl. LogRhythm),Defense Impairment,macOS,18,0
+Exabeam (incl. LogRhythm),Defense Impairment,ESXi,4,0
+Exabeam (incl. LogRhythm),Defense Impairment,Network Devices,13,0
+Exabeam (incl. LogRhythm),Defense Impairment,Containers,1,0
+Exabeam (incl. LogRhythm),Defense Impairment,IaaS,15,0
+Exabeam (incl. LogRhythm),Defense Impairment,SaaS,5,0
+Exabeam (incl. LogRhythm),Defense Impairment,Office Suite,3,0
+Exabeam (incl. LogRhythm),Defense Impairment,Identity Provider,7,0
+Securonix,Defense Impairment,Windows,30,0
+Securonix,Defense Impairment,Linux,15,0
+Securonix,Defense Impairment,macOS,18,0
+Securonix,Defense Impairment,ESXi,4,0
+Securonix,Defense Impairment,Network Devices,13,0
+Securonix,Defense Impairment,Containers,1,0
+Securonix,Defense Impairment,IaaS,15,0
+Securonix,Defense Impairment,SaaS,5,0
+Securonix,Defense Impairment,Office Suite,3,0
+Securonix,Defense Impairment,Identity Provider,7,0
+Splunk Enterprise Security,Credential Access,Windows,52,41
+Splunk Enterprise Security,Credential Access,Linux,38,23
+Splunk Enterprise Security,Credential Access,macOS,36,19
+Splunk Enterprise Security,Credential Access,Network Devices,12,6
+Splunk Enterprise Security,Credential Access,Containers,6,2
+Splunk Enterprise Security,Credential Access,IaaS,15,8
+Splunk Enterprise Security,Credential Access,SaaS,15,2
+Splunk Enterprise Security,Credential Access,Office Suite,10,1
+Splunk Enterprise Security,Credential Access,Identity Provider,17,9
+Microsoft Sentinel,Credential Access,Windows,52,34
+Microsoft Sentinel,Credential Access,Linux,38,7
+Microsoft Sentinel,Credential Access,macOS,36,5
+Microsoft Sentinel,Credential Access,Network Devices,12,5
+Microsoft Sentinel,Credential Access,Containers,6,2
+Microsoft Sentinel,Credential Access,IaaS,15,7
+Microsoft Sentinel,Credential Access,SaaS,15,1
+Microsoft Sentinel,Credential Access,Office Suite,10,1
+Microsoft Sentinel,Credential Access,Identity Provider,17,6
+Google SecOps,Credential Access,Windows,52,34
+Google SecOps,Credential Access,Linux,38,7
+Google SecOps,Credential Access,macOS,36,5
+Google SecOps,Credential Access,Network Devices,12,5
+Google SecOps,Credential Access,Containers,6,2
+Google SecOps,Credential Access,IaaS,15,7
+Google SecOps,Credential Access,SaaS,15,1
+Google SecOps,Credential Access,Office Suite,10,1
+Google SecOps,Credential Access,Identity Provider,17,6
+Elastic Security,Credential Access,Windows,52,38
+Elastic Security,Credential Access,Linux,38,20
+Elastic Security,Credential Access,macOS,36,20
+Elastic Security,Credential Access,Network Devices,12,6
+Elastic Security,Credential Access,Containers,6,4
+Elastic Security,Credential Access,IaaS,15,14
+Elastic Security,Credential Access,SaaS,15,9
+Elastic Security,Credential Access,Office Suite,10,4
+Elastic Security,Credential Access,Identity Provider,17,15
+IBM QRadar,Credential Access,Windows,52,34
+IBM QRadar,Credential Access,Linux,38,7
+IBM QRadar,Credential Access,macOS,36,5
+IBM QRadar,Credential Access,Network Devices,12,5
+IBM QRadar,Credential Access,Containers,6,2
+IBM QRadar,Credential Access,IaaS,15,7
+IBM QRadar,Credential Access,SaaS,15,1
+IBM QRadar,Credential Access,Office Suite,10,1
+IBM QRadar,Credential Access,Identity Provider,17,6
+CrowdStrike Falcon Next-Gen SIEM,Credential Access,Windows,52,34
+CrowdStrike Falcon Next-Gen SIEM,Credential Access,Linux,38,7
+CrowdStrike Falcon Next-Gen SIEM,Credential Access,macOS,36,5
+CrowdStrike Falcon Next-Gen SIEM,Credential Access,Network Devices,12,5
+CrowdStrike Falcon Next-Gen SIEM,Credential Access,Containers,6,2
+CrowdStrike Falcon Next-Gen SIEM,Credential Access,IaaS,15,7
+CrowdStrike Falcon Next-Gen SIEM,Credential Access,SaaS,15,1
+CrowdStrike Falcon Next-Gen SIEM,Credential Access,Office Suite,10,1
+CrowdStrike Falcon Next-Gen SIEM,Credential Access,Identity Provider,17,6
+Palo Alto Cortex XSIAM,Credential Access,Windows,52,34
+Palo Alto Cortex XSIAM,Credential Access,Linux,38,7
+Palo Alto Cortex XSIAM,Credential Access,macOS,36,5
+Palo Alto Cortex XSIAM,Credential Access,Network Devices,12,5
+Palo Alto Cortex XSIAM,Credential Access,Containers,6,2
+Palo Alto Cortex XSIAM,Credential Access,IaaS,15,7
+Palo Alto Cortex XSIAM,Credential Access,SaaS,15,1
+Palo Alto Cortex XSIAM,Credential Access,Office Suite,10,1
+Palo Alto Cortex XSIAM,Credential Access,Identity Provider,17,6
+Sumo Logic Cloud SIEM,Credential Access,Windows,52,34
+Sumo Logic Cloud SIEM,Credential Access,Linux,38,7
+Sumo Logic Cloud SIEM,Credential Access,macOS,36,5
+Sumo Logic Cloud SIEM,Credential Access,Network Devices,12,5
+Sumo Logic Cloud SIEM,Credential Access,Containers,6,2
+Sumo Logic Cloud SIEM,Credential Access,IaaS,15,7
+Sumo Logic Cloud SIEM,Credential Access,SaaS,15,1
+Sumo Logic Cloud SIEM,Credential Access,Office Suite,10,1
+Sumo Logic Cloud SIEM,Credential Access,Identity Provider,17,6
+Exabeam (incl. LogRhythm),Credential Access,Windows,52,0
+Exabeam (incl. LogRhythm),Credential Access,Linux,38,0
+Exabeam (incl. LogRhythm),Credential Access,macOS,36,0
+Exabeam (incl. LogRhythm),Credential Access,Network Devices,12,0
+Exabeam (incl. LogRhythm),Credential Access,Containers,6,0
+Exabeam (incl. LogRhythm),Credential Access,IaaS,15,0
+Exabeam (incl. LogRhythm),Credential Access,SaaS,15,0
+Exabeam (incl. LogRhythm),Credential Access,Office Suite,10,0
+Exabeam (incl. LogRhythm),Credential Access,Identity Provider,17,0
+Securonix,Credential Access,Windows,52,0
+Securonix,Credential Access,Linux,38,0
+Securonix,Credential Access,macOS,36,0
+Securonix,Credential Access,Network Devices,12,0
+Securonix,Credential Access,Containers,6,0
+Securonix,Credential Access,IaaS,15,0
+Securonix,Credential Access,SaaS,15,0
+Securonix,Credential Access,Office Suite,10,0
+Securonix,Credential Access,Identity Provider,17,0
+Splunk Enterprise Security,Discovery,Windows,42,36
+Splunk Enterprise Security,Discovery,Linux,38,26
+Splunk Enterprise Security,Discovery,macOS,38,27
+Splunk Enterprise Security,Discovery,ESXi,14,0
+Splunk Enterprise Security,Discovery,Network Devices,10,10
+Splunk Enterprise Security,Discovery,Containers,2,2
+Splunk Enterprise Security,Discovery,IaaS,14,9
+Splunk Enterprise Security,Discovery,SaaS,6,1
+Splunk Enterprise Security,Discovery,Office Suite,6,2
+Splunk Enterprise Security,Discovery,Identity Provider,5,2
+Microsoft Sentinel,Discovery,Windows,42,30
+Microsoft Sentinel,Discovery,Linux,38,14
+Microsoft Sentinel,Discovery,macOS,38,11
+Microsoft Sentinel,Discovery,ESXi,14,0
+Microsoft Sentinel,Discovery,Network Devices,10,10
+Microsoft Sentinel,Discovery,Containers,2,2
+Microsoft Sentinel,Discovery,IaaS,14,3
+Microsoft Sentinel,Discovery,SaaS,6,1
+Microsoft Sentinel,Discovery,Office Suite,6,0
+Microsoft Sentinel,Discovery,Identity Provider,5,2
+Google SecOps,Discovery,Windows,42,30
+Google SecOps,Discovery,Linux,38,14
+Google SecOps,Discovery,macOS,38,11
+Google SecOps,Discovery,ESXi,14,0
+Google SecOps,Discovery,Network Devices,10,10
+Google SecOps,Discovery,Containers,2,2
+Google SecOps,Discovery,IaaS,14,3
+Google SecOps,Discovery,SaaS,6,1
+Google SecOps,Discovery,Office Suite,6,0
+Google SecOps,Discovery,Identity Provider,5,2
+Elastic Security,Discovery,Windows,42,33
+Elastic Security,Discovery,Linux,38,20
+Elastic Security,Discovery,macOS,38,19
+Elastic Security,Discovery,ESXi,14,1
+Elastic Security,Discovery,Network Devices,10,10
+Elastic Security,Discovery,Containers,2,2
+Elastic Security,Discovery,IaaS,14,11
+Elastic Security,Discovery,SaaS,6,5
+Elastic Security,Discovery,Office Suite,6,0
+Elastic Security,Discovery,Identity Provider,5,4
+IBM QRadar,Discovery,Windows,42,30
+IBM QRadar,Discovery,Linux,38,14
+IBM QRadar,Discovery,macOS,38,11
+IBM QRadar,Discovery,ESXi,14,0
+IBM QRadar,Discovery,Network Devices,10,10
+IBM QRadar,Discovery,Containers,2,2
+IBM QRadar,Discovery,IaaS,14,3
+IBM QRadar,Discovery,SaaS,6,1
+IBM QRadar,Discovery,Office Suite,6,0
+IBM QRadar,Discovery,Identity Provider,5,2
+CrowdStrike Falcon Next-Gen SIEM,Discovery,Windows,42,30
+CrowdStrike Falcon Next-Gen SIEM,Discovery,Linux,38,14
+CrowdStrike Falcon Next-Gen SIEM,Discovery,macOS,38,11
+CrowdStrike Falcon Next-Gen SIEM,Discovery,ESXi,14,0
+CrowdStrike Falcon Next-Gen SIEM,Discovery,Network Devices,10,10
+CrowdStrike Falcon Next-Gen SIEM,Discovery,Containers,2,2
+CrowdStrike Falcon Next-Gen SIEM,Discovery,IaaS,14,3
+CrowdStrike Falcon Next-Gen SIEM,Discovery,SaaS,6,1
+CrowdStrike Falcon Next-Gen SIEM,Discovery,Office Suite,6,0
+CrowdStrike Falcon Next-Gen SIEM,Discovery,Identity Provider,5,2
+Palo Alto Cortex XSIAM,Discovery,Windows,42,30
+Palo Alto Cortex XSIAM,Discovery,Linux,38,14
+Palo Alto Cortex XSIAM,Discovery,macOS,38,11
+Palo Alto Cortex XSIAM,Discovery,ESXi,14,0
+Palo Alto Cortex XSIAM,Discovery,Network Devices,10,10
+Palo Alto Cortex XSIAM,Discovery,Containers,2,2
+Palo Alto Cortex XSIAM,Discovery,IaaS,14,3
+Palo Alto Cortex XSIAM,Discovery,SaaS,6,1
+Palo Alto Cortex XSIAM,Discovery,Office Suite,6,0
+Palo Alto Cortex XSIAM,Discovery,Identity Provider,5,2
+Sumo Logic Cloud SIEM,Discovery,Windows,42,30
+Sumo Logic Cloud SIEM,Discovery,Linux,38,14
+Sumo Logic Cloud SIEM,Discovery,macOS,38,11
+Sumo Logic Cloud SIEM,Discovery,ESXi,14,0
+Sumo Logic Cloud SIEM,Discovery,Network Devices,10,10
+Sumo Logic Cloud SIEM,Discovery,Containers,2,2
+Sumo Logic Cloud SIEM,Discovery,IaaS,14,3
+Sumo Logic Cloud SIEM,Discovery,SaaS,6,1
+Sumo Logic Cloud SIEM,Discovery,Office Suite,6,0
+Sumo Logic Cloud SIEM,Discovery,Identity Provider,5,2
+Exabeam (incl. LogRhythm),Discovery,Windows,42,0
+Exabeam (incl. LogRhythm),Discovery,Linux,38,0
+Exabeam (incl. LogRhythm),Discovery,macOS,38,0
+Exabeam (incl. LogRhythm),Discovery,ESXi,14,0
+Exabeam (incl. LogRhythm),Discovery,Network Devices,10,0
+Exabeam (incl. LogRhythm),Discovery,Containers,2,0
+Exabeam (incl. LogRhythm),Discovery,IaaS,14,0
+Exabeam (incl. LogRhythm),Discovery,SaaS,6,0
+Exabeam (incl. LogRhythm),Discovery,Office Suite,6,0
+Exabeam (incl. LogRhythm),Discovery,Identity Provider,5,0
+Securonix,Discovery,Windows,42,0
+Securonix,Discovery,Linux,38,0
+Securonix,Discovery,macOS,38,0
+Securonix,Discovery,ESXi,14,0
+Securonix,Discovery,Network Devices,10,0
+Securonix,Discovery,Containers,2,0
+Securonix,Discovery,IaaS,14,0
+Securonix,Discovery,SaaS,6,0
+Securonix,Discovery,Office Suite,6,0
+Securonix,Discovery,Identity Provider,5,0
+Splunk Enterprise Security,Lateral Movement,Windows,17,15
+Splunk Enterprise Security,Lateral Movement,Linux,11,5
+Splunk Enterprise Security,Lateral Movement,macOS,10,4
+Splunk Enterprise Security,Lateral Movement,ESXi,4,3
+Splunk Enterprise Security,Lateral Movement,Network Devices,1,0
+Splunk Enterprise Security,Lateral Movement,Containers,2,0
+Splunk Enterprise Security,Lateral Movement,IaaS,6,4
+Splunk Enterprise Security,Lateral Movement,SaaS,7,0
+Splunk Enterprise Security,Lateral Movement,Office Suite,6,0
+Splunk Enterprise Security,Lateral Movement,Identity Provider,3,0
+Microsoft Sentinel,Lateral Movement,Windows,17,14
+Microsoft Sentinel,Lateral Movement,Linux,11,2
+Microsoft Sentinel,Lateral Movement,macOS,10,2
+Microsoft Sentinel,Lateral Movement,ESXi,4,2
+Microsoft Sentinel,Lateral Movement,Network Devices,1,0
+Microsoft Sentinel,Lateral Movement,Containers,2,0
+Microsoft Sentinel,Lateral Movement,IaaS,6,4
+Microsoft Sentinel,Lateral Movement,SaaS,7,0
+Microsoft Sentinel,Lateral Movement,Office Suite,6,0
+Microsoft Sentinel,Lateral Movement,Identity Provider,3,0
+Google SecOps,Lateral Movement,Windows,17,14
+Google SecOps,Lateral Movement,Linux,11,2
+Google SecOps,Lateral Movement,macOS,10,2
+Google SecOps,Lateral Movement,ESXi,4,2
+Google SecOps,Lateral Movement,Network Devices,1,0
+Google SecOps,Lateral Movement,Containers,2,0
+Google SecOps,Lateral Movement,IaaS,6,4
+Google SecOps,Lateral Movement,SaaS,7,0
+Google SecOps,Lateral Movement,Office Suite,6,0
+Google SecOps,Lateral Movement,Identity Provider,3,0
+Elastic Security,Lateral Movement,Windows,17,15
+Elastic Security,Lateral Movement,Linux,11,9
+Elastic Security,Lateral Movement,macOS,10,7
+Elastic Security,Lateral Movement,ESXi,4,2
+Elastic Security,Lateral Movement,Network Devices,1,0
+Elastic Security,Lateral Movement,Containers,2,2
+Elastic Security,Lateral Movement,IaaS,6,6
+Elastic Security,Lateral Movement,SaaS,7,5
+Elastic Security,Lateral Movement,Office Suite,6,0
+Elastic Security,Lateral Movement,Identity Provider,3,2
+IBM QRadar,Lateral Movement,Windows,17,14
+IBM QRadar,Lateral Movement,Linux,11,2
+IBM QRadar,Lateral Movement,macOS,10,2
+IBM QRadar,Lateral Movement,ESXi,4,2
+IBM QRadar,Lateral Movement,Network Devices,1,0
+IBM QRadar,Lateral Movement,Containers,2,0
+IBM QRadar,Lateral Movement,IaaS,6,4
+IBM QRadar,Lateral Movement,SaaS,7,0
+IBM QRadar,Lateral Movement,Office Suite,6,0
+IBM QRadar,Lateral Movement,Identity Provider,3,0
+CrowdStrike Falcon Next-Gen SIEM,Lateral Movement,Windows,17,14
+CrowdStrike Falcon Next-Gen SIEM,Lateral Movement,Linux,11,2
+CrowdStrike Falcon Next-Gen SIEM,Lateral Movement,macOS,10,2
+CrowdStrike Falcon Next-Gen SIEM,Lateral Movement,ESXi,4,2
+CrowdStrike Falcon Next-Gen SIEM,Lateral Movement,Network Devices,1,0
+CrowdStrike Falcon Next-Gen SIEM,Lateral Movement,Containers,2,0
+CrowdStrike Falcon Next-Gen SIEM,Lateral Movement,IaaS,6,4
+CrowdStrike Falcon Next-Gen SIEM,Lateral Movement,SaaS,7,0
+CrowdStrike Falcon Next-Gen SIEM,Lateral Movement,Office Suite,6,0
+CrowdStrike Falcon Next-Gen SIEM,Lateral Movement,Identity Provider,3,0
+Palo Alto Cortex XSIAM,Lateral Movement,Windows,17,14
+Palo Alto Cortex XSIAM,Lateral Movement,Linux,11,2
+Palo Alto Cortex XSIAM,Lateral Movement,macOS,10,2
+Palo Alto Cortex XSIAM,Lateral Movement,ESXi,4,2
+Palo Alto Cortex XSIAM,Lateral Movement,Network Devices,1,0
+Palo Alto Cortex XSIAM,Lateral Movement,Containers,2,0
+Palo Alto Cortex XSIAM,Lateral Movement,IaaS,6,4
+Palo Alto Cortex XSIAM,Lateral Movement,SaaS,7,0
+Palo Alto Cortex XSIAM,Lateral Movement,Office Suite,6,0
+Palo Alto Cortex XSIAM,Lateral Movement,Identity Provider,3,0
+Sumo Logic Cloud SIEM,Lateral Movement,Windows,17,14
+Sumo Logic Cloud SIEM,Lateral Movement,Linux,11,2
+Sumo Logic Cloud SIEM,Lateral Movement,macOS,10,2
+Sumo Logic Cloud SIEM,Lateral Movement,ESXi,4,2
+Sumo Logic Cloud SIEM,Lateral Movement,Network Devices,1,0
+Sumo Logic Cloud SIEM,Lateral Movement,Containers,2,0
+Sumo Logic Cloud SIEM,Lateral Movement,IaaS,6,4
+Sumo Logic Cloud SIEM,Lateral Movement,SaaS,7,0
+Sumo Logic Cloud SIEM,Lateral Movement,Office Suite,6,0
+Sumo Logic Cloud SIEM,Lateral Movement,Identity Provider,3,0
+Exabeam (incl. LogRhythm),Lateral Movement,Windows,17,0
+Exabeam (incl. LogRhythm),Lateral Movement,Linux,11,0
+Exabeam (incl. LogRhythm),Lateral Movement,macOS,10,0
+Exabeam (incl. LogRhythm),Lateral Movement,ESXi,4,0
+Exabeam (incl. LogRhythm),Lateral Movement,Network Devices,1,0
+Exabeam (incl. LogRhythm),Lateral Movement,Containers,2,0
+Exabeam (incl. LogRhythm),Lateral Movement,IaaS,6,0
+Exabeam (incl. LogRhythm),Lateral Movement,SaaS,7,0
+Exabeam (incl. LogRhythm),Lateral Movement,Office Suite,6,0
+Exabeam (incl. LogRhythm),Lateral Movement,Identity Provider,3,0
+Securonix,Lateral Movement,Windows,17,0
+Securonix,Lateral Movement,Linux,11,0
+Securonix,Lateral Movement,macOS,10,0
+Securonix,Lateral Movement,ESXi,4,0
+Securonix,Lateral Movement,Network Devices,1,0
+Securonix,Lateral Movement,Containers,2,0
+Securonix,Lateral Movement,IaaS,6,0
+Securonix,Lateral Movement,SaaS,7,0
+Securonix,Lateral Movement,Office Suite,6,0
+Securonix,Lateral Movement,Identity Provider,3,0
+Splunk Enterprise Security,Collection,Windows,32,24
+Splunk Enterprise Security,Collection,Linux,27,16
+Splunk Enterprise Security,Collection,macOS,27,13
+Splunk Enterprise Security,Collection,ESXi,4,0
+Splunk Enterprise Security,Collection,Network Devices,8,3
+Splunk Enterprise Security,Collection,IaaS,4,2
+Splunk Enterprise Security,Collection,SaaS,8,2
+Splunk Enterprise Security,Collection,Office Suite,5,4
+Microsoft Sentinel,Collection,Windows,32,19
+Microsoft Sentinel,Collection,Linux,27,7
+Microsoft Sentinel,Collection,macOS,27,4
+Microsoft Sentinel,Collection,ESXi,4,0
+Microsoft Sentinel,Collection,Network Devices,8,3
+Microsoft Sentinel,Collection,IaaS,4,1
+Microsoft Sentinel,Collection,SaaS,8,2
+Microsoft Sentinel,Collection,Office Suite,5,2
+Google SecOps,Collection,Windows,32,19
+Google SecOps,Collection,Linux,27,7
+Google SecOps,Collection,macOS,27,4
+Google SecOps,Collection,ESXi,4,0
+Google SecOps,Collection,Network Devices,8,3
+Google SecOps,Collection,IaaS,4,1
+Google SecOps,Collection,SaaS,8,2
+Google SecOps,Collection,Office Suite,5,2
+Elastic Security,Collection,Windows,32,24
+Elastic Security,Collection,Linux,27,16
+Elastic Security,Collection,macOS,27,13
+Elastic Security,Collection,ESXi,4,0
+Elastic Security,Collection,Network Devices,8,5
+Elastic Security,Collection,IaaS,4,4
+Elastic Security,Collection,SaaS,8,3
+Elastic Security,Collection,Office Suite,5,4
+IBM QRadar,Collection,Windows,32,19
+IBM QRadar,Collection,Linux,27,7
+IBM QRadar,Collection,macOS,27,4
+IBM QRadar,Collection,ESXi,4,0
+IBM QRadar,Collection,Network Devices,8,3
+IBM QRadar,Collection,IaaS,4,1
+IBM QRadar,Collection,SaaS,8,2
+IBM QRadar,Collection,Office Suite,5,2
+CrowdStrike Falcon Next-Gen SIEM,Collection,Windows,32,19
+CrowdStrike Falcon Next-Gen SIEM,Collection,Linux,27,7
+CrowdStrike Falcon Next-Gen SIEM,Collection,macOS,27,4
+CrowdStrike Falcon Next-Gen SIEM,Collection,ESXi,4,0
+CrowdStrike Falcon Next-Gen SIEM,Collection,Network Devices,8,3
+CrowdStrike Falcon Next-Gen SIEM,Collection,IaaS,4,1
+CrowdStrike Falcon Next-Gen SIEM,Collection,SaaS,8,2
+CrowdStrike Falcon Next-Gen SIEM,Collection,Office Suite,5,2
+Palo Alto Cortex XSIAM,Collection,Windows,32,19
+Palo Alto Cortex XSIAM,Collection,Linux,27,7
+Palo Alto Cortex XSIAM,Collection,macOS,27,4
+Palo Alto Cortex XSIAM,Collection,ESXi,4,0
+Palo Alto Cortex XSIAM,Collection,Network Devices,8,3
+Palo Alto Cortex XSIAM,Collection,IaaS,4,1
+Palo Alto Cortex XSIAM,Collection,SaaS,8,2
+Palo Alto Cortex XSIAM,Collection,Office Suite,5,2
+Sumo Logic Cloud SIEM,Collection,Windows,32,19
+Sumo Logic Cloud SIEM,Collection,Linux,27,7
+Sumo Logic Cloud SIEM,Collection,macOS,27,4
+Sumo Logic Cloud SIEM,Collection,ESXi,4,0
+Sumo Logic Cloud SIEM,Collection,Network Devices,8,3
+Sumo Logic Cloud SIEM,Collection,IaaS,4,1
+Sumo Logic Cloud SIEM,Collection,SaaS,8,2
+Sumo Logic Cloud SIEM,Collection,Office Suite,5,2
+Exabeam (incl. LogRhythm),Collection,Windows,32,0
+Exabeam (incl. LogRhythm),Collection,Linux,27,0
+Exabeam (incl. LogRhythm),Collection,macOS,27,0
+Exabeam (incl. LogRhythm),Collection,ESXi,4,0
+Exabeam (incl. LogRhythm),Collection,Network Devices,8,0
+Exabeam (incl. LogRhythm),Collection,IaaS,4,0
+Exabeam (incl. LogRhythm),Collection,SaaS,8,0
+Exabeam (incl. LogRhythm),Collection,Office Suite,5,0
+Securonix,Collection,Windows,32,0
+Securonix,Collection,Linux,27,0
+Securonix,Collection,macOS,27,0
+Securonix,Collection,ESXi,4,0
+Securonix,Collection,Network Devices,8,0
+Securonix,Collection,IaaS,4,0
+Securonix,Collection,SaaS,8,0
+Securonix,Collection,Office Suite,5,0
+Splunk Enterprise Security,Command and Control,Windows,45,28
+Splunk Enterprise Security,Command and Control,Linux,45,25
+Splunk Enterprise Security,Command and Control,macOS,45,26
+Splunk Enterprise Security,Command and Control,ESXi,31,17
+Splunk Enterprise Security,Command and Control,Network Devices,18,11
+Microsoft Sentinel,Command and Control,Windows,45,23
+Microsoft Sentinel,Command and Control,Linux,45,14
+Microsoft Sentinel,Command and Control,macOS,45,11
+Microsoft Sentinel,Command and Control,ESXi,31,8
+Microsoft Sentinel,Command and Control,Network Devices,18,4
+Google SecOps,Command and Control,Windows,45,23
+Google SecOps,Command and Control,Linux,45,14
+Google SecOps,Command and Control,macOS,45,11
+Google SecOps,Command and Control,ESXi,31,8
+Google SecOps,Command and Control,Network Devices,18,4
+Elastic Security,Command and Control,Windows,45,26
+Elastic Security,Command and Control,Linux,45,28
+Elastic Security,Command and Control,macOS,45,22
+Elastic Security,Command and Control,ESXi,31,14
+Elastic Security,Command and Control,Network Devices,18,9
+IBM QRadar,Command and Control,Windows,45,23
+IBM QRadar,Command and Control,Linux,45,14
+IBM QRadar,Command and Control,macOS,45,11
+IBM QRadar,Command and Control,ESXi,31,8
+IBM QRadar,Command and Control,Network Devices,18,4
+CrowdStrike Falcon Next-Gen SIEM,Command and Control,Windows,45,23
+CrowdStrike Falcon Next-Gen SIEM,Command and Control,Linux,45,14
+CrowdStrike Falcon Next-Gen SIEM,Command and Control,macOS,45,11
+CrowdStrike Falcon Next-Gen SIEM,Command and Control,ESXi,31,8
+CrowdStrike Falcon Next-Gen SIEM,Command and Control,Network Devices,18,4
+Palo Alto Cortex XSIAM,Command and Control,Windows,45,23
+Palo Alto Cortex XSIAM,Command and Control,Linux,45,14
+Palo Alto Cortex XSIAM,Command and Control,macOS,45,11
+Palo Alto Cortex XSIAM,Command and Control,ESXi,31,8
+Palo Alto Cortex XSIAM,Command and Control,Network Devices,18,4
+Sumo Logic Cloud SIEM,Command and Control,Windows,45,23
+Sumo Logic Cloud SIEM,Command and Control,Linux,45,14
+Sumo Logic Cloud SIEM,Command and Control,macOS,45,11
+Sumo Logic Cloud SIEM,Command and Control,ESXi,31,8
+Sumo Logic Cloud SIEM,Command and Control,Network Devices,18,4
+Exabeam (incl. LogRhythm),Command and Control,Windows,45,0
+Exabeam (incl. LogRhythm),Command and Control,Linux,45,0
+Exabeam (incl. LogRhythm),Command and Control,macOS,45,0
+Exabeam (incl. LogRhythm),Command and Control,ESXi,31,0
+Exabeam (incl. LogRhythm),Command and Control,Network Devices,18,0
+Securonix,Command and Control,Windows,45,0
+Securonix,Command and Control,Linux,45,0
+Securonix,Command and Control,macOS,45,0
+Securonix,Command and Control,ESXi,31,0
+Securonix,Command and Control,Network Devices,18,0
+Splunk Enterprise Security,Exfiltration,Windows,18,11
+Splunk Enterprise Security,Exfiltration,Linux,18,9
+Splunk Enterprise Security,Exfiltration,macOS,17,8
+Splunk Enterprise Security,Exfiltration,ESXi,10,5
+Splunk Enterprise Security,Exfiltration,Network Devices,2,2
+Splunk Enterprise Security,Exfiltration,IaaS,3,3
+Splunk Enterprise Security,Exfiltration,SaaS,4,2
+Splunk Enterprise Security,Exfiltration,Office Suite,1,1
+Microsoft Sentinel,Exfiltration,Windows,18,8
+Microsoft Sentinel,Exfiltration,Linux,18,6
+Microsoft Sentinel,Exfiltration,macOS,17,5
+Microsoft Sentinel,Exfiltration,ESXi,10,3
+Microsoft Sentinel,Exfiltration,Network Devices,2,1
+Microsoft Sentinel,Exfiltration,IaaS,3,2
+Microsoft Sentinel,Exfiltration,SaaS,4,2
+Microsoft Sentinel,Exfiltration,Office Suite,1,1
+Google SecOps,Exfiltration,Windows,18,8
+Google SecOps,Exfiltration,Linux,18,6
+Google SecOps,Exfiltration,macOS,17,5
+Google SecOps,Exfiltration,ESXi,10,3
+Google SecOps,Exfiltration,Network Devices,2,1
+Google SecOps,Exfiltration,IaaS,3,2
+Google SecOps,Exfiltration,SaaS,4,2
+Google SecOps,Exfiltration,Office Suite,1,1
+Elastic Security,Exfiltration,Windows,18,12
+Elastic Security,Exfiltration,Linux,18,9
+Elastic Security,Exfiltration,macOS,17,11
+Elastic Security,Exfiltration,ESXi,10,4
+Elastic Security,Exfiltration,Network Devices,2,1
+Elastic Security,Exfiltration,IaaS,3,2
+Elastic Security,Exfiltration,SaaS,4,3
+Elastic Security,Exfiltration,Office Suite,1,1
+IBM QRadar,Exfiltration,Windows,18,8
+IBM QRadar,Exfiltration,Linux,18,6
+IBM QRadar,Exfiltration,macOS,17,5
+IBM QRadar,Exfiltration,ESXi,10,3
+IBM QRadar,Exfiltration,Network Devices,2,1
+IBM QRadar,Exfiltration,IaaS,3,2
+IBM QRadar,Exfiltration,SaaS,4,2
+IBM QRadar,Exfiltration,Office Suite,1,1
+CrowdStrike Falcon Next-Gen SIEM,Exfiltration,Windows,18,8
+CrowdStrike Falcon Next-Gen SIEM,Exfiltration,Linux,18,6
+CrowdStrike Falcon Next-Gen SIEM,Exfiltration,macOS,17,5
+CrowdStrike Falcon Next-Gen SIEM,Exfiltration,ESXi,10,3
+CrowdStrike Falcon Next-Gen SIEM,Exfiltration,Network Devices,2,1
+CrowdStrike Falcon Next-Gen SIEM,Exfiltration,IaaS,3,2
+CrowdStrike Falcon Next-Gen SIEM,Exfiltration,SaaS,4,2
+CrowdStrike Falcon Next-Gen SIEM,Exfiltration,Office Suite,1,1
+Palo Alto Cortex XSIAM,Exfiltration,Windows,18,8
+Palo Alto Cortex XSIAM,Exfiltration,Linux,18,6
+Palo Alto Cortex XSIAM,Exfiltration,macOS,17,5
+Palo Alto Cortex XSIAM,Exfiltration,ESXi,10,3
+Palo Alto Cortex XSIAM,Exfiltration,Network Devices,2,1
+Palo Alto Cortex XSIAM,Exfiltration,IaaS,3,2
+Palo Alto Cortex XSIAM,Exfiltration,SaaS,4,2
+Palo Alto Cortex XSIAM,Exfiltration,Office Suite,1,1
+Sumo Logic Cloud SIEM,Exfiltration,Windows,18,8
+Sumo Logic Cloud SIEM,Exfiltration,Linux,18,6
+Sumo Logic Cloud SIEM,Exfiltration,macOS,17,5
+Sumo Logic Cloud SIEM,Exfiltration,ESXi,10,3
+Sumo Logic Cloud SIEM,Exfiltration,Network Devices,2,1
+Sumo Logic Cloud SIEM,Exfiltration,IaaS,3,2
+Sumo Logic Cloud SIEM,Exfiltration,SaaS,4,2
+Sumo Logic Cloud SIEM,Exfiltration,Office Suite,1,1
+Exabeam (incl. LogRhythm),Exfiltration,Windows,18,0
+Exabeam (incl. LogRhythm),Exfiltration,Linux,18,0
+Exabeam (incl. LogRhythm),Exfiltration,macOS,17,0
+Exabeam (incl. LogRhythm),Exfiltration,ESXi,10,0
+Exabeam (incl. LogRhythm),Exfiltration,Network Devices,2,0
+Exabeam (incl. LogRhythm),Exfiltration,IaaS,3,0
+Exabeam (incl. LogRhythm),Exfiltration,SaaS,4,0
+Exabeam (incl. LogRhythm),Exfiltration,Office Suite,1,0
+Securonix,Exfiltration,Windows,18,0
+Securonix,Exfiltration,Linux,18,0
+Securonix,Exfiltration,macOS,17,0
+Securonix,Exfiltration,ESXi,10,0
+Securonix,Exfiltration,Network Devices,2,0
+Securonix,Exfiltration,IaaS,3,0
+Securonix,Exfiltration,SaaS,4,0
+Securonix,Exfiltration,Office Suite,1,0
+Splunk Enterprise Security,Impact,Windows,30,17
+Splunk Enterprise Security,Impact,Linux,30,14
+Splunk Enterprise Security,Impact,macOS,28,9
+Splunk Enterprise Security,Impact,ESXi,8,0
+Splunk Enterprise Security,Impact,Network Devices,6,5
+Splunk Enterprise Security,Impact,Containers,5,1
+Splunk Enterprise Security,Impact,IaaS,15,7
+Splunk Enterprise Security,Impact,SaaS,5,0
+Splunk Enterprise Security,Impact,Office Suite,3,0
+Microsoft Sentinel,Impact,Windows,30,13
+Microsoft Sentinel,Impact,Linux,30,8
+Microsoft Sentinel,Impact,macOS,28,3
+Microsoft Sentinel,Impact,ESXi,8,0
+Microsoft Sentinel,Impact,Network Devices,6,5
+Microsoft Sentinel,Impact,Containers,5,1
+Microsoft Sentinel,Impact,IaaS,15,5
+Microsoft Sentinel,Impact,SaaS,5,0
+Microsoft Sentinel,Impact,Office Suite,3,0
+Google SecOps,Impact,Windows,30,13
+Google SecOps,Impact,Linux,30,8
+Google SecOps,Impact,macOS,28,3
+Google SecOps,Impact,ESXi,8,0
+Google SecOps,Impact,Network Devices,6,5
+Google SecOps,Impact,Containers,5,1
+Google SecOps,Impact,IaaS,15,5
+Google SecOps,Impact,SaaS,5,0
+Google SecOps,Impact,Office Suite,3,0
+Elastic Security,Impact,Windows,30,17
+Elastic Security,Impact,Linux,30,14
+Elastic Security,Impact,macOS,28,7
+Elastic Security,Impact,ESXi,8,0
+Elastic Security,Impact,Network Devices,6,5
+Elastic Security,Impact,Containers,5,1
+Elastic Security,Impact,IaaS,15,11
+Elastic Security,Impact,SaaS,5,1
+Elastic Security,Impact,Office Suite,3,0
+IBM QRadar,Impact,Windows,30,13
+IBM QRadar,Impact,Linux,30,8
+IBM QRadar,Impact,macOS,28,3
+IBM QRadar,Impact,ESXi,8,0
+IBM QRadar,Impact,Network Devices,6,5
+IBM QRadar,Impact,Containers,5,1
+IBM QRadar,Impact,IaaS,15,5
+IBM QRadar,Impact,SaaS,5,0
+IBM QRadar,Impact,Office Suite,3,0
+CrowdStrike Falcon Next-Gen SIEM,Impact,Windows,30,13
+CrowdStrike Falcon Next-Gen SIEM,Impact,Linux,30,8
+CrowdStrike Falcon Next-Gen SIEM,Impact,macOS,28,3
+CrowdStrike Falcon Next-Gen SIEM,Impact,ESXi,8,0
+CrowdStrike Falcon Next-Gen SIEM,Impact,Network Devices,6,5
+CrowdStrike Falcon Next-Gen SIEM,Impact,Containers,5,1
+CrowdStrike Falcon Next-Gen SIEM,Impact,IaaS,15,5
+CrowdStrike Falcon Next-Gen SIEM,Impact,SaaS,5,0
+CrowdStrike Falcon Next-Gen SIEM,Impact,Office Suite,3,0
+Palo Alto Cortex XSIAM,Impact,Windows,30,13
+Palo Alto Cortex XSIAM,Impact,Linux,30,8
+Palo Alto Cortex XSIAM,Impact,macOS,28,3
+Palo Alto Cortex XSIAM,Impact,ESXi,8,0
+Palo Alto Cortex XSIAM,Impact,Network Devices,6,5
+Palo Alto Cortex XSIAM,Impact,Containers,5,1
+Palo Alto Cortex XSIAM,Impact,IaaS,15,5
+Palo Alto Cortex XSIAM,Impact,SaaS,5,0
+Palo Alto Cortex XSIAM,Impact,Office Suite,3,0
+Sumo Logic Cloud SIEM,Impact,Windows,30,13
+Sumo Logic Cloud SIEM,Impact,Linux,30,8
+Sumo Logic Cloud SIEM,Impact,macOS,28,3
+Sumo Logic Cloud SIEM,Impact,ESXi,8,0
+Sumo Logic Cloud SIEM,Impact,Network Devices,6,5
+Sumo Logic Cloud SIEM,Impact,Containers,5,1
+Sumo Logic Cloud SIEM,Impact,IaaS,15,5
+Sumo Logic Cloud SIEM,Impact,SaaS,5,0
+Sumo Logic Cloud SIEM,Impact,Office Suite,3,0
+Exabeam (incl. LogRhythm),Impact,Windows,30,0
+Exabeam (incl. LogRhythm),Impact,Linux,30,0
+Exabeam (incl. LogRhythm),Impact,macOS,28,0
+Exabeam (incl. LogRhythm),Impact,ESXi,8,0
+Exabeam (incl. LogRhythm),Impact,Network Devices,6,0
+Exabeam (incl. LogRhythm),Impact,Containers,5,0
+Exabeam (incl. LogRhythm),Impact,IaaS,15,0
+Exabeam (incl. LogRhythm),Impact,SaaS,5,0
+Exabeam (incl. LogRhythm),Impact,Office Suite,3,0
+Securonix,Impact,Windows,30,0
+Securonix,Impact,Linux,30,0
+Securonix,Impact,macOS,28,0
+Securonix,Impact,ESXi,8,0
+Securonix,Impact,Network Devices,6,0
+Securonix,Impact,Containers,5,0
+Securonix,Impact,IaaS,15,0
+Securonix,Impact,SaaS,5,0
+Securonix,Impact,Office Suite,3,0

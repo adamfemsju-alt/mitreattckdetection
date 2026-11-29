@@ -1,0 +1,11 @@
+order,siem,key,usable_rules,rule_sources
+1,Splunk Enterprise Security,splunk_enterprise_security,6822,Splunk Security Content: native (Splunk ESCU detections (SPL)); Anvilogic Forge (Splunk): native (Anvilogic rules written in SPL); Sigma Rules: Sigma conversion (pySigma-backend-splunk)
+2,Microsoft Sentinel,microsoft_sentinel,3163,Sigma Rules: Sigma conversion (pySigma-backend-kusto (KQL))
+3,Google SecOps,google_secops,3163,Sigma Rules: Sigma conversion (pySigma-backend-secops (YARA-L))
+4,Elastic Security,elastic_security,5469,Elastic Detection Rules: native (Elastic detection-rules (EQL / KQL / ES|QL)); Sigma Rules: Sigma conversion (pySigma-backend-elasticsearch)
+5,IBM QRadar,ibm_qradar,3163,Sigma Rules: Sigma conversion (pySigma-backend-QRadar-AQL (community))
+6,CrowdStrike Falcon Next-Gen SIEM,crowdstrike_falcon_next_gen_siem,3163,Sigma Rules: Sigma conversion (pySigma-backend-crowdstrike (LogScale))
+7,Palo Alto Cortex XSIAM,palo_alto_cortex_xsiam,3163,Sigma Rules: Sigma conversion (pySigma-backend-cortexxdr (XQL; community))
+8,Sumo Logic Cloud SIEM,sumo_logic_cloud_siem,3163,Sigma Rules: Sigma conversion (pySigma-backend-sumologic)
+9,Exabeam (incl. LogRhythm),exabeam_incl_logrhythm,0,No public rule source in this repository and no maintained pySigma backend
+10,Securonix,securonix,0,No public rule source in this repository and no maintained pySigma backend
