@@ -1,0 +1,52 @@
+Technique ID,Technique Name,Detection Strategy ID,Detection Strategy,Analytic ID,Platform,Analytic Data Components,Rules (analytic),Rules (strategy),Rules by Source,Status
+T1583,Acquire Infrastructure,DET0895,Detection of Acquire Infrastructure,AN2027,PRE,"Response Metadata, Response Content, Active DNS, Passive DNS, Domain Registration",0,4,,Gap (strategy covered)
+T1583.001,Domains,DET0892,Detection of Domains,AN2024,PRE,"Passive DNS, Domain Registration, Active DNS",0,2,,Gap (strategy covered)
+T1583.002,DNS Server,DET0862,Detection of DNS Server,AN1994,PRE,,0,0,,Gap
+T1583.003,Virtual Private Server,DET0838,Detection of Virtual Private Server,AN1970,PRE,"Response Content, Response Metadata",0,0,,Gap
+T1583.004,Server,DET0871,Detection of Server,AN2003,PRE,"Response Metadata, Response Content",0,0,,Gap
+T1583.005,Botnet,DET0837,Detection of Botnet,AN1969,PRE,,0,0,,Gap
+T1583.006,Web Services,DET0896,Detection of Web Services,AN2028,PRE,Response Content,0,2,,Gap (strategy covered)
+T1583.007,Serverless,DET0829,Detection of Serverless,AN1961,PRE,Response Content,0,0,,Gap
+T1583.008,Malvertising,DET0836,Detection of Malvertising,AN1968,PRE,Response Content,0,0,,Gap
+T1584,Compromise Infrastructure,DET0885,Detection of Compromise Infrastructure,AN2017,PRE,"Response Content, Domain Registration, Active DNS, Passive DNS, Response Metadata",0,6,,Gap (strategy covered)
+T1584.001,Domains,DET0863,Detection of Domains,AN1995,PRE,"Passive DNS, Domain Registration, Active DNS",0,3,,Gap (strategy covered)
+T1584.002,DNS Server,DET0891,Detection of DNS Server,AN2023,PRE,"Active DNS, Passive DNS",0,0,,Gap
+T1584.003,Virtual Private Server,DET0854,Detection of Virtual Private Server,AN1986,PRE,"Response Content, Response Metadata",0,0,,Gap
+T1584.004,Server,DET0874,Detection of Server,AN2006,PRE,"Response Content, Response Metadata",0,0,,Gap
+T1584.005,Botnet,DET0883,Detection of Botnet,AN2015,PRE,,0,0,,Gap
+T1584.006,Web Services,DET0882,Detection of Web Services,AN2014,PRE,Response Content,0,0,,Gap
+T1584.007,Serverless,DET0864,Detection of Serverless,AN1996,PRE,Response Content,0,0,,Gap
+T1584.008,Network Devices,DET0859,Detection of Network Devices,AN1991,PRE,Response Content,0,0,,Gap
+T1585,Establish Accounts,DET0873,Detection of Establish Accounts,AN2005,PRE,"Network Traffic Content, Social Media",0,1,,Gap (strategy covered)
+T1585.001,Social Media Accounts,DET0851,Detection of Social Media Accounts,AN1983,PRE,"Network Traffic Content, Social Media",0,0,,Gap
+T1585.002,Email Accounts,DET0835,Detection of Email Accounts,AN1967,PRE,,0,0,,Gap
+T1585.003,Cloud Accounts,DET0846,Detection of Cloud Accounts,AN1978,PRE,,0,0,,Gap
+T1586,Compromise Accounts,DET0876,Detection of Compromise Accounts,AN2008,PRE,"Social Media, Network Traffic Content",0,4,,Gap (strategy covered)
+T1586.001,Social Media Accounts,DET0870,Detection of Social Media Accounts,AN2002,PRE,"Social Media, Network Traffic Content",0,1,,Gap (strategy covered)
+T1586.002,Email Accounts,DET0861,Detection of Email Accounts,AN1993,PRE,,0,0,,Gap
+T1586.003,Cloud Accounts,DET0879,Detection of Cloud Accounts,AN2011,PRE,,0,40,,Gap (strategy covered)
+T1587,Develop Capabilities,DET0853,Detection of Develop Capabilities,AN1985,PRE,"Malware Content, Malware Metadata, Response Content",0,5,,Gap (strategy covered)
+T1587.001,Malware,DET0872,Detection of Malware,AN2004,PRE,"Malware Content, Malware Metadata",0,9,,Gap (strategy covered)
+T1587.002,Code Signing Certificates,DET0833,Detection of Code Signing Certificates,AN1965,PRE,Malware Metadata,0,1,,Gap (strategy covered)
+T1587.003,Digital Certificates,DET0844,Detection of Digital Certificates,AN1976,PRE,Response Content,0,1,,Gap (strategy covered)
+T1587.004,Exploits,DET0894,Detection of Exploits,AN2026,PRE,,0,0,,Gap
+T1588,Obtain Capabilities,DET0850,Detection of Obtain Capabilities,AN1982,PRE,"Certificate Registration, Malware Metadata, Response Content, Malware Content",0,4,,Gap (strategy covered)
+T1588.001,Malware,DET0845,Detection of Malware,AN1977,PRE,"Malware Metadata, Malware Content",0,2,,Gap (strategy covered)
+T1588.002,Tool,DET0852,Detection of Tool,AN1984,PRE,Malware Metadata,0,13,,Gap (strategy covered)
+T1588.003,Code Signing Certificates,DET0875,Detection of Code Signing Certificates,AN2007,PRE,Malware Metadata,0,0,,Gap
+T1588.004,Digital Certificates,DET0848,Detection of Digital Certificates,AN1980,PRE,"Certificate Registration, Response Content",0,1,,Gap (strategy covered)
+T1588.005,Exploits,DET0827,Detection of Exploits,AN1959,PRE,,0,0,,Gap
+T1588.006,Vulnerabilities,DET0808,Detection of Vulnerabilities,AN1940,PRE,,0,0,,Gap
+T1588.007,Artificial Intelligence,DET0842,Detection of Artificial Intelligence,AN1974,PRE,,0,0,,Gap
+T1608,Stage Capabilities,DET0839,Detection of Stage Capabilities,AN1971,PRE,Response Content,0,14,,Gap (strategy covered)
+T1608.001,Upload Malware,DET0824,Detection of Upload Malware,AN1956,PRE,Response Content,0,3,,Gap (strategy covered)
+T1608.002,Upload Tool,DET0834,Detection of Upload Tool,AN1966,PRE,Response Content,0,1,,Gap (strategy covered)
+T1608.003,Install Digital Certificate,DET0840,Detection of Install Digital Certificate,AN1972,PRE,Response Content,0,1,,Gap (strategy covered)
+T1608.004,Drive-by Target,DET0825,Detection of Drive-by Target,AN1957,PRE,Response Content,0,0,,Gap
+T1608.005,Link Target,DET0893,Detection of Link Target,AN2025,PRE,Response Content,0,0,,Gap
+T1608.006,SEO Poisoning,DET0881,Detection of SEO Poisoning,AN2013,PRE,Response Content,0,0,,Gap
+T1608.007,AI Result Poisoning,DET0922,Detection of AI Result Poisoning,AN2068,PRE,,0,0,,Gap
+T1650,Acquire Access,DET0884,Detection of Acquire Access,AN2016,PRE,,0,0,,Gap
+T1683,Generate Content,DET0916,Detection of Generate Content,AN2059,PRE,,0,0,,Gap
+T1683.001,Written Content,DET0917,Detection of Written Content,AN2060,PRE,,0,0,,Gap
+T1683.002,Audio-Visual Content,DET0918,Detection of Audio-Visual Content,AN2061,PRE,,0,0,,Gap
