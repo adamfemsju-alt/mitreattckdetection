@@ -58,3 +58,26 @@ python scripts/update_detections.py --sources-dir .sources   # reuse clones betw
 
 Other tactics can be collected with `--tactic` (e.g. `--tactic exfiltration --csv exfil.csv`).
 The workflow can also be started by hand under **Actions → Update detection rules CSV → Run workflow**.
+
+## E-mail report
+
+After every scheduled update (Monday and Thursday 06:00) the workflow e-mails a change
+report, also when nothing changed. The body is built by `scripts/change_email.py`
+(HTML + text, grouped by tactic) and the full CSV is attached. If that script is not
+in the repo, the plain Markdown summary is sent instead. The report files are also
+kept as the run artifact `utskick`.
+
+Sending is done by `scripts/send_report.py` over SMTP. Add these under
+**Settings → Secrets and variables → Actions → New repository secret**:
+
+| Secret | Example | Note |
+|---|---|---|
+| `SMTP_HOST` | `smtp.gmail.com` / `smtp.office365.com` | |
+| `SMTP_PORT` | `587` | optional, 587 (STARTTLS) is default, 465 uses TLS |
+| `SMTP_USERNAME` | the sending account | |
+| `SMTP_PASSWORD` | app password for that account | never the normal password |
+| `MAIL_TO` | recipient(s), comma separated | |
+| `MAIL_FROM` | optional, defaults to `SMTP_USERNAME` | |
+
+A manual run (**Actions → Update detection rules CSV → Run workflow**) sends the report
+too, unless "Send the change report by e-mail" is unticked.
