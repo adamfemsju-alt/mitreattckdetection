@@ -13,6 +13,21 @@ python3 scripts/change_email.py /tmp/gammal.csv "MITRE ATT&CK Detection Rules - 
   --to "mottagare@example.com"
 ```
 
+Flera taktiker i samma mail: ange CSV:erna parvis (gammal, ny) per taktik.
+
+```bash
+for t in "Command and Control" "Initial Access"; do
+  git show HEAD~1:"MITRE ATT&CK Detection Rules - $t.csv" > "/tmp/gammal - $t.csv" 2>/dev/null || true
+done
+python3 scripts/change_email.py \
+  "/tmp/gammal - Command and Control.csv" "MITRE ATT&CK Detection Rules - Command and Control.csv" \
+  "/tmp/gammal - Initial Access.csv" "MITRE ATT&CK Detection Rules - Initial Access.csv" \
+  --out utskick/2026-12-03
+```
+
+En gammal CSV som saknas räknas som tom. Täckningen per detection strategy visas för
+taktikerna i CSV-namnen (eller de som anges med `--coverage-tactic`).
+
 Ger `utskick/2026-11-29.html`, `.txt` och `.eml`. `.eml` öppnas som utkast i Outlook/Apple Mail
 med både HTML- och textdel, redo att skickas.
 

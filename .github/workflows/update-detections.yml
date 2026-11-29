@@ -12,7 +12,10 @@ permissions:
   contents: write
 
 env:
-  CSV: "MITRE ATT&CK Detection Rules - Command and Control.csv"
+  # One CSV per tactic: "<tactic short name>|<CSV file>". Add a line to cover another tactic.
+  TACTICS: |
+    command-and-control|MITRE ATT&CK Detection Rules - Command and Control.csv
+    initial-access|MITRE ATT&CK Detection Rules - Initial Access.csv
 
 concurrency:
   group: update-detections
@@ -53,13 +56,27 @@ jobs:
             https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
           python scripts/update_attack_data.py --stix "$RUNNER_TEMP/enterprise-attack.json"
 
-      - name: Refresh CSV from source repositories
+      - name: Refresh CSVs from source repositories
         if: steps.gate.outputs.run == 'true'
-        run: python scripts/update_detections.py --attack-json "$RUNNER_TEMP/enterprise-attack.json" --summary "$RUNNER_TEMP/summary.md"
+        run: |
+          status=0
+          : > "$RUNNER_TEMP/summary.md"
+          while IFS='|' read -r tactic csv; do
+            [ -z "$tactic" ] && continue
+            python scripts/update_detections.py --tactic "$tactic" --csv "$csv" \
+              --attack-json "$RUNNER_TEMP/enterprise-attack.json" --sources-dir "$RUNNER_TEMP/sources" \
+              --summary "$RUNNER_TEMP/summary-$tactic.md" || status=1
+            cat "$RUNNER_TEMP/summary-$tactic.md" >> "$RUNNER_TEMP/summary.md" || true
+          done <<< "$TACTICS"
+          exit $status
 
-      - name: Build coverage view
+      - name: Build coverage views
         if: always() && steps.gate.outputs.run == 'true'
-        run: python scripts/coverage.py --tactic command-and-control --csv "$CSV"
+        run: |
+          while IFS='|' read -r tactic csv; do
+            [ -z "$tactic" ] && continue
+            python scripts/coverage.py --tactic "$tactic" --csv "$csv"
+          done <<< "$TACTICS"
 
       - name: Job summary
         if: always() && steps.gate.outputs.run == 'true'
@@ -74,6 +91,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A "$CSV" data coverage
-          git commit -m "Update detection rules CSV ($(date -u +%Y-%m-%d))" -m "$(head -n 7 "$RUNNER_TEMP/summary.md")"
+          git add -A -- *.csv data coverage
+          git commit -m "Update detection rules CSVs ($(date -u +%Y-%m-%d))" -m "$(grep -E '^(## |Total|- )' "$RUNNER_TEMP/summary.md" | grep -v '^- \[' | head -n 20)"
           git push

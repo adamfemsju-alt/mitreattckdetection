@@ -4,6 +4,7 @@ med förändringarna sorterade efter MITRE ATT&CK-taktik.
 
 Exempel:
   python3 scripts/change_email.py gammal.csv ny.csv --out utskick/2026-11-29
+  python3 scripts/change_email.py gammal-c2.csv ny-c2.csv gammal-ia.csv ny-ia.csv --out ...   # flera taktiker
   -> utskick/2026-11-29.html, .txt och .eml (öppnas direkt i Outlook/Mail)
 
 CSV-kolumner: Rule ID, Title, Source, Technique IDs, Technique Names, Severity,
@@ -27,9 +28,14 @@ SEV_COLOR = {"Critical": "#9b1c1c", "High": "#c2410c", "Medium": "#b7791f", "Low
 TECH_RE = re.compile(r"T\d{4}(?:\.\d{3})?")
 
 
-def load(path):
-    with open(path, newline="", encoding="utf-8-sig") as f:
-        rows = list(csv.DictReader(f))
+def load(*paths):
+    """Läs en eller flera CSV:er (en per taktik). En fil som saknas räknas som tom."""
+    rows = []
+    for path in paths:
+        if not pathlib.Path(path).exists():
+            continue
+        with open(path, newline="", encoding="utf-8-sig") as f:
+            rows += list(csv.DictReader(f))
     # Nyckel: (Source, Rule ID), samma som uppdateringsautomatiseringen använder
     return {(r.get("Source", "").strip(), r["Rule ID"].strip()): r for r in rows if r.get("Rule ID", "").strip()}
 
@@ -230,7 +236,7 @@ def build(old, new, attack, args):
     vals = dict(subject=e(subject), period=e(period), n_new=n[0], n_changed=n[1], n_removed=n[2],
                 intro_extra=f'<p style="margin:0 0 12px 0;">{e(args.intro)}</p>' if args.intro else "",
                 summary_table=summary, highlights=highlights, coverage=cov_html, strategy_coverage=strat_html, tactic_sections="".join(sec),
-                old_name=e(pathlib.Path(args.old).name), new_name=e(pathlib.Path(args.new).name),
+                old_name=e(", ".join(pathlib.Path(x).name for x in args.old)), new_name=e(", ".join(pathlib.Path(x).name for x in args.new)),
                 attack_version=e(str(attack["version"])), signature=e(args.signature or ""))
     html_out = Template(pathlib.Path(args.template).read_text(encoding="utf-8")).safe_substitute(vals)
 
@@ -264,8 +270,8 @@ def build(old, new, attack, args):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("old", help="föregående CSV")
-    p.add_argument("new", help="aktuell CSV")
+    p.add_argument("files", nargs="+", metavar="CSV",
+                   help="par av CSV:er: GAMMAL NY [GAMMAL2 NY2 ...], ett par per taktik")
     p.add_argument("--out", required=True, help="filnamn utan ändelse, t.ex. utskick/2026-11-29")
     p.add_argument("--period", help='t.ex. "Vecka 48, 2026"')
     p.add_argument("--subject")
@@ -277,11 +283,23 @@ def main():
     p.add_argument("--template", default=str(ROOT / "templates" / "change_email.html"))
     p.add_argument("--attack", default=str(ROOT / "data" / "attack_enterprise.json"))
     p.add_argument("--coverage-tactic", action="append",
-                   help="taktik (short name) för täckning per detection strategy; kan anges flera gånger (standard: command-and-control)")
+                   help="taktik (short name) för täckning per detection strategy; kan anges flera gånger (standard: taktikerna i CSV-namnen)")
     args = p.parse_args()
-    args.coverage_tactic = args.coverage_tactic or ["command-and-control"]
+    if len(args.files) % 2:
+        p.error("ange CSV:erna parvis: GAMMAL NY [GAMMAL2 NY2 ...]")
+    args.old, args.new = args.files[0::2], args.files[1::2]
     attack = json.loads(pathlib.Path(args.attack).read_text(encoding="utf-8"))
-    subject, h, t, n = build(load(args.old), load(args.new), attack, args)
+    if not args.coverage_tactic:
+        # Taktik ur filnamnet "... Detection Rules - <Taktik>.csv", annars Command and Control.
+        by_name = {t["name"].lower(): t["short"] for t in attack["tactics"]}
+        args.coverage_tactic = []
+        for f in args.new:
+            m = re.search(r" - ([^-]+)\.csv$", pathlib.Path(f).name)
+            short = by_name.get(m.group(1).strip().lower()) if m else None
+            if short and short not in args.coverage_tactic:
+                args.coverage_tactic.append(short)
+        args.coverage_tactic = args.coverage_tactic or ["command-and-control"]
+    subject, h, t, n = build(load(*args.old), load(*args.new), attack, args)
     out = pathlib.Path(args.out); out.parent.mkdir(parents=True, exist_ok=True)
     out.with_suffix(".html").write_text(h, encoding="utf-8")
     out.with_suffix(".txt").write_text(t, encoding="utf-8")
