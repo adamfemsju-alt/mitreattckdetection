@@ -40,6 +40,14 @@ built, and writes summary CSVs for the coverage dashboard to `dashboard/`:
 
 Run it locally with `python scripts/dashboard_data.py`.
 
+## Deployed rules
+
+To see coverage for the rules you actually run, list them in `deployed/deployed_rules.csv`
+(by rule ID, or by title). `scripts/deployed_coverage.py` then writes a coverage view per tactic
+counting only those rules to `coverage/deployed/`, a public-vs-deployed summary to
+`dashboard/deployed_tactics.csv`, and `deployed/match_report.csv` showing list entries that
+matched no rule. See [deployed/README.md](deployed/README.md). The workflow runs it on every refresh.
+
 ## Sources
 
 | Source | Repository | Files read |
