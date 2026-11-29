@@ -11,6 +11,7 @@ One CSV per ATT&CK tactic lists the public detection rules that cover it:
 | Privilege Escalation (TA0004) | `MITRE ATT&CK Detection Rules - Privilege Escalation.csv` | [coverage/privilege-escalation.md](coverage/privilege-escalation.md) |
 | Stealth (TA0005) | `MITRE ATT&CK Detection Rules - Stealth.csv` | [coverage/stealth.md](coverage/stealth.md) |
 | Defense Impairment (TA0112) | `MITRE ATT&CK Detection Rules - Defense Impairment.csv` | [coverage/defense-impairment.md](coverage/defense-impairment.md) |
+| Credential Access (TA0006) | `MITRE ATT&CK Detection Rules - Credential Access.csv` | [coverage/credential-access.md](coverage/credential-access.md) |
 
 They are refreshed automatically every Monday and Thursday at 06:00 Swedish time by a
 GitHub Action. To add a tactic, add a `<tactic>|<CSV file>` line to `TACTICS` in
