@@ -18,6 +18,7 @@ env:
     initial-access|MITRE ATT&CK Detection Rules - Initial Access.csv
     execution|MITRE ATT&CK Detection Rules - Execution.csv
     persistence|MITRE ATT&CK Detection Rules - Persistence.csv
+    privilege-escalation|MITRE ATT&CK Detection Rules - Privilege Escalation.csv
 
 concurrency:
   group: update-detections
