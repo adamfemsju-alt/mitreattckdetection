@@ -20,6 +20,7 @@ env:
     persistence|MITRE ATT&CK Detection Rules - Persistence.csv
     privilege-escalation|MITRE ATT&CK Detection Rules - Privilege Escalation.csv
     stealth|MITRE ATT&CK Detection Rules - Stealth.csv
+    defense-impairment|MITRE ATT&CK Detection Rules - Defense Impairment.csv
 
 concurrency:
   group: update-detections
