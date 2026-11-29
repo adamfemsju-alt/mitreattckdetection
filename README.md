@@ -13,6 +13,7 @@ One CSV per ATT&CK tactic lists the public detection rules that cover it:
 | Defense Impairment (TA0112) | `MITRE ATT&CK Detection Rules - Defense Impairment.csv` | [coverage/defense-impairment.md](coverage/defense-impairment.md) |
 | Credential Access (TA0006) | `MITRE ATT&CK Detection Rules - Credential Access.csv` | [coverage/credential-access.md](coverage/credential-access.md) |
 | Discovery (TA0007) | `MITRE ATT&CK Detection Rules - Discovery.csv` | [coverage/discovery.md](coverage/discovery.md) |
+| Lateral Movement (TA0008) | `MITRE ATT&CK Detection Rules - Lateral Movement.csv` | [coverage/lateral-movement.md](coverage/lateral-movement.md) |
 
 They are refreshed automatically every Monday and Thursday at 06:00 Swedish time by a
 GitHub Action. To add a tactic, add a `<tactic>|<CSV file>` line to `TACTICS` in
