@@ -19,6 +19,7 @@ env:
     execution|MITRE ATT&CK Detection Rules - Execution.csv
     persistence|MITRE ATT&CK Detection Rules - Persistence.csv
     privilege-escalation|MITRE ATT&CK Detection Rules - Privilege Escalation.csv
+    stealth|MITRE ATT&CK Detection Rules - Stealth.csv
 
 concurrency:
   group: update-detections
