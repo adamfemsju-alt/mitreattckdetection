@@ -48,8 +48,9 @@ NETCONTENT = ["Network Traffic Content"]
 NETFLOW = ["Network Traffic Flow", "Network Connection Creation"]
 EDR = PROC + NETCONN + ["File Creation", "Module Load"]
 APPLOG = ["Application Log Content"]
-AUTH = ["User Account Authentication", "Logon Session Creation"]
-CLOUD = ["Cloud Service Modification", "Cloud Service Metadata", "Application Log Content"]
+AUTH = ["User Account Authentication", "Logon Session Creation", "Logon Session Metadata"]
+CLOUD = ["Cloud Service Modification", "Cloud Service Metadata", "Application Log Content"] + AUTH
+WEBAPP = ["Application Log Content", "Network Traffic Content"]
 
 # (regex on one "Platform / Log Source" token, platforms, data components, network sensor)
 # Tokens are the parts split on "," and "/". First match wins, so specific entries come first.
@@ -79,6 +80,18 @@ LOG_SOURCE_RULES: list[tuple[str, list[str], list[str], bool]] = [
     (r"^(threat_detection|threat_management)$", [], APPLOG, False),
     (r"^okta$", ["Identity Provider"], AUTH, False),
     (r"^opencanary$", [], APPLOG + NETCONN, True),
+    (r"^(aws|cloudtrail|gcp|gcp\.audit|activitylogs)$", ["IaaS"], CLOUD, False),
+    (r"^(signinlogs|auditlogs|pim)$", ["Identity Provider"], AUTH + APPLOG, False),
+    (r"^google_workspace\.", ["Office Suite", "SaaS"], AUTH + APPLOG, False),
+    (r"^(github|bitbucket|gitlab)$", ["SaaS"], APPLOG + AUTH, False),
+    (r"^duo$", ["Identity Provider"], AUTH, False),
+    (r"^(fortigate|juniper|huawei|bgp|ldp|paloalto|cisco_asa)$", ["Network Devices"], APPLOG + NETFLOW, False),
+    (r"^(sshd|vsftpd|syslog)$", ["Linux"], AUTH + APPLOG, False),
+    (r"^(webserver|apache|nginx|iis|jvm|spring|nodejs|python|ruby_on_rails|django|velocity|sql|database)$", [], WEBAPP, True),
+    (r"^event$", [], APPLOG, False),
+    (r"^driver-framework$", ["Windows"], ["Drive Creation"], False),
+    (r"^file_delete$", [], ["File Deletion"], False),
+    (r"^(audit)$", [], APPLOG, False),
     # Elastic Domain: / OS: tags
     (r"^endpoint$", [], EDR, False),
     (r"^network$", [], NETCONTENT + NETFLOW, True),
@@ -86,9 +99,14 @@ LOG_SOURCE_RULES: list[tuple[str, list[str], list[str], bool]] = [
     (r"^(cloud)$", ["IaaS"], CLOUD, False),
     (r"^(containers|kubernetes)$", ["Containers"], [], False),
     (r"^identity$", ["Identity Provider"], AUTH, False),
-    (r"^(genai|llm|application|ot|iot)$", [], APPLOG, False),
-    # Splunk security_domain
-    (r"^audit$", [], APPLOG, False),
+    (r"^(genai|llm|application|ot|iot|api)$", [], APPLOG, False),
+    (r"^saas$", ["SaaS"], APPLOG + AUTH, False),
+    (r"^email$", ["Office Suite"], APPLOG, False),
+    (r"^container$", ["Containers"], [], False),
+    (r"^storage$", ["IaaS"], CLOUD, False),
+    # Splunk security_domain ("audit" is above)
+    (r"^access$", [], AUTH, False),
+    (r"^threat$", [], APPLOG, False),
     # Panther LogTypes
     (r"^(aws\.vpcflow|ocsf\.networkactivity)$", [], NETFLOW, True),
     (r"^aws\.wafwebacl$", [], NETCONTENT + NETFLOW, True),
@@ -97,7 +115,14 @@ LOG_SOURCE_RULES: list[tuple[str, list[str], list[str], bool]] = [
     (r"^(amazon\.eks\.audit)$", ["Containers"], CLOUD, False),
     (r"^(gcp\.auditlog|azure\.monitoractivity|aws\.)", ["IaaS"], CLOUD, False),
     (r"^gsuite\.", ["Office Suite", "SaaS"], APPLOG, False),
-    (r"^(slack|openai|appomni)\.", ["SaaS"], APPLOG, False),
+    (r"^(okta|onelogin|onepassword|duo|auth0|jumpcloud)\.", ["Identity Provider"], AUTH + APPLOG, False),
+    (r"^azure\.audit$", ["IaaS", "Identity Provider"], CLOUD, False),
+    (r"^(zeek|suricata|ciscoumbrella)\.dns$", [], NETCONTENT, True),
+    (r"^(zeek|suricata)\.", [], NETCONTENT + NETFLOW, True),
+    (r"^osquery\.", ["Windows", "Linux", "macOS"], PROC + ["File Metadata"], False),
+    (r"^(proofpoint|mimecast|microsoft365)\.", ["Office Suite"], APPLOG, False),
+    (r"^(slack|openai|appomni|github|gitlab|atlassian|asana|box|notion|zendesk|zoom|salesforce|databricks|"
+     r"snowflake|netskope|wiz|upwind|gravitational|tailscale|dropbox|1password|cloudflare)\.", ["SaaS"], APPLOG + AUTH, False),
     # Anvilogic data_category / logic_format
     (r"^(splunk|snowflake)$", [], [], False),  # query language, not a log source
     (r"^edr logs$", [], EDR, False),
@@ -112,6 +137,13 @@ LOG_SOURCE_RULES: list[tuple[str, list[str], list[str], bool]] = [
     (r"^network device logs$", ["Network Devices"], NETFLOW, False),
     (r"^web proxy$", [], NETCONTENT + NETFLOW, True),
     (r"^web application firewall logs$", [], NETCONTENT + NETFLOW, True),
+    (r"^(aws cloudtrail|gcp audit|azure activity) logs$", ["IaaS"], CLOUD, False),
+    (r"^office 365 audit logs$", ["Office Suite"], APPLOG + AUTH, False),
+    (r"^email gateway$", ["Office Suite"], APPLOG, False),
+    (r"^authentication logs$", [], AUTH, False),
+    (r"^(third-party )?application logs$", [], APPLOG, False),
+    (r"^(enclave )?netflow$", [], NETFLOW, True),
+    (r"^web logs$", [], WEBAPP, True),
 ]
 _COMPILED = [(re.compile(p, re.I), pl, dc, net) for p, pl, dc, net in LOG_SOURCE_RULES]
 

@@ -87,7 +87,9 @@ def markdown(rows, mapper: Mapper, tactic: str, cov, table, csv_name: str) -> st
 
     L += ["## Matrix", "",
           "Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no analytic for that platform. "
-          "The Strategy column counts every rule for the technique, also rules that could not be tied to a platform.", "",
+          "The Strategy column counts every rule for the technique, also rules that could not be tied to a platform. "
+          "Rules from network sensors (proxy, DNS, flow, web/WAF logs) count for every platform whose analytic uses that data, "
+          "so those columns can be high for network-observable techniques.", "",
           "| Technique | Detection strategy | " + " | ".join(platforms) + " | Strategy |",
           "|---|---|" + "---|" * len(platforms) + "---|"]
     for det, c in cov.items():

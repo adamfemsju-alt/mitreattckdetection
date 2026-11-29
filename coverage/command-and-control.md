@@ -18,7 +18,7 @@ Built from `MITRE ATT&CK Detection Rules - Command and Control.csv` and MITRE AT
 
 ## Matrix
 
-Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no analytic for that platform. The Strategy column counts every rule for the technique, also rules that could not be tied to a platform.
+Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no analytic for that platform. The Strategy column counts every rule for the technique, also rules that could not be tied to a platform. Rules from network sensors (proxy, DNS, flow, web/WAF logs) count for every platform whose analytic uses that data, so those columns can be high for network-observable techniques.
 
 | Technique | Detection strategy | Windows | Linux | macOS | ESXi | Network Devices | Strategy |
 |---|---|---|---|---|---|---|---|
@@ -102,8 +102,8 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 525 |
-| platform | 88 |
+| platform+data component | 526 |
+| platform | 87 |
 | data component | 121 |
 | technique only | 91 |
 | no strategy | 19 |

@@ -1,8 +1,16 @@
 # MITRE ATT&CK Detection Tracker
 
-`MITRE ATT&CK Detection Rules - Command and Control.csv` lists public detection rules
-that cover the ATT&CK tactic **Command and Control (TA0011)**. It is refreshed
-automatically every Monday and Thursday at 06:00 Swedish time by a GitHub Action.
+One CSV per ATT&CK tactic lists the public detection rules that cover it:
+
+| Tactic | CSV | Coverage view |
+|---|---|---|
+| Command and Control (TA0011) | `MITRE ATT&CK Detection Rules - Command and Control.csv` | [coverage/command-and-control.md](coverage/command-and-control.md) |
+| Initial Access (TA0001) | `MITRE ATT&CK Detection Rules - Initial Access.csv` | [coverage/initial-access.md](coverage/initial-access.md) |
+
+They are refreshed automatically every Monday and Thursday at 06:00 Swedish time by a
+GitHub Action. To add a tactic, add a `<tactic>|<CSV file>` line to `TACTICS` in
+`.github/workflows/update-detections.yml` (and, if new log sources show up in its
+coverage view, extend `LOG_SOURCE_RULES` in `scripts/attack_mapping.py`).
 
 ## Sources
 
@@ -89,13 +97,13 @@ python scripts/update_detections.py                     # update the CSV
 python scripts/update_detections.py --sources-dir .sources   # reuse clones between runs
 ```
 
-Other tactics can be collected with `--tactic` (e.g. `--tactic exfiltration --csv exfil.csv`).
+Other tactics are collected with `--tactic` (e.g. `--tactic initial-access --csv "MITRE ATT&CK Detection Rules - Initial Access.csv"`).
 The workflow can also be started by hand under **Actions → Update detection rules CSV → Run workflow**.
 
 ## E-mail report
 
 The change report is not sent from GitHub. A scheduled Claude task runs on Mondays and
-Thursdays shortly after the 06:00 update. It compares the CSV on `main` with the CSV as
+Thursdays shortly after the 06:00 update. It compares each tactic's CSV on `main` with the CSV as
 it was before the update, builds the report with `scripts/change_email.py` and sends it
 through the Gmail connector. The report includes a section on changed coverage per
 detection strategy (strategies or platforms that gained their first rule or lost their
