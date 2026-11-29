@@ -10,7 +10,7 @@ sorterat efter taktik i MITRE ATT&CK.
 git show HEAD~1:"MITRE ATT&CK Detection Rules - Command and Control.csv" > /tmp/gammal.csv
 python3 scripts/change_email.py /tmp/gammal.csv "MITRE ATT&CK Detection Rules - Command and Control.csv" \
   --out utskick/2026-11-29 --period "Vecka 48, 2026" \
-  --signature "Med vänlig hälsning, Detection Engineering" --to "mottagare@example.com"
+  --to "mottagare@example.com"
 ```
 
 Ger `utskick/2026-11-29.html`, `.txt` och `.eml`. `.eml` öppnas som utkast i Outlook/Apple Mail

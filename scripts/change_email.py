@@ -185,6 +185,7 @@ def build(old, new, attack, args):
         L.append("")
     if gained: L.append("Ny täckning: " + ", ".join(gained))
     if lost: L.append("Tappad täckning: " + ", ".join(lost))
+    if args.signature: L += ["", args.signature]
     return subject, html_out, "\n".join(L) + "\n", n
 
 
@@ -196,7 +197,7 @@ def main():
     p.add_argument("--period", help='t.ex. "Vecka 48, 2026"')
     p.add_argument("--subject")
     p.add_argument("--intro", help="extra stycke överst i mailet")
-    p.add_argument("--signature", default="", help="avslutning/avsändare i sidfoten")
+    p.add_argument("--signature", default="Med vänlig hälsning, Adam Fem Sju", help="avslutning/avsändare i sidfoten")
     p.add_argument("--to", default="", help="mottagare i .eml (kommaseparerat)")
     p.add_argument("--from", dest="sender", default="")
     p.add_argument("--max-highlights", type=int, default=15)
