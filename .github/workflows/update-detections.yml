@@ -7,11 +7,6 @@ on:
     # only continues in the run where it is 06 in Europe/Stockholm.
     - cron: "0 4,5 * * 1,4"
   workflow_dispatch:
-    inputs:
-      send_email:
-        description: "Send the change report by e-mail"
-        type: boolean
-        default: true
 
 permissions:
   contents: write
@@ -51,10 +46,6 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         run: pip install -r requirements.txt
 
-      - name: Keep a copy of the current CSV
-        if: steps.gate.outputs.run == 'true'
-        run: cp "$CSV" "$RUNNER_TEMP/previous.csv"
-
       - name: Refresh CSV from source repositories
         if: steps.gate.outputs.run == 'true'
         run: python scripts/update_detections.py --summary "$RUNNER_TEMP/summary.md"
@@ -72,43 +63,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A "MITRE ATT&CK Detection Rules - Command and Control.csv"
+          git add -A "$CSV"
           git commit -m "Update detection rules CSV ($(date -u +%Y-%m-%d))" -m "$(head -n 7 "$RUNNER_TEMP/summary.md")"
           git push
-
-      # Builds the HTML/text report with scripts/change_email.py and mails it,
-      # with the full CSV attached. Runs on every scheduled update, also when
-      # nothing changed, so the recipient always gets the Monday/Thursday report.
-      - name: Build change report
-        id: report
-        if: steps.gate.outputs.run == 'true' && (github.event_name == 'schedule' || inputs.send_email)
-        run: |
-          base="$RUNNER_TEMP/utskick/$(TZ=Europe/Stockholm date +%Y-%m-%d)"
-          echo "base=$base" >> "$GITHUB_OUTPUT"
-          if [ -f scripts/change_email.py ]; then
-            python scripts/change_email.py "$RUNNER_TEMP/previous.csv" "$CSV" \
-              --out "$base" --period "$(TZ=Europe/Stockholm date '+Vecka %V, %G')"
-          else
-            echo "::warning::scripts/change_email.py not found, sending the plain summary instead."
-          fi
-
-      - name: Send change report
-        if: steps.report.outcome == 'success'
-        env:
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          MAIL_FROM: ${{ secrets.MAIL_FROM }}
-          MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: |
-          python scripts/send_report.py --report "${{ steps.report.outputs.base }}" \
-            --fallback "$RUNNER_TEMP/summary.md" --attach "$CSV"
-
-      - name: Keep the report as a run artifact
-        if: steps.report.outcome == 'success'
-        uses: actions/upload-artifact@v4
-        with:
-          name: utskick
-          path: ${{ runner.temp }}/utskick
-          if-no-files-found: ignore
