@@ -1,104 +1,104 @@
 tactic,technique_id,technique,strategy_id,strategy,rules,analytics,analytics_covered,platforms_missing,status
-Reconnaissance,T1589,Gather Victim Identity Information,DET0841,Detection of Gather Victim Identity Information,2,1,0,PRE,Delvis
-Reconnaissance,T1589.001,Credentials,DET0813,Detection of Credentials,2,1,0,PRE,Delvis
-Reconnaissance,T1589.002,Email Addresses,DET0814,Detection of Email Addresses,2,1,0,PRE,Delvis
-Reconnaissance,T1589.003,Employee Names,DET0857,Detection of Employee Names,0,1,0,PRE,Ingen regel
-Reconnaissance,T1590,Gather Victim Network Information,DET0869,Detection of Gather Victim Network Information,6,1,0,PRE,Delvis
-Reconnaissance,T1590.001,Domain Properties,DET0847,Detection of Domain Properties,2,1,0,PRE,Delvis
-Reconnaissance,T1590.002,DNS,DET0843,Detection of DNS,2,1,0,PRE,Delvis
-Reconnaissance,T1590.003,Network Trust Dependencies,DET0828,Detection of Network Trust Dependencies,0,1,0,PRE,Ingen regel
-Reconnaissance,T1590.004,Network Topology,DET0819,Detection of Network Topology,0,1,0,PRE,Ingen regel
-Reconnaissance,T1590.005,IP Addresses,DET0815,Detection of IP Addresses,4,1,0,PRE,Delvis
-Reconnaissance,T1590.006,Network Security Appliances,DET0889,Detection of Network Security Appliances,0,1,0,PRE,Ingen regel
-Reconnaissance,T1591,Gather Victim Org Information,DET0890,Detection of Gather Victim Org Information,0,1,0,PRE,Ingen regel
-Reconnaissance,T1591.001,Determine Physical Locations,DET0806,Detection of Determine Physical Locations,0,1,0,PRE,Ingen regel
-Reconnaissance,T1591.002,Business Relationships,DET0855,Detection of Business Relationships,0,1,0,PRE,Ingen regel
-Reconnaissance,T1591.003,Identify Business Tempo,DET0849,Detection of Identify Business Tempo,0,1,0,PRE,Ingen regel
-Reconnaissance,T1591.004,Identify Roles,DET0807,Detection of Identify Roles,2,1,0,PRE,Delvis
-Reconnaissance,T1592,Gather Victim Host Information,DET0826,Detection of Gather Victim Host Information,4,1,0,PRE,Delvis
-Reconnaissance,T1592.001,Hardware,DET0887,Detection of Hardware,1,1,0,PRE,Delvis
-Reconnaissance,T1592.002,Software,DET0888,Detection of Software,1,1,0,PRE,Delvis
-Reconnaissance,T1592.003,Firmware,DET0818,Detection of Firmware,0,1,0,PRE,Ingen regel
-Reconnaissance,T1592.004,Client Configurations,DET0820,Detection of Client Configurations,4,1,0,PRE,Delvis
-Reconnaissance,T1593,Search Open Websites/Domains,DET0856,Detection of Search Open Websites/Domains,0,1,0,PRE,Ingen regel
-Reconnaissance,T1593.001,Social Media,DET0812,Detection of Social Media,0,1,0,PRE,Ingen regel
-Reconnaissance,T1593.002,Search Engines,DET0811,Detection of Search Engines,0,1,0,PRE,Ingen regel
-Reconnaissance,T1593.003,Code Repositories,DET0805,Detection of Code Repositories,2,1,0,PRE,Delvis
-Reconnaissance,T1594,Search Victim-Owned Websites,DET0810,Detection of Search Victim-Owned Websites,0,1,0,PRE,Ingen regel
+Reconnaissance,T1589,Gather Victim Identity Information,DET0841,Detection of Gather Victim Identity Information,2,1,0,PRE,Partial
+Reconnaissance,T1589.001,Credentials,DET0813,Detection of Credentials,2,1,0,PRE,Partial
+Reconnaissance,T1589.002,Email Addresses,DET0814,Detection of Email Addresses,2,1,0,PRE,Partial
+Reconnaissance,T1589.003,Employee Names,DET0857,Detection of Employee Names,0,1,0,PRE,No rule
+Reconnaissance,T1590,Gather Victim Network Information,DET0869,Detection of Gather Victim Network Information,6,1,0,PRE,Partial
+Reconnaissance,T1590.001,Domain Properties,DET0847,Detection of Domain Properties,2,1,0,PRE,Partial
+Reconnaissance,T1590.002,DNS,DET0843,Detection of DNS,2,1,0,PRE,Partial
+Reconnaissance,T1590.003,Network Trust Dependencies,DET0828,Detection of Network Trust Dependencies,0,1,0,PRE,No rule
+Reconnaissance,T1590.004,Network Topology,DET0819,Detection of Network Topology,0,1,0,PRE,No rule
+Reconnaissance,T1590.005,IP Addresses,DET0815,Detection of IP Addresses,4,1,0,PRE,Partial
+Reconnaissance,T1590.006,Network Security Appliances,DET0889,Detection of Network Security Appliances,0,1,0,PRE,No rule
+Reconnaissance,T1591,Gather Victim Org Information,DET0890,Detection of Gather Victim Org Information,0,1,0,PRE,No rule
+Reconnaissance,T1591.001,Determine Physical Locations,DET0806,Detection of Determine Physical Locations,0,1,0,PRE,No rule
+Reconnaissance,T1591.002,Business Relationships,DET0855,Detection of Business Relationships,0,1,0,PRE,No rule
+Reconnaissance,T1591.003,Identify Business Tempo,DET0849,Detection of Identify Business Tempo,0,1,0,PRE,No rule
+Reconnaissance,T1591.004,Identify Roles,DET0807,Detection of Identify Roles,2,1,0,PRE,Partial
+Reconnaissance,T1592,Gather Victim Host Information,DET0826,Detection of Gather Victim Host Information,4,1,0,PRE,Partial
+Reconnaissance,T1592.001,Hardware,DET0887,Detection of Hardware,1,1,0,PRE,Partial
+Reconnaissance,T1592.002,Software,DET0888,Detection of Software,1,1,0,PRE,Partial
+Reconnaissance,T1592.003,Firmware,DET0818,Detection of Firmware,0,1,0,PRE,No rule
+Reconnaissance,T1592.004,Client Configurations,DET0820,Detection of Client Configurations,4,1,0,PRE,Partial
+Reconnaissance,T1593,Search Open Websites/Domains,DET0856,Detection of Search Open Websites/Domains,0,1,0,PRE,No rule
+Reconnaissance,T1593.001,Social Media,DET0812,Detection of Social Media,0,1,0,PRE,No rule
+Reconnaissance,T1593.002,Search Engines,DET0811,Detection of Search Engines,0,1,0,PRE,No rule
+Reconnaissance,T1593.003,Code Repositories,DET0805,Detection of Code Repositories,2,1,0,PRE,Partial
+Reconnaissance,T1594,Search Victim-Owned Websites,DET0810,Detection of Search Victim-Owned Websites,0,1,0,PRE,No rule
 Reconnaissance,T1595,Active Scanning,DET0830,Detection of Active Scanning,37,1,1,,Full
 Reconnaissance,T1595.001,Scanning IP Blocks,DET0817,Detection of Scanning IP Blocks,10,1,1,,Full
 Reconnaissance,T1595.002,Vulnerability Scanning,DET0867,Detection of Vulnerability Scanning,16,1,1,,Full
 Reconnaissance,T1595.003,Wordlist Scanning,DET0868,Detection of Wordlist Scanning,10,1,1,,Full
-Reconnaissance,T1596,Search Open Technical Databases,DET0860,Detection of Search Open Technical Databases,0,1,0,PRE,Ingen regel
-Reconnaissance,T1596.001,DNS/Passive DNS,DET0877,Detection of DNS/Passive DNS,0,1,0,PRE,Ingen regel
-Reconnaissance,T1596.002,WHOIS,DET0832,Detection of WHOIS,0,1,0,PRE,Ingen regel
-Reconnaissance,T1596.003,Digital Certificates,DET0831,Detection of Digital Certificates,0,1,0,PRE,Ingen regel
-Reconnaissance,T1596.004,CDNs,DET0809,Detection of CDNs,0,1,0,PRE,Ingen regel
-Reconnaissance,T1596.005,Scan Databases,DET0858,Detection of Scan Databases,0,1,0,PRE,Ingen regel
-Reconnaissance,T1597,Search Closed Sources,DET0822,Detection of Search Closed Sources,0,1,0,PRE,Ingen regel
-Reconnaissance,T1597.001,Threat Intel Vendors,DET0816,Detection of Threat Intel Vendors,0,1,0,PRE,Ingen regel
-Reconnaissance,T1597.002,Purchase Technical Data,DET0880,Detection of Purchase Technical Data,0,1,0,PRE,Ingen regel
+Reconnaissance,T1596,Search Open Technical Databases,DET0860,Detection of Search Open Technical Databases,0,1,0,PRE,No rule
+Reconnaissance,T1596.001,DNS/Passive DNS,DET0877,Detection of DNS/Passive DNS,0,1,0,PRE,No rule
+Reconnaissance,T1596.002,WHOIS,DET0832,Detection of WHOIS,0,1,0,PRE,No rule
+Reconnaissance,T1596.003,Digital Certificates,DET0831,Detection of Digital Certificates,0,1,0,PRE,No rule
+Reconnaissance,T1596.004,CDNs,DET0809,Detection of CDNs,0,1,0,PRE,No rule
+Reconnaissance,T1596.005,Scan Databases,DET0858,Detection of Scan Databases,0,1,0,PRE,No rule
+Reconnaissance,T1597,Search Closed Sources,DET0822,Detection of Search Closed Sources,0,1,0,PRE,No rule
+Reconnaissance,T1597.001,Threat Intel Vendors,DET0816,Detection of Threat Intel Vendors,0,1,0,PRE,No rule
+Reconnaissance,T1597.002,Purchase Technical Data,DET0880,Detection of Purchase Technical Data,0,1,0,PRE,No rule
 Reconnaissance,T1598,Phishing for Information,DET0823,Detection of Phishing for Information,3,1,1,,Full
-Reconnaissance,T1598.001,Spearphishing Service,DET0821,Detection of Spearphishing Service,0,1,0,PRE,Ingen regel
-Reconnaissance,T1598.002,Spearphishing Attachment,DET0865,Detection of Spearphishing Attachment,1,1,0,PRE,Delvis
-Reconnaissance,T1598.003,Spearphishing Link,DET0878,Detection of Spearphishing Link,0,1,0,PRE,Ingen regel
-Reconnaissance,T1598.004,Spearphishing Voice,DET0886,Detection of Spearphishing Voice,0,1,0,PRE,Ingen regel
-Reconnaissance,T1681,Search Threat Vendor Data,DET0866,Detection of Search Threat Vendor Data,0,1,0,PRE,Ingen regel
-Reconnaissance,T1682,Query Public AI Services,DET0919,Detection of Query Public AI Services,0,1,0,PRE,Ingen regel
-Resource Development,T1583,Acquire Infrastructure,DET0895,Detection of Acquire Infrastructure,4,1,0,PRE,Delvis
-Resource Development,T1583.001,Domains,DET0892,Detection of Domains,2,1,0,PRE,Delvis
-Resource Development,T1583.002,DNS Server,DET0862,Detection of DNS Server,0,1,0,PRE,Ingen regel
-Resource Development,T1583.003,Virtual Private Server,DET0838,Detection of Virtual Private Server,0,1,0,PRE,Ingen regel
-Resource Development,T1583.004,Server,DET0871,Detection of Server,0,1,0,PRE,Ingen regel
-Resource Development,T1583.005,Botnet,DET0837,Detection of Botnet,0,1,0,PRE,Ingen regel
-Resource Development,T1583.006,Web Services,DET0896,Detection of Web Services,2,1,0,PRE,Delvis
-Resource Development,T1583.007,Serverless,DET0829,Detection of Serverless,0,1,0,PRE,Ingen regel
-Resource Development,T1583.008,Malvertising,DET0836,Detection of Malvertising,0,1,0,PRE,Ingen regel
-Resource Development,T1584,Compromise Infrastructure,DET0885,Detection of Compromise Infrastructure,6,1,0,PRE,Delvis
-Resource Development,T1584.001,Domains,DET0863,Detection of Domains,3,1,0,PRE,Delvis
-Resource Development,T1584.002,DNS Server,DET0891,Detection of DNS Server,0,1,0,PRE,Ingen regel
-Resource Development,T1584.003,Virtual Private Server,DET0854,Detection of Virtual Private Server,0,1,0,PRE,Ingen regel
-Resource Development,T1584.004,Server,DET0874,Detection of Server,0,1,0,PRE,Ingen regel
-Resource Development,T1584.005,Botnet,DET0883,Detection of Botnet,0,1,0,PRE,Ingen regel
-Resource Development,T1584.006,Web Services,DET0882,Detection of Web Services,0,1,0,PRE,Ingen regel
-Resource Development,T1584.007,Serverless,DET0864,Detection of Serverless,0,1,0,PRE,Ingen regel
-Resource Development,T1584.008,Network Devices,DET0859,Detection of Network Devices,0,1,0,PRE,Ingen regel
-Resource Development,T1585,Establish Accounts,DET0873,Detection of Establish Accounts,1,1,0,PRE,Delvis
-Resource Development,T1585.001,Social Media Accounts,DET0851,Detection of Social Media Accounts,0,1,0,PRE,Ingen regel
-Resource Development,T1585.002,Email Accounts,DET0835,Detection of Email Accounts,0,1,0,PRE,Ingen regel
-Resource Development,T1585.003,Cloud Accounts,DET0846,Detection of Cloud Accounts,0,1,0,PRE,Ingen regel
-Resource Development,T1586,Compromise Accounts,DET0876,Detection of Compromise Accounts,4,1,0,PRE,Delvis
-Resource Development,T1586.001,Social Media Accounts,DET0870,Detection of Social Media Accounts,1,1,0,PRE,Delvis
-Resource Development,T1586.002,Email Accounts,DET0861,Detection of Email Accounts,0,1,0,PRE,Ingen regel
-Resource Development,T1586.003,Cloud Accounts,DET0879,Detection of Cloud Accounts,40,1,0,PRE,Delvis
-Resource Development,T1587,Develop Capabilities,DET0853,Detection of Develop Capabilities,5,1,0,PRE,Delvis
-Resource Development,T1587.001,Malware,DET0872,Detection of Malware,9,1,0,PRE,Delvis
-Resource Development,T1587.002,Code Signing Certificates,DET0833,Detection of Code Signing Certificates,1,1,0,PRE,Delvis
-Resource Development,T1587.003,Digital Certificates,DET0844,Detection of Digital Certificates,1,1,0,PRE,Delvis
-Resource Development,T1587.004,Exploits,DET0894,Detection of Exploits,0,1,0,PRE,Ingen regel
-Resource Development,T1588,Obtain Capabilities,DET0850,Detection of Obtain Capabilities,4,1,0,PRE,Delvis
-Resource Development,T1588.001,Malware,DET0845,Detection of Malware,2,1,0,PRE,Delvis
-Resource Development,T1588.002,Tool,DET0852,Detection of Tool,13,1,0,PRE,Delvis
-Resource Development,T1588.003,Code Signing Certificates,DET0875,Detection of Code Signing Certificates,0,1,0,PRE,Ingen regel
-Resource Development,T1588.004,Digital Certificates,DET0848,Detection of Digital Certificates,1,1,0,PRE,Delvis
-Resource Development,T1588.005,Exploits,DET0827,Detection of Exploits,0,1,0,PRE,Ingen regel
-Resource Development,T1588.006,Vulnerabilities,DET0808,Detection of Vulnerabilities,0,1,0,PRE,Ingen regel
-Resource Development,T1588.007,Artificial Intelligence,DET0842,Detection of Artificial Intelligence,0,1,0,PRE,Ingen regel
-Resource Development,T1608,Stage Capabilities,DET0839,Detection of Stage Capabilities,14,1,0,PRE,Delvis
-Resource Development,T1608.001,Upload Malware,DET0824,Detection of Upload Malware,3,1,0,PRE,Delvis
-Resource Development,T1608.002,Upload Tool,DET0834,Detection of Upload Tool,1,1,0,PRE,Delvis
-Resource Development,T1608.003,Install Digital Certificate,DET0840,Detection of Install Digital Certificate,1,1,0,PRE,Delvis
-Resource Development,T1608.004,Drive-by Target,DET0825,Detection of Drive-by Target,0,1,0,PRE,Ingen regel
-Resource Development,T1608.005,Link Target,DET0893,Detection of Link Target,0,1,0,PRE,Ingen regel
-Resource Development,T1608.006,SEO Poisoning,DET0881,Detection of SEO Poisoning,0,1,0,PRE,Ingen regel
-Resource Development,T1608.007,AI Result Poisoning,DET0922,Detection of AI Result Poisoning,0,1,0,PRE,Ingen regel
-Resource Development,T1650,Acquire Access,DET0884,Detection of Acquire Access,0,1,0,PRE,Ingen regel
-Resource Development,T1683,Generate Content,DET0916,Detection of Generate Content,0,1,0,PRE,Ingen regel
-Resource Development,T1683.001,Written Content,DET0917,Detection of Written Content,0,1,0,PRE,Ingen regel
-Resource Development,T1683.002,Audio-Visual Content,DET0918,Detection of Audio-Visual Content,0,1,0,PRE,Ingen regel
+Reconnaissance,T1598.001,Spearphishing Service,DET0821,Detection of Spearphishing Service,0,1,0,PRE,No rule
+Reconnaissance,T1598.002,Spearphishing Attachment,DET0865,Detection of Spearphishing Attachment,1,1,0,PRE,Partial
+Reconnaissance,T1598.003,Spearphishing Link,DET0878,Detection of Spearphishing Link,0,1,0,PRE,No rule
+Reconnaissance,T1598.004,Spearphishing Voice,DET0886,Detection of Spearphishing Voice,0,1,0,PRE,No rule
+Reconnaissance,T1681,Search Threat Vendor Data,DET0866,Detection of Search Threat Vendor Data,0,1,0,PRE,No rule
+Reconnaissance,T1682,Query Public AI Services,DET0919,Detection of Query Public AI Services,0,1,0,PRE,No rule
+Resource Development,T1583,Acquire Infrastructure,DET0895,Detection of Acquire Infrastructure,4,1,0,PRE,Partial
+Resource Development,T1583.001,Domains,DET0892,Detection of Domains,2,1,0,PRE,Partial
+Resource Development,T1583.002,DNS Server,DET0862,Detection of DNS Server,0,1,0,PRE,No rule
+Resource Development,T1583.003,Virtual Private Server,DET0838,Detection of Virtual Private Server,0,1,0,PRE,No rule
+Resource Development,T1583.004,Server,DET0871,Detection of Server,0,1,0,PRE,No rule
+Resource Development,T1583.005,Botnet,DET0837,Detection of Botnet,0,1,0,PRE,No rule
+Resource Development,T1583.006,Web Services,DET0896,Detection of Web Services,2,1,0,PRE,Partial
+Resource Development,T1583.007,Serverless,DET0829,Detection of Serverless,0,1,0,PRE,No rule
+Resource Development,T1583.008,Malvertising,DET0836,Detection of Malvertising,0,1,0,PRE,No rule
+Resource Development,T1584,Compromise Infrastructure,DET0885,Detection of Compromise Infrastructure,6,1,0,PRE,Partial
+Resource Development,T1584.001,Domains,DET0863,Detection of Domains,3,1,0,PRE,Partial
+Resource Development,T1584.002,DNS Server,DET0891,Detection of DNS Server,0,1,0,PRE,No rule
+Resource Development,T1584.003,Virtual Private Server,DET0854,Detection of Virtual Private Server,0,1,0,PRE,No rule
+Resource Development,T1584.004,Server,DET0874,Detection of Server,0,1,0,PRE,No rule
+Resource Development,T1584.005,Botnet,DET0883,Detection of Botnet,0,1,0,PRE,No rule
+Resource Development,T1584.006,Web Services,DET0882,Detection of Web Services,0,1,0,PRE,No rule
+Resource Development,T1584.007,Serverless,DET0864,Detection of Serverless,0,1,0,PRE,No rule
+Resource Development,T1584.008,Network Devices,DET0859,Detection of Network Devices,0,1,0,PRE,No rule
+Resource Development,T1585,Establish Accounts,DET0873,Detection of Establish Accounts,1,1,0,PRE,Partial
+Resource Development,T1585.001,Social Media Accounts,DET0851,Detection of Social Media Accounts,0,1,0,PRE,No rule
+Resource Development,T1585.002,Email Accounts,DET0835,Detection of Email Accounts,0,1,0,PRE,No rule
+Resource Development,T1585.003,Cloud Accounts,DET0846,Detection of Cloud Accounts,0,1,0,PRE,No rule
+Resource Development,T1586,Compromise Accounts,DET0876,Detection of Compromise Accounts,4,1,0,PRE,Partial
+Resource Development,T1586.001,Social Media Accounts,DET0870,Detection of Social Media Accounts,1,1,0,PRE,Partial
+Resource Development,T1586.002,Email Accounts,DET0861,Detection of Email Accounts,0,1,0,PRE,No rule
+Resource Development,T1586.003,Cloud Accounts,DET0879,Detection of Cloud Accounts,40,1,0,PRE,Partial
+Resource Development,T1587,Develop Capabilities,DET0853,Detection of Develop Capabilities,5,1,0,PRE,Partial
+Resource Development,T1587.001,Malware,DET0872,Detection of Malware,9,1,0,PRE,Partial
+Resource Development,T1587.002,Code Signing Certificates,DET0833,Detection of Code Signing Certificates,1,1,0,PRE,Partial
+Resource Development,T1587.003,Digital Certificates,DET0844,Detection of Digital Certificates,1,1,0,PRE,Partial
+Resource Development,T1587.004,Exploits,DET0894,Detection of Exploits,0,1,0,PRE,No rule
+Resource Development,T1588,Obtain Capabilities,DET0850,Detection of Obtain Capabilities,4,1,0,PRE,Partial
+Resource Development,T1588.001,Malware,DET0845,Detection of Malware,2,1,0,PRE,Partial
+Resource Development,T1588.002,Tool,DET0852,Detection of Tool,13,1,0,PRE,Partial
+Resource Development,T1588.003,Code Signing Certificates,DET0875,Detection of Code Signing Certificates,0,1,0,PRE,No rule
+Resource Development,T1588.004,Digital Certificates,DET0848,Detection of Digital Certificates,1,1,0,PRE,Partial
+Resource Development,T1588.005,Exploits,DET0827,Detection of Exploits,0,1,0,PRE,No rule
+Resource Development,T1588.006,Vulnerabilities,DET0808,Detection of Vulnerabilities,0,1,0,PRE,No rule
+Resource Development,T1588.007,Artificial Intelligence,DET0842,Detection of Artificial Intelligence,0,1,0,PRE,No rule
+Resource Development,T1608,Stage Capabilities,DET0839,Detection of Stage Capabilities,14,1,0,PRE,Partial
+Resource Development,T1608.001,Upload Malware,DET0824,Detection of Upload Malware,3,1,0,PRE,Partial
+Resource Development,T1608.002,Upload Tool,DET0834,Detection of Upload Tool,1,1,0,PRE,Partial
+Resource Development,T1608.003,Install Digital Certificate,DET0840,Detection of Install Digital Certificate,1,1,0,PRE,Partial
+Resource Development,T1608.004,Drive-by Target,DET0825,Detection of Drive-by Target,0,1,0,PRE,No rule
+Resource Development,T1608.005,Link Target,DET0893,Detection of Link Target,0,1,0,PRE,No rule
+Resource Development,T1608.006,SEO Poisoning,DET0881,Detection of SEO Poisoning,0,1,0,PRE,No rule
+Resource Development,T1608.007,AI Result Poisoning,DET0922,Detection of AI Result Poisoning,0,1,0,PRE,No rule
+Resource Development,T1650,Acquire Access,DET0884,Detection of Acquire Access,0,1,0,PRE,No rule
+Resource Development,T1683,Generate Content,DET0916,Detection of Generate Content,0,1,0,PRE,No rule
+Resource Development,T1683.001,Written Content,DET0917,Detection of Written Content,0,1,0,PRE,No rule
+Resource Development,T1683.002,Audio-Visual Content,DET0918,Detection of Audio-Visual Content,0,1,0,PRE,No rule
 Initial Access,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,472,5,5,,Full
-Initial Access,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Delvis
-Initial Access,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Delvis
+Initial Access,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Partial
+Initial Access,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Partial
 Initial Access,T1078.003,Local Accounts,DET0407,Detection of Local Account Abuse for Initial Access and Persistence,28,3,3,,Full
 Initial Access,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,260,4,4,,Full
 Initial Access,T1091,Replication Through Removable Media,DET0301,Removable Media Execution Chain Detection via File and Process Activity,9,1,1,,Full
@@ -108,43 +108,43 @@ Initial Access,T1190,Exploit Public-Facing Application,DET0080,Exploit Public-Fa
 Initial Access,T1195,Supply Chain Compromise,DET0537,Behavioral detection for Supply Chain Compromise (package/update tamper → install → first-run),59,3,3,,Full
 Initial Access,T1195.001,Compromise Software Dependencies and Development Tools,DET0009,Supply-chain tamper in dependencies/dev-tools (manager→write/install→first-run→egress),12,3,3,,Full
 Initial Access,T1195.002,Compromise Software Supply Chain,DET0309,Compromised software/update chain (installer/write → first-run/child → egress/signature anomaly),39,3,3,,Full
-Initial Access,T1195.003,Compromise Hardware Supply Chain,DET0368,Hardware Supply Chain Compromise Detection via Host Status & Boot Integrity Checks,0,3,0,"Windows, Linux, macOS",Ingen regel
-Initial Access,T1199,Trusted Relationship,DET0488,Detect abuse of Trusted Relationships (third-party and delegated admin access),12,7,4,"Windows, Linux, macOS",Delvis
+Initial Access,T1195.003,Compromise Hardware Supply Chain,DET0368,Hardware Supply Chain Compromise Detection via Host Status & Boot Integrity Checks,0,3,0,"Windows, Linux, macOS",No rule
+Initial Access,T1199,Trusted Relationship,DET0488,Detect abuse of Trusted Relationships (third-party and delegated admin access),12,7,4,"Windows, Linux, macOS",Partial
 Initial Access,T1200,Hardware Additions,DET0069,Detect unauthorized or suspicious Hardware Additions (USB/Thunderbolt/Network),13,3,3,,Full
 Initial Access,T1566,Phishing,DET0070,Detection Strategy for Phishing across platforms.,103,6,6,,Full
 Initial Access,T1566.001,Spearphishing Attachment,DET0236,Detection Strategy for Spearphishing Attachment across OS Platforms,89,3,3,,Full
 Initial Access,T1566.002,Spearphishing Link,DET0107,Detection Strategy for Spearphishing Links,53,4,4,,Full
-Initial Access,T1566.003,Spearphishing via Service,DET0115,Detection Strategy for Spearphishing via a Service across OS Platforms,2,3,0,"Windows, Linux, macOS",Delvis
-Initial Access,T1566.004,Spearphishing Voice,DET0245,Detection Strategy for Spearphishing Voice across OS platforms,0,4,0,"Windows, Linux, macOS, Identity Provider",Ingen regel
-Initial Access,T1659,Content Injection,DET0349,Detection Strategy for Content Injection,0,3,0,"Windows, Linux, macOS",Ingen regel
-Initial Access,T1669,Wi-Fi Networks,DET0536,Detection Strategy for Wi-Fi Networks,0,4,0,"Windows, Linux, macOS, Network Devices",Ingen regel
+Initial Access,T1566.003,Spearphishing via Service,DET0115,Detection Strategy for Spearphishing via a Service across OS Platforms,2,3,0,"Windows, Linux, macOS",Partial
+Initial Access,T1566.004,Spearphishing Voice,DET0245,Detection Strategy for Spearphishing Voice across OS platforms,0,4,0,"Windows, Linux, macOS, Identity Provider",No rule
+Initial Access,T1659,Content Injection,DET0349,Detection Strategy for Content Injection,0,3,0,"Windows, Linux, macOS",No rule
+Initial Access,T1669,Wi-Fi Networks,DET0536,Detection Strategy for Wi-Fi Networks,0,4,0,"Windows, Linux, macOS, Network Devices",No rule
 Execution,T1047,Windows Management Instrumentation,DET0364,Behavioral Detection Strategy for WMI Execution Abuse on Windows,112,1,1,,Full
-Execution,T1053,Scheduled Task/Job,DET0094,Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse,71,5,4,ESXi,Delvis
+Execution,T1053,Scheduled Task/Job,DET0094,Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse,71,5,4,ESXi,Partial
 Execution,T1053.002,At,DET0333,Cross-Platform Detection of Scheduled Task/Job Abuse via `at` Utility,18,3,3,,Full
-Execution,T1053.003,Cron,DET0290,Cross-Platform Detection of Cron Job Abuse for Persistence and Execution,35,3,2,ESXi,Delvis
+Execution,T1053.003,Cron,DET0290,Cross-Platform Detection of Cron Job Abuse for Persistence and Execution,35,3,2,ESXi,Partial
 Execution,T1053.005,Scheduled Task,DET0441,Detection of Suspicious Scheduled Task Creation and Execution on Windows,92,1,1,,Full
 Execution,T1053.006,Systemd Timers,DET0231,Behavioral Detection of Systemd Timer Abuse for Scheduled Execution,6,1,1,,Full
 Execution,T1053.007,Container Orchestration Job,DET0206,Detection of Malicious Kubernetes CronJob Scheduling,5,1,1,,Full
-Execution,T1059,Command and Scripting Interpreter,DET0516,Behavioral Detection of Command and Scripting Interpreter Abuse,619,5,4,ESXi,Delvis
+Execution,T1059,Command and Scripting Interpreter,DET0516,Behavioral Detection of Command and Scripting Interpreter Abuse,619,5,4,ESXi,Partial
 Execution,T1059.001,PowerShell,DET0455,Abuse of PowerShell for Arbitrary Execution,460,1,1,,Full
 Execution,T1059.002,AppleScript,DET0414,Detection of AppleScript-Based Execution on macOS,32,1,1,,Full
 Execution,T1059.003,Windows Command Shell,DET0202,Behavioral Detection of Windows Command Shell Execution,157,1,1,,Full
-Execution,T1059.004,Unix Shell,DET0384,Behavioral Detection of Unix Shell Execution,229,4,3,ESXi,Delvis
+Execution,T1059.004,Unix Shell,DET0384,Behavioral Detection of Unix Shell Execution,229,4,3,ESXi,Partial
 Execution,T1059.005,Visual Basic,DET0076,Behavioral Detection of Visual Basic Execution (VBS/VBA/VBScript),64,3,3,,Full
-Execution,T1059.006,Python,DET0063,Cross-Platform Behavioral Detection of Python Execution,63,4,3,ESXi,Delvis
+Execution,T1059.006,Python,DET0063,Cross-Platform Behavioral Detection of Python Execution,63,4,3,ESXi,Partial
 Execution,T1059.007,JavaScript,DET0264,Cross-Platform Detection of JavaScript Execution Abuse,77,3,3,,Full
 Execution,T1059.008,Network Device CLI,DET0142,Behavioral Detection of CLI Abuse on Network Devices,2,1,1,,Full
 Execution,T1059.009,Cloud API,DET0078,Behavioral Detection of Malicious Cloud API Scripting,7,1,1,,Full
 Execution,T1059.010,AutoHotKey & AutoIT,DET0332,Detection Strategy for AutoHotKey & AutoIT Abuse,1,1,1,,Full
-Execution,T1059.011,Lua,DET0101,Detection Strategy for Lua Scripting Abuse,10,4,3,Network Devices,Delvis
-Execution,T1059.012,Hypervisor CLI,DET0558,Detection Strategy for ESXi Hypervisor CLI Abuse,9,1,0,ESXi,Delvis
-Execution,T1059.013,Container CLI/API,DET0083,Container CLI and API Abuse via Docker/Kubernetes (T1059.013),1,1,0,Containers,Delvis
-Execution,T1072,Software Deployment Tools,DET0223,Detection of Adversary Abuse of Software Deployment Tools,25,5,4,Network Devices,Delvis
+Execution,T1059.011,Lua,DET0101,Detection Strategy for Lua Scripting Abuse,10,4,3,Network Devices,Partial
+Execution,T1059.012,Hypervisor CLI,DET0558,Detection Strategy for ESXi Hypervisor CLI Abuse,9,1,0,ESXi,Partial
+Execution,T1059.013,Container CLI/API,DET0083,Container CLI and API Abuse via Docker/Kubernetes (T1059.013),1,1,0,Containers,Partial
+Execution,T1072,Software Deployment Tools,DET0223,Detection of Adversary Abuse of Software Deployment Tools,25,5,4,Network Devices,Partial
 Execution,T1106,Native API,DET0529,Behavioral Detection of Native API Invocation via Unusual DLL Loads and Direct Syscalls,29,3,3,,Full
 Execution,T1127,Trusted Developer Utilities Proxy Execution,DET0172,"Behavior-chain, platform-aware detection strategy for T1127 Trusted Developer Utilities Proxy Execution (Windows)",55,1,1,,Full
 Execution,T1127.001,MSBuild,DET0556,Behavior-chain detection strategy for T1127.001 Trusted Developer Utilities Proxy Execution: MSBuild (Windows),21,1,1,,Full
-Execution,T1127.002,ClickOnce,DET0191,Behavior-chain detection strategy for T1127.002 Trusted Developer Utilities Proxy Execution: ClickOnce (Windows),0,1,0,Windows,Ingen regel
-Execution,T1127.003,JamPlus,DET0585,Behavior-chain detection strategy for T1127.003 Trusted Developer Utilities Proxy Execution: JamPlus (Windows),0,1,0,Windows,Ingen regel
+Execution,T1127.002,ClickOnce,DET0191,Behavior-chain detection strategy for T1127.002 Trusted Developer Utilities Proxy Execution: ClickOnce (Windows),0,1,0,Windows,No rule
+Execution,T1127.003,JamPlus,DET0585,Behavior-chain detection strategy for T1127.003 Trusted Developer Utilities Proxy Execution: JamPlus (Windows),0,1,0,Windows,No rule
 Execution,T1129,Shared Modules,DET0018,"Behavior-chain, platform-aware detection strategy for T1129 Shared Modules",15,3,3,,Full
 Execution,T1197,BITS Jobs,DET0098,"Detect abuse of Windows BITS Jobs for download, execution and persistence",31,1,1,,Full
 Execution,T1203,Exploitation for Client Execution,DET0287,Exploitation for Client Execution – cross-platform behavior chain (browser/Office/3rd-party apps),72,3,3,,Full
@@ -152,19 +152,19 @@ Execution,T1204,User Execution,DET0478,User Execution – multi-surface behavior
 Execution,T1204.001,Malicious Link,DET0066,User Execution – Malicious Link (click → suspicious egress → download/write → follow-on activity),15,3,3,,Full
 Execution,T1204.002,Malicious File,DET0294,User Execution – Malicious File via download/open → spawn chain (T1204.002),141,3,3,,Full
 Execution,T1204.003,Malicious Image,DET0248,User Execution – Malicious Image (containers & IaaS) – pull/run → start → anomalous behavior (T1204.003),10,2,2,,Full
-Execution,T1204.004,Malicious Copy and Paste,DET0340,User Execution – Malicious Copy & Paste (browser/email → shell with obfuscated one-liner) – T1204.004,12,3,2,macOS,Delvis
-Execution,T1204.005,Malicious Library,DET0252,User-Initiated Malicious Library Installation via Package Manager (T1204.005),1,3,2,Windows,Delvis
-Execution,T1559,Inter-Process Communication,DET0493,Detect Abuse of Inter-Process Communication (T1559),19,3,2,macOS,Delvis
+Execution,T1204.004,Malicious Copy and Paste,DET0340,User Execution – Malicious Copy & Paste (browser/email → shell with obfuscated one-liner) – T1204.004,12,3,2,macOS,Partial
+Execution,T1204.005,Malicious Library,DET0252,User-Initiated Malicious Library Installation via Package Manager (T1204.005),1,3,2,Windows,Partial
+Execution,T1559,Inter-Process Communication,DET0493,Detect Abuse of Inter-Process Communication (T1559),19,3,2,macOS,Partial
 Execution,T1559.001,Component Object Model,DET0224,Detect Abuse of Component Object Model (T1559.001),16,1,1,,Full
 Execution,T1559.002,Dynamic Data Exchange,DET0504,Detect Abuse of Dynamic Data Exchange (T1559.002),1,1,1,,Full
-Execution,T1559.003,XPC Services,DET0335,Detect Abuse of XPC Services (T1559.003),0,1,0,macOS,Ingen regel
+Execution,T1559.003,XPC Services,DET0335,Detect Abuse of XPC Services (T1559.003),0,1,0,macOS,No rule
 Execution,T1569,System Services,DET0279,Detection Strategy for System Services across OS platforms.,17,3,3,,Full
 Execution,T1569.001,Launchctl,DET0265,Detection Strategy for System Services: Launchctl,2,1,1,,Full
 Execution,T1569.002,Service Execution,DET0421,Detection Strategy for System Services Service Execution,82,1,1,,Full
-Execution,T1569.003,Systemctl,DET0073,Detection Strategy for System Services: Systemctl,0,1,0,Linux,Ingen regel
+Execution,T1569.003,Systemctl,DET0073,Detection Strategy for System Services: Systemctl,0,1,0,Linux,No rule
 Execution,T1574,Hijack Execution Flow,DET0218,Detection Strategy for Hijack Execution Flow across OS platforms.,90,3,3,,Full
 Execution,T1574.001,DLL,DET0201,Detection Strategy for Hijack Execution Flow for DLLs,110,1,1,,Full
-Execution,T1574.004,Dylib Hijacking,DET0152,Detection Strategy for Hijack Execution Flow: Dylib Hijacking,0,1,0,macOS,Ingen regel
+Execution,T1574.004,Dylib Hijacking,DET0152,Detection Strategy for Hijack Execution Flow: Dylib Hijacking,0,1,0,macOS,No rule
 Execution,T1574.005,Executable Installer File Permissions Weakness,DET0038,Detection Strategy for Hijack Execution Flow using Executable Installer File Permissions Weakness,2,1,1,,Full
 Execution,T1574.006,Dynamic Linker Hijacking,DET0435,Detection Strategy for Hijack Execution Flow: Dynamic Linker Hijacking,28,2,2,,Full
 Execution,T1574.007,Path Interception by PATH Environment Variable,DET0004,Detection Strategy for Hijack Execution Flow using Path Interception by PATH Environment Variable.,9,3,3,,Full
@@ -173,75 +173,75 @@ Execution,T1574.009,Path Interception by Unquoted Path,DET0064,Detection Strateg
 Execution,T1574.010,Services File Permissions Weakness,DET0436,Detection Strategy for Hijack Execution Flow through Services File Permissions Weakness.,2,1,1,,Full
 Execution,T1574.011,Services Registry Permissions Weakness,DET0427,Detection Strategy for Hijack Execution Flow through Service Registry Premission Weakness.,17,1,1,,Full
 Execution,T1574.012,COR_PROFILER,DET0479,Detection Strategy for Hijack Execution Flow using the Windows COR_PROFILER.,2,1,1,,Full
-Execution,T1574.013,KernelCallbackTable,DET0577,Detection Strategy for Hijack Execution Flow through the KernelCallbackTable on Windows.,2,1,0,Windows,Delvis
+Execution,T1574.013,KernelCallbackTable,DET0577,Detection Strategy for Hijack Execution Flow through the KernelCallbackTable on Windows.,2,1,0,Windows,Partial
 Execution,T1574.014,AppDomainManager,DET0517,Detection Strategy for Hijack Execution Flow through the AppDomainManager on Windows.,1,1,1,,Full
 Execution,T1609,Container Administration Command,DET0065,Detection Strategy for Container Administration Command Abuse,46,1,1,,Full
 Execution,T1610,Deploy Container,DET0249,Behavior-chain detection for T1610 Deploy Container across Docker & Kubernetes control/node planes,48,1,1,,Full
-Execution,T1648,Serverless Execution,DET0374,Detection Strategy for Serverless Execution (T1648),12,3,2,Office Suite,Delvis
+Execution,T1648,Serverless Execution,DET0374,Detection Strategy for Serverless Execution (T1648),12,3,2,Office Suite,Partial
 Execution,T1651,Cloud Administration Command,DET0545,Detection Strategy for Cloud Administration Command,17,1,1,,Full
-Execution,T1674,Input Injection,DET0568,Detection Strategy for Input Injection,0,3,0,"Windows, Linux, macOS",Ingen regel
-Execution,T1675,ESXi Administration Command,DET0232,Detection Strategy for ESXi Administration Command,0,1,0,ESXi,Ingen regel
-Execution,T1677,Poisoned Pipeline Execution,DET0533,Detection Strategy for Poisoned Pipeline Execution via SaaS CI/CD Workflows,0,1,0,SaaS,Ingen regel
-Execution,T1698,Indirect Prompt Injection,DET0942,Retrieved Instruction with Unauthorized Agent Action,0,1,0,SaaS,Ingen regel
-Execution,T1699,Direct Prompt Injection,DET0941,Instruction Override with Unauthorized AI Activity,0,1,0,SaaS,Ingen regel
-Persistence,T1037,Boot or Logon Initialization Scripts,DET0112,Boot or Logon Initialization Scripts Detection Strategy,31,5,3,"ESXi, Network Devices",Delvis
+Execution,T1674,Input Injection,DET0568,Detection Strategy for Input Injection,0,3,0,"Windows, Linux, macOS",No rule
+Execution,T1675,ESXi Administration Command,DET0232,Detection Strategy for ESXi Administration Command,0,1,0,ESXi,No rule
+Execution,T1677,Poisoned Pipeline Execution,DET0533,Detection Strategy for Poisoned Pipeline Execution via SaaS CI/CD Workflows,0,1,0,SaaS,No rule
+Execution,T1698,Indirect Prompt Injection,DET0942,Retrieved Instruction with Unauthorized Agent Action,0,1,0,SaaS,No rule
+Execution,T1699,Direct Prompt Injection,DET0941,Instruction Override with Unauthorized AI Activity,0,1,0,SaaS,No rule
+Persistence,T1037,Boot or Logon Initialization Scripts,DET0112,Boot or Logon Initialization Scripts Detection Strategy,31,5,3,"ESXi, Network Devices",Partial
 Persistence,T1037.001,Logon Script (Windows),DET0072,Detect Logon Script Modifications and Execution,9,1,1,,Full
 Persistence,T1037.002,Login Hook,DET0244,Detection Strategy for Login Hook Persistence on macOS,3,1,1,,Full
-Persistence,T1037.003,Network Logon Script,DET0367,Detect Network Logon Script Abuse via Multi-Event Correlation on Windows,0,1,0,Windows,Ingen regel
-Persistence,T1037.004,RC Scripts,DET0237,Detection Strategy for Boot or Logon Initialization Scripts: RC Scripts,15,4,2,"ESXi, Network Devices",Delvis
+Persistence,T1037.003,Network Logon Script,DET0367,Detect Network Logon Script Abuse via Multi-Event Correlation on Windows,0,1,0,Windows,No rule
+Persistence,T1037.004,RC Scripts,DET0237,Detection Strategy for Boot or Logon Initialization Scripts: RC Scripts,15,4,2,"ESXi, Network Devices",Partial
 Persistence,T1037.005,Startup Items,DET0429,Detect Modification of macOS Startup Items,3,1,1,,Full
-Persistence,T1053,Scheduled Task/Job,DET0094,Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse,71,5,4,ESXi,Delvis
+Persistence,T1053,Scheduled Task/Job,DET0094,Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse,71,5,4,ESXi,Partial
 Persistence,T1053.002,At,DET0333,Cross-Platform Detection of Scheduled Task/Job Abuse via `at` Utility,18,3,3,,Full
-Persistence,T1053.003,Cron,DET0290,Cross-Platform Detection of Cron Job Abuse for Persistence and Execution,35,3,2,ESXi,Delvis
+Persistence,T1053.003,Cron,DET0290,Cross-Platform Detection of Cron Job Abuse for Persistence and Execution,35,3,2,ESXi,Partial
 Persistence,T1053.005,Scheduled Task,DET0441,Detection of Suspicious Scheduled Task Creation and Execution on Windows,92,1,1,,Full
 Persistence,T1053.006,Systemd Timers,DET0231,Behavioral Detection of Systemd Timer Abuse for Scheduled Execution,6,1,1,,Full
 Persistence,T1053.007,Container Orchestration Job,DET0206,Detection of Malicious Kubernetes CronJob Scheduling,5,1,1,,Full
 Persistence,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,472,5,5,,Full
-Persistence,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Delvis
-Persistence,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Delvis
+Persistence,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Partial
+Persistence,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Partial
 Persistence,T1078.003,Local Accounts,DET0407,Detection of Local Account Abuse for Initial Access and Persistence,28,3,3,,Full
 Persistence,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,260,4,4,,Full
-Persistence,T1098,Account Manipulation,DET0096,Account Manipulation Behavior Chain Detection,402,6,5,ESXi,Delvis
+Persistence,T1098,Account Manipulation,DET0096,Account Manipulation Behavior Chain Detection,402,6,5,ESXi,Partial
 Persistence,T1098.001,Additional Cloud Credentials,DET0531,Detection Strategy for Additional Cloud Credentials in IaaS/IdP/SaaS,48,3,3,,Full
 Persistence,T1098.002,Additional Email Delegate Permissions,DET0373,Detection Strategy for Addition of Email Delegate Permissions,8,2,2,,Full
 Persistence,T1098.003,Additional Cloud Roles,DET0277,Detection Strategy for Role Addition to Cloud Accounts,79,3,3,,Full
-Persistence,T1098.004,SSH Authorized Keys,DET0126,Detection Strategy for SSH Key Injection in Authorized Keys,20,5,3,"ESXi, Network Devices",Delvis
-Persistence,T1098.005,Device Registration,DET0036,Suspicious Device Registration via Entra ID or MFA Platform,36,2,1,Windows,Delvis
+Persistence,T1098.004,SSH Authorized Keys,DET0126,Detection Strategy for SSH Key Injection in Authorized Keys,20,5,3,"ESXi, Network Devices",Partial
+Persistence,T1098.005,Device Registration,DET0036,Suspicious Device Registration via Entra ID or MFA Platform,36,2,1,Windows,Partial
 Persistence,T1098.006,Additional Container Cluster Roles,DET0572,Suspicious RoleBinding or ClusterRoleBinding Assignment in Kubernetes,33,1,1,,Full
 Persistence,T1098.007,Additional Local or Domain Groups,DET0310,Suspicious Addition to Local or Domain Groups,9,3,3,,Full
 Persistence,T1112,Modify Registry,DET0280,Behavior-Based Registry Modification Detection on Windows,246,1,1,,Full
 Persistence,T1133,External Remote Services,DET0354,"Behavior-chain detection for T1133 External Remote Services across Windows, Linux, macOS, Containers",101,4,4,,Full
 Persistence,T1136,Create Account,DET0583,Detection Strategy for T1136 - Create Account across platforms,62,5,5,,Full
-Persistence,T1136.001,Local Account,DET0447,T1136.001 Detection Strategy - Local Account Creation Across Platforms,50,6,4,"ESXi, Containers",Delvis
+Persistence,T1136.001,Local Account,DET0447,T1136.001 Detection Strategy - Local Account Creation Across Platforms,50,6,4,"ESXi, Containers",Partial
 Persistence,T1136.002,Domain Account,DET0003,T1136.002 Detection Strategy - Domain Account Creation Across Platforms,21,3,3,,Full
 Persistence,T1136.003,Cloud Account,DET0319,"Detection Strategy for T1136.003 - Cloud Account Creation across IaaS, IdP, SaaS, Office",47,4,4,,Full
 Persistence,T1137,Office Application Startup,DET0398,"Detect Office Startup-Based Persistence via Macros, Forms, and Registry Hooks",18,2,2,,Full
-Persistence,T1137.001,Office Template Macros,DET0519,Detect Persistence via Office Template Macro Injection or Registry Hijack,1,2,1,Office Suite,Delvis
-Persistence,T1137.002,Office Test,DET0315,Detect Persistence via Office Test Registry DLL Injection,3,2,1,Office Suite,Delvis
-Persistence,T1137.003,Outlook Forms,DET0029,Detect Persistence via Outlook Custom Forms Triggered by Malicious Email,1,2,1,Office Suite,Delvis
-Persistence,T1137.004,Outlook Home Page,DET0177,Detect Persistence via Outlook Home Page Exploitation,1,2,1,Office Suite,Delvis
-Persistence,T1137.005,Outlook Rules,DET0095,Detect Persistence via Malicious Outlook Rules,4,2,1,Windows,Delvis
-Persistence,T1137.006,Add-ins,DET0050,Detect Persistence via Malicious Office Add-ins,6,2,1,Office Suite,Delvis
+Persistence,T1137.001,Office Template Macros,DET0519,Detect Persistence via Office Template Macro Injection or Registry Hijack,1,2,1,Office Suite,Partial
+Persistence,T1137.002,Office Test,DET0315,Detect Persistence via Office Test Registry DLL Injection,3,2,1,Office Suite,Partial
+Persistence,T1137.003,Outlook Forms,DET0029,Detect Persistence via Outlook Custom Forms Triggered by Malicious Email,1,2,1,Office Suite,Partial
+Persistence,T1137.004,Outlook Home Page,DET0177,Detect Persistence via Outlook Home Page Exploitation,1,2,1,Office Suite,Partial
+Persistence,T1137.005,Outlook Rules,DET0095,Detect Persistence via Malicious Outlook Rules,4,2,1,Windows,Partial
+Persistence,T1137.006,Add-ins,DET0050,Detect Persistence via Malicious Office Add-ins,6,2,1,Office Suite,Partial
 Persistence,T1176,Software Extensions,DET0092,Detection of Malicious or Unauthorized Software Extensions,10,3,3,,Full
 Persistence,T1176.001,Browser Extensions,DET0044,Detecting Malicious Browser Extensions Across Platforms,8,3,3,,Full
 Persistence,T1176.002,IDE Extensions,DET0561,Detect malicious IDE extension install/usage and IDE tunneling,3,3,3,,Full
 Persistence,T1197,BITS Jobs,DET0098,"Detect abuse of Windows BITS Jobs for download, execution and persistence",31,1,1,,Full
-Persistence,T1205,Traffic Signaling,DET0524,Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205,2,4,1,"Windows, macOS, Network Devices",Delvis
-Persistence,T1205.001,Port Knocking,DET0302,Port-knock → rule/daemon change → first successful connect (T1205.001),2,4,1,"Windows, macOS, Network Devices",Delvis
-Persistence,T1205.002,Socket Filters,DET0162,Socket-filter trigger → on-host raw-socket activity → reverse connection (T1205.002),0,3,0,"Windows, Linux, macOS",Ingen regel
+Persistence,T1205,Traffic Signaling,DET0524,Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205,2,4,1,"Windows, macOS, Network Devices",Partial
+Persistence,T1205.001,Port Knocking,DET0302,Port-knock → rule/daemon change → first successful connect (T1205.001),2,4,1,"Windows, macOS, Network Devices",Partial
+Persistence,T1205.002,Socket Filters,DET0162,Socket-filter trigger → on-host raw-socket activity → reverse connection (T1205.002),0,3,0,"Windows, Linux, macOS",No rule
 Persistence,T1505,Server Software Component,DET0547,Detection Strategy for T1505 - Server Software Component,40,4,4,,Full
 Persistence,T1505.001,SQL Stored Procedures,DET0181,Detection Strategy for SQL Stored Procedures Abuse via T1505.001,15,2,2,,Full
-Persistence,T1505.002,Transport Agent,DET0166,Detection Strategy for T1505.002 - Transport Agent Abuse (Windows/Linux),3,2,1,Linux,Delvis
+Persistence,T1505.002,Transport Agent,DET0166,Detection Strategy for T1505.002 - Transport Agent Abuse (Windows/Linux),3,2,1,Linux,Partial
 Persistence,T1505.003,Web Shell,DET0394,Web Shell Detection via Server Behavior and File Execution Chains,83,3,3,,Full
 Persistence,T1505.004,IIS Components,DET0068,Detection Strategy for T1505.004 - Malicious IIS Components,21,1,1,,Full
 Persistence,T1505.005,Terminal Services DLL,DET0212,Detection Strategy for T1505.005 – Terminal Services DLL Modification (Windows),1,1,1,,Full
-Persistence,T1505.006,vSphere Installation Bundles,DET0535,Detect Abuse of vSphere Installation Bundles (VIBs) for Persistent Access,1,1,0,ESXi,Delvis
+Persistence,T1505.006,vSphere Installation Bundles,DET0535,Detect Abuse of vSphere Installation Bundles (VIBs) for Persistent Access,1,1,0,ESXi,Partial
 Persistence,T1525,Implant Internal Image,DET0334,Detection Strategy for T1525 – Implant Internal Image,10,2,2,,Full
-Persistence,T1542,Pre-OS Boot,DET0278,Detection Strategy for T1542 Pre-OS Boot,9,4,3,Network Devices,Delvis
-Persistence,T1542.001,System Firmware,DET0099,Detection Strategy for T1542.001 Pre-OS Boot: System Firmware,6,2,1,Network Devices,Delvis
-Persistence,T1542.002,Component Firmware,DET0323,Detection Strategy for T1542.002 Pre-OS Boot: Component Firmware,0,3,0,"Windows, Linux, macOS",Ingen regel
+Persistence,T1542,Pre-OS Boot,DET0278,Detection Strategy for T1542 Pre-OS Boot,9,4,3,Network Devices,Partial
+Persistence,T1542.001,System Firmware,DET0099,Detection Strategy for T1542.001 Pre-OS Boot: System Firmware,6,2,1,Network Devices,Partial
+Persistence,T1542.002,Component Firmware,DET0323,Detection Strategy for T1542.002 Pre-OS Boot: Component Firmware,0,3,0,"Windows, Linux, macOS",No rule
 Persistence,T1542.003,Bootkit,DET0150,Detection Strategy for File Creation or Modification of Boot Files,5,2,2,,Full
-Persistence,T1542.004,ROMMONkit,DET0175,Detection Strategy for T1542.004 Pre-OS Boot: ROMMONkit,0,1,0,Network Devices,Ingen regel
+Persistence,T1542.004,ROMMONkit,DET0175,Detection Strategy for T1542.004 Pre-OS Boot: ROMMONkit,0,1,0,Network Devices,No rule
 Persistence,T1542.005,TFTP Boot,DET0582,Detection Strategy for T1542.005 Pre-OS Boot: TFTP Boot,1,1,1,,Full
 Persistence,T1543,Create or Modify System Process,DET0571,Detection of System Process Creation or Modification Across Platforms,114,4,4,,Full
 Persistence,T1543.001,Launch Agent,DET0434,Detection of Launch Agent Creation or Modification on macOS,13,1,1,,Full
@@ -249,13 +249,13 @@ Persistence,T1543.002,Systemd Service,DET0253,Detection of Systemd Service Creat
 Persistence,T1543.003,Windows Service,DET0552,Detection of Windows Service Creation or Modification,85,1,1,,Full
 Persistence,T1543.004,Launch Daemon,DET0401,Detection Strategy for Launch Daemon Creation or Modification (macOS),11,1,1,,Full
 Persistence,T1543.005,Container Service,DET0473,Detect persistent or elevated container services via container runtime or cluster manipulation,2,1,1,,Full
-Persistence,T1546,Event Triggered Execution,DET0010,Behavioral Detection of Event Triggered Execution Across Platforms,89,6,5,Office Suite,Delvis
+Persistence,T1546,Event Triggered Execution,DET0010,Behavioral Detection of Event Triggered Execution Across Platforms,89,6,5,Office Suite,Partial
 Persistence,T1546.001,Change Default File Association,DET0061,Detect Default File Association Hijack via Registry & Execution Correlation on Windows,7,1,1,,Full
 Persistence,T1546.002,Screensaver,DET0154,Detect Screensaver-Based Persistence via Registry and Execution Chains,8,1,1,,Full
 Persistence,T1546.003,Windows Management Instrumentation Event Subscription,DET0086,Detect WMI Event Subscription for Persistence via WmiPrvSE Process and MOF Compilation,21,1,1,,Full
 Persistence,T1546.004,Unix Shell Configuration Modification,DET0020,Detect Shell Configuration Modification for Persistence via Event-Triggered Execution,16,2,2,,Full
 Persistence,T1546.005,Trap,DET0369,Detection Strategy for Event Triggered Execution via Trap (T1546.005),1,2,2,,Full
-Persistence,T1546.006,LC_LOAD_DYLIB Addition,DET0216,Detection Strategy for LC_LOAD_DYLIB Modification in Mach-O Binaries on macOS,0,1,0,macOS,Ingen regel
+Persistence,T1546.006,LC_LOAD_DYLIB Addition,DET0216,Detection Strategy for LC_LOAD_DYLIB Modification in Mach-O Binaries on macOS,0,1,0,macOS,No rule
 Persistence,T1546.007,Netsh Helper DLL,DET0575,Detection Strategy for Netsh Helper DLL Persistence via Registry and Child Process Monitoring (Windows),5,1,1,,Full
 Persistence,T1546.008,Accessibility Features,DET0033,Detection Strategy for Accessibility Feature Hijacking via Binary Replacement or Registry Modification,17,1,1,,Full
 Persistence,T1546.009,AppCert DLLs,DET0362,Detection Strategy for AppCert DLLs Persistence via Registry Injection,5,1,1,,Full
@@ -265,7 +265,7 @@ Persistence,T1546.012,Image File Execution Options Injection,DET0422,Detection S
 Persistence,T1546.013,PowerShell Profile,DET0451,Detection Strategy for PowerShell Profile Persistence via profile.ps1 Modification,4,1,1,,Full
 Persistence,T1546.014,Emond,DET0555,Detection Strategy for Event Triggered Execution via emond on macOS,3,1,1,,Full
 Persistence,T1546.015,Component Object Model Hijacking,DET0481,Windows COM Hijacking Detection via Registry and DLL Load Correlation,23,1,1,,Full
-Persistence,T1546.016,Installer Packages,DET0330,Detection Strategy for T1546.016 - Event Triggered Execution via Installer Packages,9,3,2,Windows,Delvis
+Persistence,T1546.016,Installer Packages,DET0330,Detection Strategy for T1546.016 - Event Triggered Execution via Installer Packages,9,3,2,Windows,Partial
 Persistence,T1546.017,Udev Rules,DET0375,Detection Strategy for T1546.017 - Udev Rules (Linux),3,1,1,,Full
 Persistence,T1546.018,Python Startup Hooks,DET0258,Linux Python Startup Hook Persistence via .pth and Customize Files (T1546.018),2,1,1,,Full
 Persistence,T1547,Boot or Logon Autostart Execution,DET0274,Boot or Logon Autostart Execution Detection Strategy,67,3,3,,Full
@@ -275,7 +275,7 @@ Persistence,T1547.003,Time Providers,DET0122,Detect Abuse of Windows Time Provid
 Persistence,T1547.004,Winlogon Helper DLL,DET0404,Detect Winlogon Helper DLL Abuse via Registry and Process Artifacts on Windows,10,1,1,,Full
 Persistence,T1547.005,Security Support Provider,DET0542,Registry and LSASS Monitoring for Security Support Provider Abuse,6,1,1,,Full
 Persistence,T1547.006,Kernel Modules and Extensions,DET0450,Detection Strategy for Kernel Modules and Extensions Autostart Execution,31,2,2,,Full
-Persistence,T1547.007,Re-opened Applications,DET0125,Detect persistence via reopened application plist modification (macOS),0,1,0,macOS,Ingen regel
+Persistence,T1547.007,Re-opened Applications,DET0125,Detect persistence via reopened application plist modification (macOS),0,1,0,macOS,No rule
 Persistence,T1547.008,LSASS Driver,DET0225,Detect unauthorized LSASS driver persistence via LSA plugin abuse (Windows),2,1,1,,Full
 Persistence,T1547.009,Shortcut Modification,DET0180,Detection Strategy for T1547.009 – Shortcut Modification (Windows),10,1,1,,Full
 Persistence,T1547.010,Port Monitors,DET0204,Detection Strategy for T1547.010 – Port Monitor DLL Persistence via spoolsv.exe (Windows),7,1,1,,Full
@@ -283,29 +283,29 @@ Persistence,T1547.012,Print Processors,DET0026,Windows Detection Strategy for T1
 Persistence,T1547.013,XDG Autostart Entries,DET0390,Linux Detection Strategy for T1547.013 - XDG Autostart Entries,5,1,1,,Full
 Persistence,T1547.014,Active Setup,DET0312,Detect Active Setup Persistence via StubPath Execution,4,1,1,,Full
 Persistence,T1547.015,Login Items,DET0121,Detection Strategy for T1547.015 – Login Items on macOS,2,1,1,,Full
-Persistence,T1554,Compromise Host Software Binary,DET0336,Detect Compromise of Host Software Binaries,19,4,3,ESXi,Delvis
+Persistence,T1554,Compromise Host Software Binary,DET0336,Detect Compromise of Host Software Binaries,19,4,3,ESXi,Partial
 Persistence,T1556,Modify Authentication Process,DET0104,Detect Modification of Authentication Processes Across Platforms,111,5,5,,Full
-Persistence,T1556.001,Domain Controller Authentication,DET0271,Detect Domain Controller Authentication Process Modification (Skeleton Key),0,1,0,Windows,Ingen regel
+Persistence,T1556.001,Domain Controller Authentication,DET0271,Detect Domain Controller Authentication Process Modification (Skeleton Key),0,1,0,Windows,No rule
 Persistence,T1556.002,Password Filter DLL,DET0472,Detect Malicious Password Filter DLL Registration,7,1,1,,Full
-Persistence,T1556.003,Pluggable Authentication Modules,DET0454,Detect Malicious Modification of Pluggable Authentication Modules (PAM),5,2,1,macOS,Delvis
+Persistence,T1556.003,Pluggable Authentication Modules,DET0454,Detect Malicious Modification of Pluggable Authentication Modules (PAM),5,2,1,macOS,Partial
 Persistence,T1556.004,Network Device Authentication,DET0272,Detect Modification of Network Device Authentication via Patched System Images,3,1,1,,Full
-Persistence,T1556.005,Reversible Encryption,DET0589,Detect Modification of Authentication Process via Reversible Encryption,0,1,0,Windows,Ingen regel
-Persistence,T1556.006,Multi-Factor Authentication,DET0190,Detect MFA Modification or Disabling Across Platforms,38,7,4,"Windows, Linux, macOS",Delvis
-Persistence,T1556.007,Hybrid Identity,DET0293,Detect Hybrid Identity Authentication Process Modification,4,5,4,Office Suite,Delvis
+Persistence,T1556.005,Reversible Encryption,DET0589,Detect Modification of Authentication Process via Reversible Encryption,0,1,0,Windows,No rule
+Persistence,T1556.006,Multi-Factor Authentication,DET0190,Detect MFA Modification or Disabling Across Platforms,38,7,4,"Windows, Linux, macOS",Partial
+Persistence,T1556.007,Hybrid Identity,DET0293,Detect Hybrid Identity Authentication Process Modification,4,5,4,Office Suite,Partial
 Persistence,T1556.008,Network Provider DLL,DET0580,Detect Network Provider DLL Registration and Credential Capture,1,1,1,,Full
 Persistence,T1556.009,Conditional Access Policies,DET0030,Detect Conditional Access Policy Modification in Identity and Cloud Platforms,13,2,2,,Full
-Persistence,T1653,Power Settings,DET0417,Detection Strategy for Power Settings Abuse,1,3,1,"Windows, macOS",Delvis
-Persistence,T1668,Exclusive Control,DET0015,Detection Strategy for Exclusive Control,0,3,0,"Windows, Linux, macOS",Ingen regel
-Persistence,T1671,Cloud Application Integration,DET0539,Detection Strategy for Cloud Application Integration,0,2,0,"SaaS, Office Suite",Ingen regel
-Privilege Escalation,T1037,Boot or Logon Initialization Scripts,DET0112,Boot or Logon Initialization Scripts Detection Strategy,31,5,3,"ESXi, Network Devices",Delvis
+Persistence,T1653,Power Settings,DET0417,Detection Strategy for Power Settings Abuse,1,3,1,"Windows, macOS",Partial
+Persistence,T1668,Exclusive Control,DET0015,Detection Strategy for Exclusive Control,0,3,0,"Windows, Linux, macOS",No rule
+Persistence,T1671,Cloud Application Integration,DET0539,Detection Strategy for Cloud Application Integration,0,2,0,"SaaS, Office Suite",No rule
+Privilege Escalation,T1037,Boot or Logon Initialization Scripts,DET0112,Boot or Logon Initialization Scripts Detection Strategy,31,5,3,"ESXi, Network Devices",Partial
 Privilege Escalation,T1037.001,Logon Script (Windows),DET0072,Detect Logon Script Modifications and Execution,9,1,1,,Full
 Privilege Escalation,T1037.002,Login Hook,DET0244,Detection Strategy for Login Hook Persistence on macOS,3,1,1,,Full
-Privilege Escalation,T1037.003,Network Logon Script,DET0367,Detect Network Logon Script Abuse via Multi-Event Correlation on Windows,0,1,0,Windows,Ingen regel
-Privilege Escalation,T1037.004,RC Scripts,DET0237,Detection Strategy for Boot or Logon Initialization Scripts: RC Scripts,15,4,2,"ESXi, Network Devices",Delvis
+Privilege Escalation,T1037.003,Network Logon Script,DET0367,Detect Network Logon Script Abuse via Multi-Event Correlation on Windows,0,1,0,Windows,No rule
+Privilege Escalation,T1037.004,RC Scripts,DET0237,Detection Strategy for Boot or Logon Initialization Scripts: RC Scripts,15,4,2,"ESXi, Network Devices",Partial
 Privilege Escalation,T1037.005,Startup Items,DET0429,Detect Modification of macOS Startup Items,3,1,1,,Full
-Privilege Escalation,T1053,Scheduled Task/Job,DET0094,Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse,71,5,4,ESXi,Delvis
+Privilege Escalation,T1053,Scheduled Task/Job,DET0094,Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse,71,5,4,ESXi,Partial
 Privilege Escalation,T1053.002,At,DET0333,Cross-Platform Detection of Scheduled Task/Job Abuse via `at` Utility,18,3,3,,Full
-Privilege Escalation,T1053.003,Cron,DET0290,Cross-Platform Detection of Cron Job Abuse for Persistence and Execution,35,3,2,ESXi,Delvis
+Privilege Escalation,T1053.003,Cron,DET0290,Cross-Platform Detection of Cron Job Abuse for Persistence and Execution,35,3,2,ESXi,Partial
 Privilege Escalation,T1053.005,Scheduled Task,DET0441,Detection of Suspicious Scheduled Task Creation and Execution on Windows,92,1,1,,Full
 Privilege Escalation,T1053.006,Systemd Timers,DET0231,Behavioral Detection of Systemd Timer Abuse for Scheduled Execution,6,1,1,,Full
 Privilege Escalation,T1053.007,Container Orchestration Job,DET0206,Detection of Malicious Kubernetes CronJob Scheduling,5,1,1,,Full
@@ -314,26 +314,26 @@ Privilege Escalation,T1055.001,Dynamic-link Library Injection,DET0389,Behavioral
 Privilege Escalation,T1055.002,Portable Executable Injection,DET0106,Behavioral Detection of PE Injection via Remote Memory Mapping,4,1,1,,Full
 Privilege Escalation,T1055.003,Thread Execution Hijacking,DET0295,Behavioral Detection of Thread Execution Hijacking via Thread Suspension and Context Switching,4,1,1,,Full
 Privilege Escalation,T1055.004,Asynchronous Procedure Call,DET0100,Behavioral Detection of Asynchronous Procedure Call (APC) Injection via Remote Thread Queuing,2,1,1,,Full
-Privilege Escalation,T1055.005,Thread Local Storage,DET0467,Detection Strategy for TLS Callback Injection via PE Memory Modification and Hollowing,0,1,0,Windows,Ingen regel
+Privilege Escalation,T1055.005,Thread Local Storage,DET0467,Detection Strategy for TLS Callback Injection via PE Memory Modification and Hollowing,0,1,0,Windows,No rule
 Privilege Escalation,T1055.008,Ptrace System Calls,DET0203,Detection Strategy for Ptrace-Based Process Injection on Linux,5,1,1,,Full
 Privilege Escalation,T1055.009,Proc Memory,DET0541,Detection Strategy for /proc Memory Injection on Linux,3,1,1,,Full
 Privilege Escalation,T1055.011,Extra Window Memory Injection,DET0217,Detection Strategy for Extra Window Memory (EWM) Injection on Windows,1,1,1,,Full
 Privilege Escalation,T1055.012,Process Hollowing,DET0382,Detection Strategy for Process Hollowing on Windows,9,1,1,,Full
 Privilege Escalation,T1055.013,Process Doppelgänging,DET0544,Detection Strategy for Process Doppelgänging on Windows,1,1,1,,Full
-Privilege Escalation,T1055.014,VDSO Hijacking,DET0448,Detection Strategy for VDSO Hijacking on Linux,0,1,0,Linux,Ingen regel
-Privilege Escalation,T1055.015,ListPlanting,DET0331,Detection Strategy for ListPlanting Injection on Windows,0,1,0,Windows,Ingen regel
+Privilege Escalation,T1055.014,VDSO Hijacking,DET0448,Detection Strategy for VDSO Hijacking on Linux,0,1,0,Linux,No rule
+Privilege Escalation,T1055.015,ListPlanting,DET0331,Detection Strategy for ListPlanting Injection on Windows,0,1,0,Windows,No rule
 Privilege Escalation,T1068,Exploitation for Privilege Escalation,DET0514,Detection Strategy for Exploitation for Privilege Escalation,156,4,4,,Full
 Privilege Escalation,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,472,5,5,,Full
-Privilege Escalation,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Delvis
-Privilege Escalation,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Delvis
+Privilege Escalation,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Partial
+Privilege Escalation,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Partial
 Privilege Escalation,T1078.003,Local Accounts,DET0407,Detection of Local Account Abuse for Initial Access and Persistence,28,3,3,,Full
 Privilege Escalation,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,260,4,4,,Full
-Privilege Escalation,T1098,Account Manipulation,DET0096,Account Manipulation Behavior Chain Detection,402,6,5,ESXi,Delvis
+Privilege Escalation,T1098,Account Manipulation,DET0096,Account Manipulation Behavior Chain Detection,402,6,5,ESXi,Partial
 Privilege Escalation,T1098.001,Additional Cloud Credentials,DET0531,Detection Strategy for Additional Cloud Credentials in IaaS/IdP/SaaS,48,3,3,,Full
 Privilege Escalation,T1098.002,Additional Email Delegate Permissions,DET0373,Detection Strategy for Addition of Email Delegate Permissions,8,2,2,,Full
 Privilege Escalation,T1098.003,Additional Cloud Roles,DET0277,Detection Strategy for Role Addition to Cloud Accounts,79,3,3,,Full
-Privilege Escalation,T1098.004,SSH Authorized Keys,DET0126,Detection Strategy for SSH Key Injection in Authorized Keys,20,5,3,"ESXi, Network Devices",Delvis
-Privilege Escalation,T1098.005,Device Registration,DET0036,Suspicious Device Registration via Entra ID or MFA Platform,36,2,1,Windows,Delvis
+Privilege Escalation,T1098.004,SSH Authorized Keys,DET0126,Detection Strategy for SSH Key Injection in Authorized Keys,20,5,3,"ESXi, Network Devices",Partial
+Privilege Escalation,T1098.005,Device Registration,DET0036,Suspicious Device Registration via Entra ID or MFA Platform,36,2,1,Windows,Partial
 Privilege Escalation,T1098.006,Additional Container Cluster Roles,DET0572,Suspicious RoleBinding or ClusterRoleBinding Assignment in Kubernetes,33,1,1,,Full
 Privilege Escalation,T1098.007,Additional Local or Domain Groups,DET0310,Suspicious Addition to Local or Domain Groups,9,3,3,,Full
 Privilege Escalation,T1134,Access Token Manipulation,DET0283,Behavior-chain detection for T1134 Access Token Manipulation on Windows,31,1,1,,Full
@@ -344,20 +344,20 @@ Privilege Escalation,T1134.004,Parent PID Spoofing,DET0489,Behavior-chain detect
 Privilege Escalation,T1134.005,SID-History Injection,DET0136,Behavior-chain detection for T1134.005 Access Token Manipulation: SID-History Injection (Windows),5,1,1,,Full
 Privilege Escalation,T1484,Domain or Tenant Policy Modification,DET0270,Detection of Domain or Tenant Policy Modifications via AD and Identity Provider,52,2,2,,Full
 Privilege Escalation,T1484.001,Group Policy Modification,DET0305,Detection of Group Policy Modifications via AD Object Changes and File Activity,21,1,1,,Full
-Privilege Escalation,T1484.002,Trust Modification,DET0458,Detection of Trust Relationship Modifications in Domain or Tenant Policies,15,2,1,Windows,Delvis
+Privilege Escalation,T1484.002,Trust Modification,DET0458,Detection of Trust Relationship Modifications in Domain or Tenant Policies,15,2,1,Windows,Partial
 Privilege Escalation,T1543,Create or Modify System Process,DET0571,Detection of System Process Creation or Modification Across Platforms,114,4,4,,Full
 Privilege Escalation,T1543.001,Launch Agent,DET0434,Detection of Launch Agent Creation or Modification on macOS,13,1,1,,Full
 Privilege Escalation,T1543.002,Systemd Service,DET0253,Detection of Systemd Service Creation or Modification on Linux,15,1,1,,Full
 Privilege Escalation,T1543.003,Windows Service,DET0552,Detection of Windows Service Creation or Modification,85,1,1,,Full
 Privilege Escalation,T1543.004,Launch Daemon,DET0401,Detection Strategy for Launch Daemon Creation or Modification (macOS),11,1,1,,Full
 Privilege Escalation,T1543.005,Container Service,DET0473,Detect persistent or elevated container services via container runtime or cluster manipulation,2,1,1,,Full
-Privilege Escalation,T1546,Event Triggered Execution,DET0010,Behavioral Detection of Event Triggered Execution Across Platforms,89,6,5,Office Suite,Delvis
+Privilege Escalation,T1546,Event Triggered Execution,DET0010,Behavioral Detection of Event Triggered Execution Across Platforms,89,6,5,Office Suite,Partial
 Privilege Escalation,T1546.001,Change Default File Association,DET0061,Detect Default File Association Hijack via Registry & Execution Correlation on Windows,7,1,1,,Full
 Privilege Escalation,T1546.002,Screensaver,DET0154,Detect Screensaver-Based Persistence via Registry and Execution Chains,8,1,1,,Full
 Privilege Escalation,T1546.003,Windows Management Instrumentation Event Subscription,DET0086,Detect WMI Event Subscription for Persistence via WmiPrvSE Process and MOF Compilation,21,1,1,,Full
 Privilege Escalation,T1546.004,Unix Shell Configuration Modification,DET0020,Detect Shell Configuration Modification for Persistence via Event-Triggered Execution,16,2,2,,Full
 Privilege Escalation,T1546.005,Trap,DET0369,Detection Strategy for Event Triggered Execution via Trap (T1546.005),1,2,2,,Full
-Privilege Escalation,T1546.006,LC_LOAD_DYLIB Addition,DET0216,Detection Strategy for LC_LOAD_DYLIB Modification in Mach-O Binaries on macOS,0,1,0,macOS,Ingen regel
+Privilege Escalation,T1546.006,LC_LOAD_DYLIB Addition,DET0216,Detection Strategy for LC_LOAD_DYLIB Modification in Mach-O Binaries on macOS,0,1,0,macOS,No rule
 Privilege Escalation,T1546.007,Netsh Helper DLL,DET0575,Detection Strategy for Netsh Helper DLL Persistence via Registry and Child Process Monitoring (Windows),5,1,1,,Full
 Privilege Escalation,T1546.008,Accessibility Features,DET0033,Detection Strategy for Accessibility Feature Hijacking via Binary Replacement or Registry Modification,17,1,1,,Full
 Privilege Escalation,T1546.009,AppCert DLLs,DET0362,Detection Strategy for AppCert DLLs Persistence via Registry Injection,5,1,1,,Full
@@ -367,7 +367,7 @@ Privilege Escalation,T1546.012,Image File Execution Options Injection,DET0422,De
 Privilege Escalation,T1546.013,PowerShell Profile,DET0451,Detection Strategy for PowerShell Profile Persistence via profile.ps1 Modification,4,1,1,,Full
 Privilege Escalation,T1546.014,Emond,DET0555,Detection Strategy for Event Triggered Execution via emond on macOS,3,1,1,,Full
 Privilege Escalation,T1546.015,Component Object Model Hijacking,DET0481,Windows COM Hijacking Detection via Registry and DLL Load Correlation,23,1,1,,Full
-Privilege Escalation,T1546.016,Installer Packages,DET0330,Detection Strategy for T1546.016 - Event Triggered Execution via Installer Packages,9,3,2,Windows,Delvis
+Privilege Escalation,T1546.016,Installer Packages,DET0330,Detection Strategy for T1546.016 - Event Triggered Execution via Installer Packages,9,3,2,Windows,Partial
 Privilege Escalation,T1546.017,Udev Rules,DET0375,Detection Strategy for T1546.017 - Udev Rules (Linux),3,1,1,,Full
 Privilege Escalation,T1546.018,Python Startup Hooks,DET0258,Linux Python Startup Hook Persistence via .pth and Customize Files (T1546.018),2,1,1,,Full
 Privilege Escalation,T1547,Boot or Logon Autostart Execution,DET0274,Boot or Logon Autostart Execution Detection Strategy,67,3,3,,Full
@@ -377,7 +377,7 @@ Privilege Escalation,T1547.003,Time Providers,DET0122,Detect Abuse of Windows Ti
 Privilege Escalation,T1547.004,Winlogon Helper DLL,DET0404,Detect Winlogon Helper DLL Abuse via Registry and Process Artifacts on Windows,10,1,1,,Full
 Privilege Escalation,T1547.005,Security Support Provider,DET0542,Registry and LSASS Monitoring for Security Support Provider Abuse,6,1,1,,Full
 Privilege Escalation,T1547.006,Kernel Modules and Extensions,DET0450,Detection Strategy for Kernel Modules and Extensions Autostart Execution,31,2,2,,Full
-Privilege Escalation,T1547.007,Re-opened Applications,DET0125,Detect persistence via reopened application plist modification (macOS),0,1,0,macOS,Ingen regel
+Privilege Escalation,T1547.007,Re-opened Applications,DET0125,Detect persistence via reopened application plist modification (macOS),0,1,0,macOS,No rule
 Privilege Escalation,T1547.008,LSASS Driver,DET0225,Detect unauthorized LSASS driver persistence via LSA plugin abuse (Windows),2,1,1,,Full
 Privilege Escalation,T1547.009,Shortcut Modification,DET0180,Detection Strategy for T1547.009 – Shortcut Modification (Windows),10,1,1,,Full
 Privilege Escalation,T1547.010,Port Monitors,DET0204,Detection Strategy for T1547.010 – Port Monitor DLL Persistence via spoolsv.exe (Windows),7,1,1,,Full
@@ -390,74 +390,74 @@ Privilege Escalation,T1548.001,Setuid and Setgid,DET0110,Setuid/Setgid Privilege
 Privilege Escalation,T1548.002,Bypass User Account Control,DET0388,Detection Strategy for T1548.002 – Bypass User Account Control (UAC),117,1,1,,Full
 Privilege Escalation,T1548.003,Sudo and Sudo Caching,DET0052,Behavioral Detection Strategy for Abuse of Sudo and Sudo Caching,58,2,2,,Full
 Privilege Escalation,T1548.004,Elevated Execution with Prompt,DET0395,macOS AuthorizationExecuteWithPrivileges Elevation Prompt Detection,2,1,1,,Full
-Privilege Escalation,T1548.005,Temporary Elevated Cloud Access,DET0393,Detection Strategy for Temporary Elevated Cloud Access Abuse (T1548.005),7,3,2,Office Suite,Delvis
+Privilege Escalation,T1548.005,Temporary Elevated Cloud Access,DET0393,Detection Strategy for Temporary Elevated Cloud Access Abuse (T1548.005),7,3,2,Office Suite,Partial
 Privilege Escalation,T1548.006,TCC Manipulation,DET0534,TCC Database Manipulation via Launchctl and Unprotected SIP,3,1,1,,Full
-Privilege Escalation,T1611,Escape to Host,DET0219,Detection Strategy for Escape to Host,68,4,3,ESXi,Delvis
-Stealth,T1006,Direct Volume Access,DET0426,Detection of Direct Volume Access for File System Evasion,8,2,1,Network Devices,Delvis
+Privilege Escalation,T1611,Escape to Host,DET0219,Detection Strategy for Escape to Host,68,4,3,ESXi,Partial
+Stealth,T1006,Direct Volume Access,DET0426,Detection of Direct Volume Access for File System Evasion,8,2,1,Network Devices,Partial
 Stealth,T1014,Rootkit,DET0377,Detection of Kernel/User-Level Rootkit Behavior Across Platforms,30,3,3,,Full
-Stealth,T1027,Obfuscated Files or Information,DET0378,Behavioral Detection of Obfuscated Files or Information,187,5,4,ESXi,Delvis
+Stealth,T1027,Obfuscated Files or Information,DET0378,Behavioral Detection of Obfuscated Files or Information,187,5,4,ESXi,Partial
 Stealth,T1027.001,Binary Padding,DET0553,Detection Strategy for Obfuscated Files or Information: Binary Padding,8,3,3,,Full
-Stealth,T1027.002,Software Packing,DET0023,Obfuscated Binary Unpacking Detection via Behavioral Patterns,4,3,2,macOS,Delvis
-Stealth,T1027.003,Steganography,DET0119,Detection Strategy for Steganographic Abuse in File & Script Execution,5,3,2,macOS,Delvis
+Stealth,T1027.002,Software Packing,DET0023,Obfuscated Binary Unpacking Detection via Behavioral Patterns,4,3,2,macOS,Partial
+Stealth,T1027.003,Steganography,DET0119,Detection Strategy for Steganographic Abuse in File & Script Execution,5,3,2,macOS,Partial
 Stealth,T1027.004,Compile After Delivery,DET0501,Detection Strategy for Compile After Delivery - Source Code to Executable Transformation,17,3,3,,Full
-Stealth,T1027.005,Indicator Removal from Tools,DET0189,Detection Strategy for Indicator Removal from Tools - Post-AV Evasion Modification,6,3,2,macOS,Delvis
+Stealth,T1027.005,Indicator Removal from Tools,DET0189,Detection Strategy for Indicator Removal from Tools - Post-AV Evasion Modification,6,3,2,macOS,Partial
 Stealth,T1027.006,HTML Smuggling,DET0313,Detection Strategy for HTML Smuggling via JavaScript Blob + Dynamic File Drop,3,3,3,,Full
-Stealth,T1027.007,Dynamic API Resolution,DET0091,Detection Strategy for Dynamic API Resolution via Hash-Based Function Lookups,0,1,0,Windows,Ingen regel
-Stealth,T1027.008,Stripped Payloads,DET0019,Detection Strategy for Stripped Payloads Across Platforms,0,4,0,"Windows, Linux, macOS, Network Devices",Ingen regel
-Stealth,T1027.009,Embedded Payloads,DET0214,Detection Strategy for Embedded Payloads,1,3,1,"Linux, macOS",Delvis
+Stealth,T1027.007,Dynamic API Resolution,DET0091,Detection Strategy for Dynamic API Resolution via Hash-Based Function Lookups,0,1,0,Windows,No rule
+Stealth,T1027.008,Stripped Payloads,DET0019,Detection Strategy for Stripped Payloads Across Platforms,0,4,0,"Windows, Linux, macOS, Network Devices",No rule
+Stealth,T1027.009,Embedded Payloads,DET0214,Detection Strategy for Embedded Payloads,1,3,1,"Linux, macOS",Partial
 Stealth,T1027.010,Command Obfuscation,DET0505,Detection Strategy for Command Obfuscation,42,3,3,,Full
-Stealth,T1027.011,Fileless Storage,DET0344,"Detection Strategy for Fileless Storage via Registry, WMI, and Shared Memory",4,2,1,Windows,Delvis
-Stealth,T1027.012,LNK Icon Smuggling,DET0405,Detection Strategy for LNK Icon Smuggling,0,1,0,Windows,Ingen regel
+Stealth,T1027.011,Fileless Storage,DET0344,"Detection Strategy for Fileless Storage via Registry, WMI, and Shared Memory",4,2,1,Windows,Partial
+Stealth,T1027.012,LNK Icon Smuggling,DET0405,Detection Strategy for LNK Icon Smuggling,0,1,0,Windows,No rule
 Stealth,T1027.013,Encrypted/Encoded File,DET0087,Encrypted or Encoded File Payload Detection Strategy,6,3,3,,Full
-Stealth,T1027.014,Polymorphic Code,DET0324,Detection Strategy for Polymorphic Code Mutation and Execution,0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1027.015,Compression,DET0281,Detection Strategy for Compressed Payload Creation and Execution,2,3,2,macOS,Delvis
-Stealth,T1027.016,Junk Code Insertion,DET0322,Detection Strategy for Junk Code Obfuscation with Suspicious Execution Patterns,0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1027.017,SVG Smuggling,DET0510,Detection Strategy for SVG Smuggling with Script Execution and Delivery Behavior,0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1027.018,Invisible Unicode,DET0920,Detection Strategy for Invisible Unicode,0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1036,Masquerading,DET0127,Behavioral Detection of Masquerading Across Platforms via Metadata and Execution Discrepancy,162,5,4,ESXi,Delvis
-Stealth,T1036.001,Invalid Code Signature,DET0031,Invalid Code Signature Execution Detection via Metadata and Behavioral Context,11,2,1,macOS,Delvis
+Stealth,T1027.014,Polymorphic Code,DET0324,Detection Strategy for Polymorphic Code Mutation and Execution,0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1027.015,Compression,DET0281,Detection Strategy for Compressed Payload Creation and Execution,2,3,2,macOS,Partial
+Stealth,T1027.016,Junk Code Insertion,DET0322,Detection Strategy for Junk Code Obfuscation with Suspicious Execution Patterns,0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1027.017,SVG Smuggling,DET0510,Detection Strategy for SVG Smuggling with Script Execution and Delivery Behavior,0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1027.018,Invisible Unicode,DET0920,Detection Strategy for Invisible Unicode,0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1036,Masquerading,DET0127,Behavioral Detection of Masquerading Across Platforms via Metadata and Execution Discrepancy,162,5,4,ESXi,Partial
+Stealth,T1036.001,Invalid Code Signature,DET0031,Invalid Code Signature Execution Detection via Metadata and Behavioral Context,11,2,1,macOS,Partial
 Stealth,T1036.002,Right-to-Left Override,DET0527,Right-to-Left Override Masquerading Detection via Filename and Execution Context,6,3,3,,Full
 Stealth,T1036.003,Rename Legitimate Utilities,DET0005,Renamed Legitimate Utility Execution with Metadata Mismatch and Suspicious Path,55,3,3,,Full
 Stealth,T1036.004,Masquerade Task or Service,DET0117,Detection of Masqueraded Tasks or Services with Suspicious Naming and Execution,22,3,3,,Full
-Stealth,T1036.005,Match Legitimate Resource Name or Location,DET0347,Detection Strategy for Masquerading via Legitimate Resource Name or Location,55,5,4,ESXi,Delvis
+Stealth,T1036.005,Match Legitimate Resource Name or Location,DET0347,Detection Strategy for Masquerading via Legitimate Resource Name or Location,55,5,4,ESXi,Partial
 Stealth,T1036.006,Space after Filename,DET0292,Masquerading via Space After Filename - Behavioral Detection Strategy,3,2,2,,Full
 Stealth,T1036.007,Double File Extension,DET0366,Detection Strategy for Double File Extension Masquerading,8,1,1,,Full
 Stealth,T1036.008,Masquerade File Type,DET0226,Detection Strategy for Masquerading via File Type Modification,4,3,3,,Full
 Stealth,T1036.009,Break Process Trees,DET0443,Detection Strategy for Masquerading via Breaking Process Trees,7,2,2,,Full
-Stealth,T1036.010,Masquerade Account Name,DET0383,Detection Strategy for Masquerading via Account Name Similarity,1,4,2,"Containers, Identity Provider",Delvis
-Stealth,T1036.011,Overwrite Process Arguments,DET0164,Detection Strategy for Overwritten Process Arguments Masquerading,0,1,0,Linux,Ingen regel
-Stealth,T1036.012,Browser Fingerprint,DET0898,Detection of Spoofed User-Agent,0,3,0,"Windows, Linux, macOS",Ingen regel
+Stealth,T1036.010,Masquerade Account Name,DET0383,Detection Strategy for Masquerading via Account Name Similarity,1,4,2,"Containers, Identity Provider",Partial
+Stealth,T1036.011,Overwrite Process Arguments,DET0164,Detection Strategy for Overwritten Process Arguments Masquerading,0,1,0,Linux,No rule
+Stealth,T1036.012,Browser Fingerprint,DET0898,Detection of Spoofed User-Agent,0,3,0,"Windows, Linux, macOS",No rule
 Stealth,T1055,Process Injection,DET0508,Behavioral Detection of Process Injection Across Platforms,113,3,3,,Full
 Stealth,T1055.001,Dynamic-link Library Injection,DET0389,Behavioral Detection of DLL Injection via Windows API,21,1,1,,Full
 Stealth,T1055.002,Portable Executable Injection,DET0106,Behavioral Detection of PE Injection via Remote Memory Mapping,4,1,1,,Full
 Stealth,T1055.003,Thread Execution Hijacking,DET0295,Behavioral Detection of Thread Execution Hijacking via Thread Suspension and Context Switching,4,1,1,,Full
 Stealth,T1055.004,Asynchronous Procedure Call,DET0100,Behavioral Detection of Asynchronous Procedure Call (APC) Injection via Remote Thread Queuing,2,1,1,,Full
-Stealth,T1055.005,Thread Local Storage,DET0467,Detection Strategy for TLS Callback Injection via PE Memory Modification and Hollowing,0,1,0,Windows,Ingen regel
+Stealth,T1055.005,Thread Local Storage,DET0467,Detection Strategy for TLS Callback Injection via PE Memory Modification and Hollowing,0,1,0,Windows,No rule
 Stealth,T1055.008,Ptrace System Calls,DET0203,Detection Strategy for Ptrace-Based Process Injection on Linux,5,1,1,,Full
 Stealth,T1055.009,Proc Memory,DET0541,Detection Strategy for /proc Memory Injection on Linux,3,1,1,,Full
 Stealth,T1055.011,Extra Window Memory Injection,DET0217,Detection Strategy for Extra Window Memory (EWM) Injection on Windows,1,1,1,,Full
 Stealth,T1055.012,Process Hollowing,DET0382,Detection Strategy for Process Hollowing on Windows,9,1,1,,Full
 Stealth,T1055.013,Process Doppelgänging,DET0544,Detection Strategy for Process Doppelgänging on Windows,1,1,1,,Full
-Stealth,T1055.014,VDSO Hijacking,DET0448,Detection Strategy for VDSO Hijacking on Linux,0,1,0,Linux,Ingen regel
-Stealth,T1055.015,ListPlanting,DET0331,Detection Strategy for ListPlanting Injection on Windows,0,1,0,Windows,Ingen regel
-Stealth,T1070,Indicator Removal,DET0184,Behavioral Detection of Indicator Removal Across Platforms,91,6,5,ESXi,Delvis
-Stealth,T1070.003,Clear Command History,DET0165,Behavioral Detection of Command History Clearing,24,5,4,ESXi,Delvis
-Stealth,T1070.004,File Deletion,DET0140,Behavioral Detection of Malicious File Deletion,51,4,3,ESXi,Delvis
+Stealth,T1055.014,VDSO Hijacking,DET0448,Detection Strategy for VDSO Hijacking on Linux,0,1,0,Linux,No rule
+Stealth,T1055.015,ListPlanting,DET0331,Detection Strategy for ListPlanting Injection on Windows,0,1,0,Windows,No rule
+Stealth,T1070,Indicator Removal,DET0184,Behavioral Detection of Indicator Removal Across Platforms,91,6,5,ESXi,Partial
+Stealth,T1070.003,Clear Command History,DET0165,Behavioral Detection of Command History Clearing,24,5,4,ESXi,Partial
+Stealth,T1070.004,File Deletion,DET0140,Behavioral Detection of Malicious File Deletion,51,4,3,ESXi,Partial
 Stealth,T1070.005,Network Share Connection Removal,DET0103,Behavioral Detection of Network Share Connection Removal via CLI and SMB Disconnects,7,1,1,,Full
-Stealth,T1070.006,Timestomp,DET0591,Cross-Platform Behavioral Detection of File Timestomping via Metadata Tampering,13,4,3,ESXi,Delvis
-Stealth,T1070.007,Clear Network Connection History and Configurations,DET0049,Behavioral Detection of Network History and Configuration Tampering,0,4,0,"Windows, Linux, macOS, Network Devices",Ingen regel
-Stealth,T1070.008,Clear Mailbox Data,DET0266,Behavioral Detection of Mailbox Data and Log Deletion for Anti-Forensics,8,4,1,"Windows, Linux, macOS",Delvis
-Stealth,T1070.009,Clear Persistence,DET0040,Detection of Persistence Artifact Removal Across Host Platforms,2,4,0,"Windows, Linux, macOS, ESXi",Delvis
-Stealth,T1070.010,Relocate Malware,DET0439,Detection of Malware Relocation via Suspicious File Movement,0,4,0,"Windows, Linux, macOS, Network Devices",Ingen regel
+Stealth,T1070.006,Timestomp,DET0591,Cross-Platform Behavioral Detection of File Timestomping via Metadata Tampering,13,4,3,ESXi,Partial
+Stealth,T1070.007,Clear Network Connection History and Configurations,DET0049,Behavioral Detection of Network History and Configuration Tampering,0,4,0,"Windows, Linux, macOS, Network Devices",No rule
+Stealth,T1070.008,Clear Mailbox Data,DET0266,Behavioral Detection of Mailbox Data and Log Deletion for Anti-Forensics,8,4,1,"Windows, Linux, macOS",Partial
+Stealth,T1070.009,Clear Persistence,DET0040,Detection of Persistence Artifact Removal Across Host Platforms,2,4,0,"Windows, Linux, macOS, ESXi",Partial
+Stealth,T1070.010,Relocate Malware,DET0439,Detection of Malware Relocation via Suspicious File Movement,0,4,0,"Windows, Linux, macOS, Network Devices",No rule
 Stealth,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,472,5,5,,Full
-Stealth,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Delvis
-Stealth,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Delvis
+Stealth,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Partial
+Stealth,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Partial
 Stealth,T1078.003,Local Accounts,DET0407,Detection of Local Account Abuse for Initial Access and Persistence,28,3,3,,Full
 Stealth,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,260,4,4,,Full
 Stealth,T1127,Trusted Developer Utilities Proxy Execution,DET0172,"Behavior-chain, platform-aware detection strategy for T1127 Trusted Developer Utilities Proxy Execution (Windows)",55,1,1,,Full
 Stealth,T1127.001,MSBuild,DET0556,Behavior-chain detection strategy for T1127.001 Trusted Developer Utilities Proxy Execution: MSBuild (Windows),21,1,1,,Full
-Stealth,T1127.002,ClickOnce,DET0191,Behavior-chain detection strategy for T1127.002 Trusted Developer Utilities Proxy Execution: ClickOnce (Windows),0,1,0,Windows,Ingen regel
-Stealth,T1127.003,JamPlus,DET0585,Behavior-chain detection strategy for T1127.003 Trusted Developer Utilities Proxy Execution: JamPlus (Windows),0,1,0,Windows,Ingen regel
+Stealth,T1127.002,ClickOnce,DET0191,Behavior-chain detection strategy for T1127.002 Trusted Developer Utilities Proxy Execution: ClickOnce (Windows),0,1,0,Windows,No rule
+Stealth,T1127.003,JamPlus,DET0585,Behavior-chain detection strategy for T1127.003 Trusted Developer Utilities Proxy Execution: JamPlus (Windows),0,1,0,Windows,No rule
 Stealth,T1134,Access Token Manipulation,DET0283,Behavior-chain detection for T1134 Access Token Manipulation on Windows,31,1,1,,Full
 Stealth,T1134.001,Token Impersonation/Theft,DET0482,Behavior-chain detection for T1134.001 Access Token Manipulation: Token Impersonation/Theft on Windows,21,1,1,,Full
 Stealth,T1134.002,Create Process with Token,DET0456,Behavior-chain detection for T1134.002 Create Process with Token (Windows),13,1,1,,Full
@@ -467,13 +467,13 @@ Stealth,T1134.005,SID-History Injection,DET0136,Behavior-chain detection for T11
 Stealth,T1140,Deobfuscate/Decode Files or Information,DET0275,Detect Adversary Deobfuscation or Decoding of Files and Payloads,65,3,3,,Full
 Stealth,T1197,BITS Jobs,DET0098,"Detect abuse of Windows BITS Jobs for download, execution and persistence",31,1,1,,Full
 Stealth,T1202,Indirect Command Execution,DET0200,Indirect Command Execution – Windows utility abuse behavior chain,77,1,1,,Full
-Stealth,T1205,Traffic Signaling,DET0524,Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205,2,4,1,"Windows, macOS, Network Devices",Delvis
-Stealth,T1205.001,Port Knocking,DET0302,Port-knock → rule/daemon change → first successful connect (T1205.001),2,4,1,"Windows, macOS, Network Devices",Delvis
-Stealth,T1205.002,Socket Filters,DET0162,Socket-filter trigger → on-host raw-socket activity → reverse connection (T1205.002),0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1211,Exploitation for Stealth,DET0595,Detection Strategy for Exploitation for Stealth,17,5,4,SaaS,Delvis
+Stealth,T1205,Traffic Signaling,DET0524,Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205,2,4,1,"Windows, macOS, Network Devices",Partial
+Stealth,T1205.001,Port Knocking,DET0302,Port-knock → rule/daemon change → first successful connect (T1205.001),2,4,1,"Windows, macOS, Network Devices",Partial
+Stealth,T1205.002,Socket Filters,DET0162,Socket-filter trigger → on-host raw-socket activity → reverse connection (T1205.002),0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1211,Exploitation for Stealth,DET0595,Detection Strategy for Exploitation for Stealth,17,5,4,SaaS,Partial
 Stealth,T1216,System Script Proxy Execution,DET0466,Detection of Script-Based Proxy Execution via Signed Microsoft Utilities,19,1,1,,Full
 Stealth,T1216.001,PubPrn,DET0528,Detecting Remote Script Proxy Execution via PubPrn.vbs,2,1,1,,Full
-Stealth,T1216.002,SyncAppvPublishingServer,DET0440,Detecting PowerShell Execution via SyncAppvPublishingServer.vbs Proxy Abuse,0,1,0,Windows,Ingen regel
+Stealth,T1216.002,SyncAppvPublishingServer,DET0440,Detecting PowerShell Execution via SyncAppvPublishingServer.vbs Proxy Abuse,0,1,0,Windows,No rule
 Stealth,T1218,System Binary Proxy Execution,DET0081,Detection of Proxy Execution via Trusted Signed Binaries Across Platforms,301,3,3,,Full
 Stealth,T1218.001,Compiled HTML File,DET0342,Detection of Suspicious Compiled HTML File Execution via hh.exe,25,1,1,,Full
 Stealth,T1218.002,Control Panel,DET0194,Detection of Malicious Control Panel Item Execution via control.exe or Rundll32,11,1,1,,Full
@@ -488,41 +488,41 @@ Stealth,T1218.011,Rundll32,DET0475,Detection Strategy for T1218.011 Rundll32 Abu
 Stealth,T1218.012,Verclsid,DET0042,Detection Strategy for T1218.012 Verclsid Abuse,1,1,1,,Full
 Stealth,T1218.013,Mavinject,DET0433,Detecting Code Injection via mavinject.exe (App-V Injector),3,1,1,,Full
 Stealth,T1218.014,MMC,DET0222,Detecting MMC (.msc) Proxy Execution and Malicious COM Activation,25,1,1,,Full
-Stealth,T1218.015,Electron Applications,DET0025,Detecting Electron Application Abuse for Proxy Execution,0,3,0,"Windows, Linux, macOS",Ingen regel
+Stealth,T1218.015,Electron Applications,DET0025,Detecting Electron Application Abuse for Proxy Execution,0,3,0,"Windows, Linux, macOS",No rule
 Stealth,T1220,XSL Script Processing,DET0205,Detect XSL Script Abuse via msxsl and wmic,16,1,1,,Full
-Stealth,T1221,Template Injection,DET0566,Template Injection Detection - Windows,1,1,0,Windows,Delvis
-Stealth,T1480,Execution Guardrails,DET0562,Multi-Platform Execution Guardrails Environmental Validation Detection Strategy,1,4,3,ESXi,Delvis
-Stealth,T1480.001,Environmental Keying,DET0474,Environmental Keying Discovery-to-Decryption Behavioral Chain Detection Strategy,0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1480.002,Mutual Exclusion,DET0132,Detection of Mutex-Based Execution Guardrails Across Platforms,0,3,0,"Windows, Linux, macOS",Ingen regel
+Stealth,T1221,Template Injection,DET0566,Template Injection Detection - Windows,1,1,0,Windows,Partial
+Stealth,T1480,Execution Guardrails,DET0562,Multi-Platform Execution Guardrails Environmental Validation Detection Strategy,1,4,3,ESXi,Partial
+Stealth,T1480.001,Environmental Keying,DET0474,Environmental Keying Discovery-to-Decryption Behavioral Chain Detection Strategy,0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1480.002,Mutual Exclusion,DET0132,Detection of Mutex-Based Execution Guardrails Across Platforms,0,3,0,"Windows, Linux, macOS",No rule
 Stealth,T1497,Virtualization/Sandbox Evasion,DET0046,Detection Strategy for T1497 Virtualization/Sandbox Evasion,12,3,3,,Full
 Stealth,T1497.001,System Checks,DET0168,"Virtualization/Sandbox Evasion via System Checks across Windows, Linux, macOS",11,3,3,,Full
-Stealth,T1497.002,User Activity Based Checks,DET0420,Detect User Activity Based Sandbox Evasion via Input & Artifact Probing,0,3,0,"Windows, Linux, macOS",Ingen regel
+Stealth,T1497.002,User Activity Based Checks,DET0420,Detect User Activity Based Sandbox Evasion via Input & Artifact Probing,0,3,0,"Windows, Linux, macOS",No rule
 Stealth,T1497.003,Time Based Checks,DET0141,"Detect Time-Based Evasion via Sleep, Timer Loops, and Delayed Execution",4,3,3,,Full
 Stealth,T1535,Unused/Unsupported Cloud Regions,DET0247,Detection of Adversary Use of Unused or Unsupported Cloud Regions (IaaS),11,1,1,,Full
-Stealth,T1542,Pre-OS Boot,DET0278,Detection Strategy for T1542 Pre-OS Boot,9,4,3,Network Devices,Delvis
-Stealth,T1542.001,System Firmware,DET0099,Detection Strategy for T1542.001 Pre-OS Boot: System Firmware,6,2,1,Network Devices,Delvis
-Stealth,T1542.002,Component Firmware,DET0323,Detection Strategy for T1542.002 Pre-OS Boot: Component Firmware,0,3,0,"Windows, Linux, macOS",Ingen regel
+Stealth,T1542,Pre-OS Boot,DET0278,Detection Strategy for T1542 Pre-OS Boot,9,4,3,Network Devices,Partial
+Stealth,T1542.001,System Firmware,DET0099,Detection Strategy for T1542.001 Pre-OS Boot: System Firmware,6,2,1,Network Devices,Partial
+Stealth,T1542.002,Component Firmware,DET0323,Detection Strategy for T1542.002 Pre-OS Boot: Component Firmware,0,3,0,"Windows, Linux, macOS",No rule
 Stealth,T1542.003,Bootkit,DET0150,Detection Strategy for File Creation or Modification of Boot Files,5,2,2,,Full
-Stealth,T1542.004,ROMMONkit,DET0175,Detection Strategy for T1542.004 Pre-OS Boot: ROMMONkit,0,1,0,Network Devices,Ingen regel
+Stealth,T1542.004,ROMMONkit,DET0175,Detection Strategy for T1542.004 Pre-OS Boot: ROMMONkit,0,1,0,Network Devices,No rule
 Stealth,T1542.005,TFTP Boot,DET0582,Detection Strategy for T1542.005 Pre-OS Boot: TFTP Boot,1,1,1,,Full
-Stealth,T1564,Hide Artifacts,DET0502,Detection Strategy for Hidden Artifacts Across Platforms,71,5,4,ESXi,Delvis
+Stealth,T1564,Hide Artifacts,DET0502,Detection Strategy for Hidden Artifacts Across Platforms,71,5,4,ESXi,Partial
 Stealth,T1564.001,Hidden Files and Directories,DET0032,Detection Strategy for Hidden Files and Directories,32,3,3,,Full
 Stealth,T1564.002,Hidden Users,DET0353,Detection Strategy for Hidden User Accounts,12,3,3,,Full
 Stealth,T1564.003,Hidden Window,DET0128,Detection Strategy for Hidden Windows,14,3,3,,Full
 Stealth,T1564.004,NTFS File Attributes,DET0432,Detection Strategy for NTFS File Attribute Abuse (ADS/EAs),37,1,1,,Full
-Stealth,T1564.005,Hidden File System,DET0461,Detection Strategy for Hidden File System Abuse,0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1564.006,Run Virtual Instance,DET0321,Detection Strategy for Hidden Virtual Instance Execution,6,4,3,ESXi,Delvis
-Stealth,T1564.007,VBA Stomping,DET0012,Detection Strategy for VBA Stomping,0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1564.008,Email Hiding Rules,DET0192,Detection Strategy for Email Hiding Rules,5,4,1,"Windows, Linux, macOS",Delvis
-Stealth,T1564.009,Resource Forking,DET0584,Detection Strategy for Resource Forking on macOS,0,1,0,macOS,Ingen regel
-Stealth,T1564.010,Process Argument Spoofing,DET0045,Detection Strategy for Process Argument Spoofing on Windows,0,1,0,Windows,Ingen regel
-Stealth,T1564.011,Ignore Process Interrupts,DET0067,Detection Strategy for Ignore Process Interrupts,0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1564.012,File/Path Exclusions,DET0051,Detection Strategy for File/Path Exclusions,0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1564.013,Bind Mounts,DET0428,Detection Strategy for Bind Mounts on Linux,0,1,0,Linux,Ingen regel
-Stealth,T1564.014,Extended Attributes,DET0406,Detection Strategy for Extended Attributes Abuse,0,2,0,"Linux, macOS",Ingen regel
+Stealth,T1564.005,Hidden File System,DET0461,Detection Strategy for Hidden File System Abuse,0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1564.006,Run Virtual Instance,DET0321,Detection Strategy for Hidden Virtual Instance Execution,6,4,3,ESXi,Partial
+Stealth,T1564.007,VBA Stomping,DET0012,Detection Strategy for VBA Stomping,0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1564.008,Email Hiding Rules,DET0192,Detection Strategy for Email Hiding Rules,5,4,1,"Windows, Linux, macOS",Partial
+Stealth,T1564.009,Resource Forking,DET0584,Detection Strategy for Resource Forking on macOS,0,1,0,macOS,No rule
+Stealth,T1564.010,Process Argument Spoofing,DET0045,Detection Strategy for Process Argument Spoofing on Windows,0,1,0,Windows,No rule
+Stealth,T1564.011,Ignore Process Interrupts,DET0067,Detection Strategy for Ignore Process Interrupts,0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1564.012,File/Path Exclusions,DET0051,Detection Strategy for File/Path Exclusions,0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1564.013,Bind Mounts,DET0428,Detection Strategy for Bind Mounts on Linux,0,1,0,Linux,No rule
+Stealth,T1564.014,Extended Attributes,DET0406,Detection Strategy for Extended Attributes Abuse,0,2,0,"Linux, macOS",No rule
 Stealth,T1574,Hijack Execution Flow,DET0218,Detection Strategy for Hijack Execution Flow across OS platforms.,90,3,3,,Full
 Stealth,T1574.001,DLL,DET0201,Detection Strategy for Hijack Execution Flow for DLLs,110,1,1,,Full
-Stealth,T1574.004,Dylib Hijacking,DET0152,Detection Strategy for Hijack Execution Flow: Dylib Hijacking,0,1,0,macOS,Ingen regel
+Stealth,T1574.004,Dylib Hijacking,DET0152,Detection Strategy for Hijack Execution Flow: Dylib Hijacking,0,1,0,macOS,No rule
 Stealth,T1574.005,Executable Installer File Permissions Weakness,DET0038,Detection Strategy for Hijack Execution Flow using Executable Installer File Permissions Weakness,2,1,1,,Full
 Stealth,T1574.006,Dynamic Linker Hijacking,DET0435,Detection Strategy for Hijack Execution Flow: Dynamic Linker Hijacking,28,2,2,,Full
 Stealth,T1574.007,Path Interception by PATH Environment Variable,DET0004,Detection Strategy for Hijack Execution Flow using Path Interception by PATH Environment Variable.,9,3,3,,Full
@@ -531,42 +531,42 @@ Stealth,T1574.009,Path Interception by Unquoted Path,DET0064,Detection Strategy 
 Stealth,T1574.010,Services File Permissions Weakness,DET0436,Detection Strategy for Hijack Execution Flow through Services File Permissions Weakness.,2,1,1,,Full
 Stealth,T1574.011,Services Registry Permissions Weakness,DET0427,Detection Strategy for Hijack Execution Flow through Service Registry Premission Weakness.,17,1,1,,Full
 Stealth,T1574.012,COR_PROFILER,DET0479,Detection Strategy for Hijack Execution Flow using the Windows COR_PROFILER.,2,1,1,,Full
-Stealth,T1574.013,KernelCallbackTable,DET0577,Detection Strategy for Hijack Execution Flow through the KernelCallbackTable on Windows.,2,1,0,Windows,Delvis
+Stealth,T1574.013,KernelCallbackTable,DET0577,Detection Strategy for Hijack Execution Flow through the KernelCallbackTable on Windows.,2,1,0,Windows,Partial
 Stealth,T1574.014,AppDomainManager,DET0517,Detection Strategy for Hijack Execution Flow through the AppDomainManager on Windows.,1,1,1,,Full
 Stealth,T1612,Build Image on Host,DET0459,Detection Strategy for Build Image on Host,2,1,1,,Full
 Stealth,T1620,Reflective Code Loading,DET0300,Detection Strategy for Reflective Code Loading,15,3,3,,Full
-Stealth,T1622,Debugger Evasion,DET0371,Detection Strategy for Debugger Evasion (T1622),2,3,1,"Linux, macOS",Delvis
-Stealth,T1678,Delay Execution,DET0372,Multi-Platform Detection Strategy for T1678 - Delay Execution,0,3,0,"Windows, Linux, macOS",Ingen regel
-Stealth,T1679,Selective Exclusion,DET0897,Detection of Selective Exclusion,0,1,0,Windows,Ingen regel
-Stealth,T1684,Social Engineering,DET0899,Detect Social Engineering,0,5,0,"Windows, Linux, macOS, SaaS, Office Suite",Ingen regel
-Stealth,T1684.001,Impersonation,DET0286,Detection Strategy for Impersonation,0,5,0,"Windows, Linux, macOS, SaaS, Office Suite",Ingen regel
-Stealth,T1684.002,Email Spoofing,DET0431,Detection Strategy for Email Spoofing,0,4,0,"Windows, Linux, macOS, Office Suite",Ingen regel
-Stealth,T1696,Anti-Automation Evasion,DET0939,Detection of Anti-Automation Evasion,0,1,0,SaaS,Ingen regel
-Stealth,T1696.001,Automate CAPTCHA Completion,DET0937,Detection of Automated CAPTCHA,0,1,0,SaaS,Ingen regel
-Stealth,T1696.002,Avoid CAPTCHA,DET0938,Detection of Avoid CAPTCHA,0,1,0,SaaS,Ingen regel
+Stealth,T1622,Debugger Evasion,DET0371,Detection Strategy for Debugger Evasion (T1622),2,3,1,"Linux, macOS",Partial
+Stealth,T1678,Delay Execution,DET0372,Multi-Platform Detection Strategy for T1678 - Delay Execution,0,3,0,"Windows, Linux, macOS",No rule
+Stealth,T1679,Selective Exclusion,DET0897,Detection of Selective Exclusion,0,1,0,Windows,No rule
+Stealth,T1684,Social Engineering,DET0899,Detect Social Engineering,0,5,0,"Windows, Linux, macOS, SaaS, Office Suite",No rule
+Stealth,T1684.001,Impersonation,DET0286,Detection Strategy for Impersonation,0,5,0,"Windows, Linux, macOS, SaaS, Office Suite",No rule
+Stealth,T1684.002,Email Spoofing,DET0431,Detection Strategy for Email Spoofing,0,4,0,"Windows, Linux, macOS, Office Suite",No rule
+Stealth,T1696,Anti-Automation Evasion,DET0939,Detection of Anti-Automation Evasion,0,1,0,SaaS,No rule
+Stealth,T1696.001,Automate CAPTCHA Completion,DET0937,Detection of Automated CAPTCHA,0,1,0,SaaS,No rule
+Stealth,T1696.002,Avoid CAPTCHA,DET0938,Detection of Avoid CAPTCHA,0,1,0,SaaS,No rule
 Defense Impairment,T1112,Modify Registry,DET0280,Behavior-Based Registry Modification Detection on Windows,246,1,1,,Full
 Defense Impairment,T1207,Rogue Domain Controller,DET0276,Detection Strategy for Rogue Domain Controller (DCShadow) Registration and Replication Abuse,8,1,1,,Full
-Defense Impairment,T1222,File and Directory Permissions Modification,DET0299,Multi-Platform File and Directory Permissions Modification Detection Strategy,34,4,3,ESXi,Delvis
+Defense Impairment,T1222,File and Directory Permissions Modification,DET0299,Multi-Platform File and Directory Permissions Modification Detection Strategy,34,4,3,ESXi,Partial
 Defense Impairment,T1222.001,Windows Permissions,DET0418,Windows DACL Manipulation Behavioral Chain Detection Strategy,40,1,1,,Full
 Defense Impairment,T1222.002,Linux and Mac Permissions,DET0351,Unix-like File Permission Manipulation Behavioral Chain Detection Strategy,25,2,2,,Full
 Defense Impairment,T1484,Domain or Tenant Policy Modification,DET0270,Detection of Domain or Tenant Policy Modifications via AD and Identity Provider,52,2,2,,Full
 Defense Impairment,T1484.001,Group Policy Modification,DET0305,Detection of Group Policy Modifications via AD Object Changes and File Activity,21,1,1,,Full
-Defense Impairment,T1484.002,Trust Modification,DET0458,Detection of Trust Relationship Modifications in Domain or Tenant Policies,15,2,1,Windows,Delvis
+Defense Impairment,T1484.002,Trust Modification,DET0458,Detection of Trust Relationship Modifications in Domain or Tenant Policies,15,2,1,Windows,Partial
 Defense Impairment,T1553,Subvert Trust Controls,DET0452,"Detect Subversion of Trust Controls via Certificate, Registry, and Attribute Manipulation",21,3,3,,Full
 Defense Impairment,T1553.001,Gatekeeper Bypass,DET0288,Detect Gatekeeper Bypass via Quarantine Flag and Trust Control Manipulation,7,1,1,,Full
-Defense Impairment,T1553.002,Code Signing,DET0230,Detect Suspicious or Malicious Code Signing Abuse,4,2,1,macOS,Delvis
+Defense Impairment,T1553.002,Code Signing,DET0230,Detect Suspicious or Malicious Code Signing Abuse,4,2,1,macOS,Partial
 Defense Impairment,T1553.003,SIP and Trust Provider Hijacking,DET0442,Detection Strategy for Subvert Trust Controls using SIP and Trust Provider Hijacking.,5,1,1,,Full
 Defense Impairment,T1553.004,Install Root Certificate,DET0056,Detection Strategy for Subvert Trust Controls via Install Root Certificate.,16,3,3,,Full
 Defense Impairment,T1553.005,Mark-of-the-Web Bypass,DET0257,Detect Mark-of-the-Web (MOTW) Bypass via Container and Disk Image Files,14,1,1,,Full
-Defense Impairment,T1553.006,Code Signing Policy Modification,DET0523,Detect Code Signing Policy Modification (Windows & macOS),4,2,1,macOS,Delvis
+Defense Impairment,T1553.006,Code Signing Policy Modification,DET0523,Detect Code Signing Policy Modification (Windows & macOS),4,2,1,macOS,Partial
 Defense Impairment,T1556,Modify Authentication Process,DET0104,Detect Modification of Authentication Processes Across Platforms,111,5,5,,Full
-Defense Impairment,T1556.001,Domain Controller Authentication,DET0271,Detect Domain Controller Authentication Process Modification (Skeleton Key),0,1,0,Windows,Ingen regel
+Defense Impairment,T1556.001,Domain Controller Authentication,DET0271,Detect Domain Controller Authentication Process Modification (Skeleton Key),0,1,0,Windows,No rule
 Defense Impairment,T1556.002,Password Filter DLL,DET0472,Detect Malicious Password Filter DLL Registration,7,1,1,,Full
-Defense Impairment,T1556.003,Pluggable Authentication Modules,DET0454,Detect Malicious Modification of Pluggable Authentication Modules (PAM),5,2,1,macOS,Delvis
+Defense Impairment,T1556.003,Pluggable Authentication Modules,DET0454,Detect Malicious Modification of Pluggable Authentication Modules (PAM),5,2,1,macOS,Partial
 Defense Impairment,T1556.004,Network Device Authentication,DET0272,Detect Modification of Network Device Authentication via Patched System Images,3,1,1,,Full
-Defense Impairment,T1556.005,Reversible Encryption,DET0589,Detect Modification of Authentication Process via Reversible Encryption,0,1,0,Windows,Ingen regel
-Defense Impairment,T1556.006,Multi-Factor Authentication,DET0190,Detect MFA Modification or Disabling Across Platforms,38,7,4,"Windows, Linux, macOS",Delvis
-Defense Impairment,T1556.007,Hybrid Identity,DET0293,Detect Hybrid Identity Authentication Process Modification,4,5,4,Office Suite,Delvis
+Defense Impairment,T1556.005,Reversible Encryption,DET0589,Detect Modification of Authentication Process via Reversible Encryption,0,1,0,Windows,No rule
+Defense Impairment,T1556.006,Multi-Factor Authentication,DET0190,Detect MFA Modification or Disabling Across Platforms,38,7,4,"Windows, Linux, macOS",Partial
+Defense Impairment,T1556.007,Hybrid Identity,DET0293,Detect Hybrid Identity Authentication Process Modification,4,5,4,Office Suite,Partial
 Defense Impairment,T1556.008,Network Provider DLL,DET0580,Detect Network Provider DLL Registration and Credential Capture,1,1,1,,Full
 Defense Impairment,T1556.009,Conditional Access Policies,DET0030,Detect Conditional Access Policy Modification in Identity and Cloud Platforms,13,2,2,,Full
 Defense Impairment,T1578,Modify Cloud Compute Infrastructure,DET0308,Detection Strategy for Modify Cloud Compute Infrastructure,39,1,1,,Full
@@ -575,32 +575,32 @@ Defense Impairment,T1578.002,Create Cloud Instance,DET0449,Detection Strategy fo
 Defense Impairment,T1578.003,Delete Cloud Instance,DET0084,Detection Strategy for Modify Cloud Compute Infrastructure: Delete Cloud Instance,1,1,1,,Full
 Defense Impairment,T1578.004,Revert Cloud Instance,DET0337,Detection Strategy for Modify Cloud Compute Infrastructure: Revert Cloud Instance,1,1,1,,Full
 Defense Impairment,T1578.005,Modify Cloud Compute Configurations,DET0492,Detection Strategy for Modify Cloud Compute Infrastructure: Modify Cloud Compute Configurations,20,1,1,,Full
-Defense Impairment,T1599,Network Boundary Bridging,DET0006,Detection Strategy for Network Boundary Bridging,4,1,0,Network Devices,Delvis
-Defense Impairment,T1599.001,Network Address Translation Traversal,DET0163,Detection Strategy for Network Address Translation Traversal,1,1,0,Network Devices,Delvis
-Defense Impairment,T1600,Weaken Encryption,DET0339,Detection Strategy for Weaken Encryption on Network Devices,1,1,0,Network Devices,Delvis
-Defense Impairment,T1600.001,Reduce Key Space,DET0243,Detection Strategy for Weaken Encryption: Reduce Key Space on Network Devices,0,1,0,Network Devices,Ingen regel
-Defense Impairment,T1600.002,Disable Crypto Hardware,DET0494,Detection Strategy for Weaken Encryption: Disable Crypto Hardware on Network Devices,0,1,0,Network Devices,Ingen regel
-Defense Impairment,T1601,Modify System Image,DET0170,Detection Strategy for Modify System Image on Network Devices,1,1,0,Network Devices,Delvis
-Defense Impairment,T1601.001,Patch System Image,DET0469,Detection Strategy for Patch System Image on Network Devices,2,1,0,Network Devices,Delvis
-Defense Impairment,T1601.002,Downgrade System Image,DET0569,Detection Strategy for Downgrade System Image on Network Devices,0,1,0,Network Devices,Ingen regel
+Defense Impairment,T1599,Network Boundary Bridging,DET0006,Detection Strategy for Network Boundary Bridging,4,1,0,Network Devices,Partial
+Defense Impairment,T1599.001,Network Address Translation Traversal,DET0163,Detection Strategy for Network Address Translation Traversal,1,1,0,Network Devices,Partial
+Defense Impairment,T1600,Weaken Encryption,DET0339,Detection Strategy for Weaken Encryption on Network Devices,1,1,0,Network Devices,Partial
+Defense Impairment,T1600.001,Reduce Key Space,DET0243,Detection Strategy for Weaken Encryption: Reduce Key Space on Network Devices,0,1,0,Network Devices,No rule
+Defense Impairment,T1600.002,Disable Crypto Hardware,DET0494,Detection Strategy for Weaken Encryption: Disable Crypto Hardware on Network Devices,0,1,0,Network Devices,No rule
+Defense Impairment,T1601,Modify System Image,DET0170,Detection Strategy for Modify System Image on Network Devices,1,1,0,Network Devices,Partial
+Defense Impairment,T1601.001,Patch System Image,DET0469,Detection Strategy for Patch System Image on Network Devices,2,1,0,Network Devices,Partial
+Defense Impairment,T1601.002,Downgrade System Image,DET0569,Detection Strategy for Downgrade System Image on Network Devices,0,1,0,Network Devices,No rule
 Defense Impairment,T1647,Plist File Modification,DET0109,Detection Strategy for Plist File Modification (T1647),9,1,1,,Full
 Defense Impairment,T1666,Modify Cloud Resource Hierarchy,DET0155,Detection Strategy for Modify Cloud Resource Hierarchy,1,1,1,,Full
-Defense Impairment,T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,283,7,5,"ESXi, Containers",Delvis
+Defense Impairment,T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,283,7,5,"ESXi, Containers",Partial
 Defense Impairment,T1685.001,Disable or Modify Windows Event Log,DET0187,Detect Disabled Windows Event Log,39,1,1,,Full
-Defense Impairment,T1685.002,Disable or Modify Cloud Log,DET0289,Detection Strategy for Disable or Modify Cloud Log,22,4,2,"SaaS, Office Suite",Delvis
-Defense Impairment,T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across OS Platforms,0,3,0,"Windows, Linux, macOS",Ingen regel
+Defense Impairment,T1685.002,Disable or Modify Cloud Log,DET0289,Detection Strategy for Disable or Modify Cloud Log,22,4,2,"SaaS, Office Suite",Partial
+Defense Impairment,T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across OS Platforms,0,3,0,"Windows, Linux, macOS",No rule
 Defense Impairment,T1685.004,Disable or Modify Linux Audit System Log,DET0062,Detection Strategy for Disable or Modify Linux Audit System Log,4,1,1,,Full
 Defense Impairment,T1685.005,Clear Windows Event Logs,DET0532,Detection of Event Log Clearing on Windows via Behavioral Chain,12,1,1,,Full
 Defense Impairment,T1685.006,Clear Linux or Mac System Logs,DET0520,Behavioral Detection of Log File Clearing on Linux and macOS,4,2,2,,Full
-Defense Impairment,T1685.007,Impair Autonomous Defenses,DET0943,Adversarial Content Inducing Autonomous Defense Impairment,0,1,0,SaaS,Ingen regel
-Defense Impairment,T1686,Disable or Modify System Firewall,DET0145,Detection of Disabled or Modified System Firewalls across OS Platforms.,18,5,3,"ESXi, Network Devices",Delvis
+Defense Impairment,T1685.007,Impair Autonomous Defenses,DET0943,Adversarial Content Inducing Autonomous Defense Impairment,0,1,0,SaaS,No rule
+Defense Impairment,T1686,Disable or Modify System Firewall,DET0145,Detection of Disabled or Modified System Firewalls across OS Platforms.,18,5,3,"ESXi, Network Devices",Partial
 Defense Impairment,T1686.001,Cloud Firewall,DET0424,Detection Strategy for Disable or Modify Cloud Firewall,13,1,1,,Full
 Defense Impairment,T1686.002,Network Device Firewall,DET0306,Detection of Unauthorized Network Firewall Rule Modification,2,1,1,,Full
 Defense Impairment,T1686.003,Windows Host Firewall,DET0901,Detect Windows Firewall,19,1,1,,Full
-Defense Impairment,T1687,Exploitation for Defense Impairment,DET0900,Detection of Defense Impairment,0,5,0,"Windows, Linux, macOS, IaaS, SaaS",Ingen regel
+Defense Impairment,T1687,Exploitation for Defense Impairment,DET0900,Detection of Defense Impairment,0,5,0,"Windows, Linux, macOS, IaaS, SaaS",No rule
 Defense Impairment,T1688,Safe Mode Boot,DET0116,Detection Strategy for Safe Mode Boot Abuse,1,1,1,,Full
 Defense Impairment,T1689,Downgrade Attack,DET0350,Detecting Downgrade Attacks,3,3,3,,Full
-Defense Impairment,T1690,Prevent Command History Logging,DET0563,Detection Strategy for Defense Impairment via Prevent Command History Logging across OS platforms.,3,5,3,"ESXi, Network Devices",Delvis
+Defense Impairment,T1690,Prevent Command History Logging,DET0563,Detection Strategy for Defense Impairment via Prevent Command History Logging across OS platforms.,3,5,3,"ESXi, Network Devices",Partial
 Credential Access,T1003,OS Credential Dumping,DET0234,Credential Dumping via Sensitive Memory and Registry Access Correlation,141,3,3,,Full
 Credential Access,T1003.001,LSASS Memory,DET0363,Detection of Credential Dumping from LSASS Memory via Access and Dump Sequence,129,1,1,,Full
 Credential Access,T1003.002,Security Account Manager,DET0085,Credential Dumping from SAM via Registry Dump and Local File Access,59,1,1,,Full
@@ -612,20 +612,20 @@ Credential Access,T1003.007,Proc Filesystem,DET0593,Detecting OS Credential Dump
 Credential Access,T1003.008,/etc/passwd and /etc/shadow,DET0446,Credential Access via /etc/passwd and /etc/shadow Parsing,19,1,1,,Full
 Credential Access,T1040,Network Sniffing,DET0314,Detection Strategy for Network Sniffing Across Platforms,23,5,5,,Full
 Credential Access,T1056,Input Capture,DET0102,Behavioral Detection of Input Capture Across Platforms,8,4,4,,Full
-Credential Access,T1056.001,Keylogging,DET0089,Behavioral Detection of Keylogging Activity Across Platforms,5,4,2,"macOS, Network Devices",Delvis
+Credential Access,T1056.001,Keylogging,DET0089,Behavioral Detection of Keylogging Activity Across Platforms,5,4,2,"macOS, Network Devices",Partial
 Credential Access,T1056.002,GUI Input Capture,DET0521,Behavioral Detection of Spoofed GUI Credential Prompts,9,3,3,,Full
-Credential Access,T1056.003,Web Portal Capture,DET0480,Detection of Credential Harvesting via Web Portal Modification,0,3,0,"Windows, Linux, macOS",Ingen regel
-Credential Access,T1056.004,Credential API Hooking,DET0139,Detection of Credential Harvesting via API Hooking,4,3,1,"Linux, macOS",Delvis
+Credential Access,T1056.003,Web Portal Capture,DET0480,Detection of Credential Harvesting via Web Portal Modification,0,3,0,"Windows, Linux, macOS",No rule
+Credential Access,T1056.004,Credential API Hooking,DET0139,Detection of Credential Harvesting via API Hooking,4,3,1,"Linux, macOS",Partial
 Credential Access,T1110,Brute Force,DET0463,Brute Force Authentication Failures with Multi-Platform Log Correlation,139,5,5,,Full
-Credential Access,T1110.001,Password Guessing,DET0551,Password Guessing via Multi-Source Authentication Failure Correlation,55,6,5,Network Devices,Delvis
-Credential Access,T1110.002,Password Cracking,DET0105,Post-Credential Dump Password Cracking Detection via Suspicious File Access and Hash Analysis Tools,3,5,2,"macOS, Network Devices, Identity Provider",Delvis
-Credential Access,T1110.003,Password Spraying,DET0487,Distributed Password Spraying via Authentication Failures Across Multiple Accounts,84,8,5,"Network Devices, Containers, Office Suite",Delvis
-Credential Access,T1110.004,Credential Stuffing,DET0460,Credential Stuffing Detection via Reused Breached Credentials Across Services,31,9,6,"Network Devices, Containers, Office Suite",Delvis
-Credential Access,T1111,Multi-Factor Authentication Interception,DET0246,Detection Strategy for MFA Interception via Input Capture and Smart Card Proxying,2,3,0,"Windows, Linux, macOS",Delvis
+Credential Access,T1110.001,Password Guessing,DET0551,Password Guessing via Multi-Source Authentication Failure Correlation,55,6,5,Network Devices,Partial
+Credential Access,T1110.002,Password Cracking,DET0105,Post-Credential Dump Password Cracking Detection via Suspicious File Access and Hash Analysis Tools,3,5,2,"macOS, Network Devices, Identity Provider",Partial
+Credential Access,T1110.003,Password Spraying,DET0487,Distributed Password Spraying via Authentication Failures Across Multiple Accounts,84,8,5,"Network Devices, Containers, Office Suite",Partial
+Credential Access,T1110.004,Credential Stuffing,DET0460,Credential Stuffing Detection via Reused Breached Credentials Across Services,31,9,6,"Network Devices, Containers, Office Suite",Partial
+Credential Access,T1111,Multi-Factor Authentication Interception,DET0246,Detection Strategy for MFA Interception via Input Capture and Smart Card Proxying,2,3,0,"Windows, Linux, macOS",Partial
 Credential Access,T1187,Forced Authentication,DET0022,Detect Forced SMB/WebDAV Authentication via lure files and outbound NTLM,25,1,1,,Full
 Credential Access,T1212,Exploitation for Credential Access,DET0174,Detection Strategy for Exploitation for Credential Access,12,4,4,,Full
-Credential Access,T1528,Steal Application Access Token,DET0515,Detection Strategy for T1528 - Steal Application Access Token,79,5,4,Office Suite,Delvis
-Credential Access,T1539,Steal Web Session Cookie,DET0509,"Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts",26,5,4,Linux,Delvis
+Credential Access,T1528,Steal Application Access Token,DET0515,Detection Strategy for T1528 - Steal Application Access Token,79,5,4,Office Suite,Partial
+Credential Access,T1539,Steal Web Session Cookie,DET0509,"Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts",26,5,4,Linux,Partial
 Credential Access,T1552,Unsecured Credentials,DET0412,Detect Access or Search for Unsecured Credentials Across Platforms,155,7,7,,Full
 Credential Access,T1552.001,Credentials In Files,DET0307,Detect Access to Unsecured Credential Files Across Platforms,88,5,5,,Full
 Credential Access,T1552.002,Credentials in Registry,DET0250,Detect Credential Discovery via Windows Registry Enumeration,12,1,1,,Full
@@ -634,90 +634,90 @@ Credential Access,T1552.004,Private Keys,DET0549,Detect Suspicious Access to Pri
 Credential Access,T1552.005,Cloud Instance Metadata API,DET0001,Detect Access to Cloud Instance Metadata API (IaaS),35,1,1,,Full
 Credential Access,T1552.006,Group Policy Preferences,DET0381,Detect Access and Decryption of Group Policy Preference (GPP) Credentials in SYSVOL,8,1,1,,Full
 Credential Access,T1552.007,Container API,DET0198,Detect Abuse of Container APIs for Credential Access,39,1,1,,Full
-Credential Access,T1552.008,Chat Messages,DET0111,Detect Unsecured Credentials Shared in Chat Messages,0,2,0,"SaaS, Office Suite",Ingen regel
+Credential Access,T1552.008,Chat Messages,DET0111,Detect Unsecured Credentials Shared in Chat Messages,0,2,0,"SaaS, Office Suite",No rule
 Credential Access,T1555,Credentials from Password Stores,DET0430,Detect Credentials Access from Password Stores,53,4,4,,Full
 Credential Access,T1555.001,Keychain,DET0396,Detect Access to macOS Keychain for Credential Theft,10,1,1,,Full
-Credential Access,T1555.002,Securityd Memory,DET0057,Detect Suspicious Access to securityd Memory for Credential Extraction,0,2,0,"Linux, macOS",Ingen regel
+Credential Access,T1555.002,Securityd Memory,DET0057,Detect Suspicious Access to securityd Memory for Credential Extraction,0,2,0,"Linux, macOS",No rule
 Credential Access,T1555.003,Credentials from Web Browsers,DET0037,Detect Suspicious Access to Browser Credential Stores,21,3,3,,Full
 Credential Access,T1555.004,Windows Credential Manager,DET0134,Detect Suspicious Access to Windows Credential Manager,9,1,1,,Full
-Credential Access,T1555.005,Password Managers,DET0597,Detect Unauthorized Access to Password Managers,4,3,2,Linux,Delvis
+Credential Access,T1555.005,Password Managers,DET0597,Detect Unauthorized Access to Password Managers,4,3,2,Linux,Partial
 Credential Access,T1555.006,Cloud Secrets Management Stores,DET0130,Detect Unauthorized Access to Cloud Secrets Management Stores,11,1,1,,Full
 Credential Access,T1556,Modify Authentication Process,DET0104,Detect Modification of Authentication Processes Across Platforms,111,5,5,,Full
-Credential Access,T1556.001,Domain Controller Authentication,DET0271,Detect Domain Controller Authentication Process Modification (Skeleton Key),0,1,0,Windows,Ingen regel
+Credential Access,T1556.001,Domain Controller Authentication,DET0271,Detect Domain Controller Authentication Process Modification (Skeleton Key),0,1,0,Windows,No rule
 Credential Access,T1556.002,Password Filter DLL,DET0472,Detect Malicious Password Filter DLL Registration,7,1,1,,Full
-Credential Access,T1556.003,Pluggable Authentication Modules,DET0454,Detect Malicious Modification of Pluggable Authentication Modules (PAM),5,2,1,macOS,Delvis
+Credential Access,T1556.003,Pluggable Authentication Modules,DET0454,Detect Malicious Modification of Pluggable Authentication Modules (PAM),5,2,1,macOS,Partial
 Credential Access,T1556.004,Network Device Authentication,DET0272,Detect Modification of Network Device Authentication via Patched System Images,3,1,1,,Full
-Credential Access,T1556.005,Reversible Encryption,DET0589,Detect Modification of Authentication Process via Reversible Encryption,0,1,0,Windows,Ingen regel
-Credential Access,T1556.006,Multi-Factor Authentication,DET0190,Detect MFA Modification or Disabling Across Platforms,38,7,4,"Windows, Linux, macOS",Delvis
-Credential Access,T1556.007,Hybrid Identity,DET0293,Detect Hybrid Identity Authentication Process Modification,4,5,4,Office Suite,Delvis
+Credential Access,T1556.005,Reversible Encryption,DET0589,Detect Modification of Authentication Process via Reversible Encryption,0,1,0,Windows,No rule
+Credential Access,T1556.006,Multi-Factor Authentication,DET0190,Detect MFA Modification or Disabling Across Platforms,38,7,4,"Windows, Linux, macOS",Partial
+Credential Access,T1556.007,Hybrid Identity,DET0293,Detect Hybrid Identity Authentication Process Modification,4,5,4,Office Suite,Partial
 Credential Access,T1556.008,Network Provider DLL,DET0580,Detect Network Provider DLL Registration and Credential Capture,1,1,1,,Full
 Credential Access,T1556.009,Conditional Access Policies,DET0030,Detect Conditional Access Policy Modification in Identity and Cloud Platforms,13,2,2,,Full
 Credential Access,T1557,Adversary-in-the-Middle,DET0296,Detect Adversary-in-the-Middle via Network and Configuration Anomalies,37,4,4,,Full
 Credential Access,T1557.001,Name Resolution Poisoning and SMB Relay,DET0462,Detect LLMNR/NBT-NS Poisoning and SMB Relay on Windows,24,1,1,,Full
 Credential Access,T1557.002,ARP Cache Poisoning,DET0387,"Detect ARP Cache Poisoning Across Linux, Windows, and macOS",3,3,3,,Full
 Credential Access,T1557.003,DHCP Spoofing,DET0468,"Detect DHCP Spoofing Across Linux, Windows, and macOS",2,3,3,,Full
-Credential Access,T1557.004,Evil Twin,DET0379,Detect Evil Twin Wi-Fi Access Points on Network Devices,0,1,0,Network Devices,Ingen regel
+Credential Access,T1557.004,Evil Twin,DET0379,Detect Evil Twin Wi-Fi Access Points on Network Devices,0,1,0,Network Devices,No rule
 Credential Access,T1558,Steal or Forge Kerberos Tickets,DET0522,Detect Kerberos Ticket Theft or Forgery (T1558),34,3,3,,Full
 Credential Access,T1558.001,Golden Ticket,DET0144,Detect Forged Kerberos Golden Tickets (T1558.001),7,1,1,,Full
 Credential Access,T1558.002,Silver Ticket,DET0241,Detect Forged Kerberos Silver Tickets (T1558.002),6,1,1,,Full
 Credential Access,T1558.003,Kerberoasting,DET0157,Detect Kerberoasting Attempts (T1558.003),39,1,1,,Full
 Credential Access,T1558.004,AS-REP Roasting,DET0113,Detect AS-REP Roasting Attempts (T1558.004),8,1,1,,Full
-Credential Access,T1558.005,Ccache Files,DET0024,Detect Kerberos Ccache File Theft or Abuse (T1558.005),3,2,1,Linux,Delvis
-Credential Access,T1606,Forge Web Credentials,DET0260,Detection Strategy for Forged Web Credentials,6,7,3,"Windows, Linux, macOS, SaaS",Delvis
-Credential Access,T1606.001,Web Cookies,DET0171,Detection Strategy for Forged Web Cookies,0,5,0,"Windows, Linux, macOS, IaaS, SaaS",Ingen regel
-Credential Access,T1606.002,SAML Tokens,DET0148,Detection Strategy for Forged SAML Tokens,2,5,4,Windows,Delvis
-Credential Access,T1621,Multi-Factor Authentication Request Generation,DET0160,Detection Strategy for Multi-Factor Authentication Request Generation (T1621),38,6,2,"Windows, Linux, macOS, SaaS",Delvis
+Credential Access,T1558.005,Ccache Files,DET0024,Detect Kerberos Ccache File Theft or Abuse (T1558.005),3,2,1,Linux,Partial
+Credential Access,T1606,Forge Web Credentials,DET0260,Detection Strategy for Forged Web Credentials,6,7,3,"Windows, Linux, macOS, SaaS",Partial
+Credential Access,T1606.001,Web Cookies,DET0171,Detection Strategy for Forged Web Cookies,0,5,0,"Windows, Linux, macOS, IaaS, SaaS",No rule
+Credential Access,T1606.002,SAML Tokens,DET0148,Detection Strategy for Forged SAML Tokens,2,5,4,Windows,Partial
+Credential Access,T1621,Multi-Factor Authentication Request Generation,DET0160,Detection Strategy for Multi-Factor Authentication Request Generation (T1621),38,6,2,"Windows, Linux, macOS, SaaS",Partial
 Credential Access,T1649,Steal or Forge Authentication Certificates,DET0240,Detection Strategy for Steal or Forge Authentication Certificates,34,4,4,,Full
-Credential Access,T1697,Steal Application Specific Passwords,DET0926,Suspicious Acquisition and Use of Application-Specific Passwords,0,3,0,"SaaS, Office Suite, Identity Provider",Ingen regel
+Credential Access,T1697,Steal Application Specific Passwords,DET0926,Suspicious Acquisition and Use of Application-Specific Passwords,0,3,0,"SaaS, Office Suite, Identity Provider",No rule
 Discovery,T1007,System Service Discovery,DET0483,Detection of System Service Discovery Commands Across OS Platforms,27,3,3,,Full
-Discovery,T1010,Application Window Discovery,DET0097,Detection of Application Window Enumeration via API or Scripting,1,3,1,"Linux, macOS",Delvis
+Discovery,T1010,Application Window Discovery,DET0097,Detection of Application Window Enumeration via API or Scripting,1,3,1,"Linux, macOS",Partial
 Discovery,T1012,Query Registry,DET0209,Detection of Registry Query for Environmental Discovery,31,1,1,,Full
-Discovery,T1016,System Network Configuration Discovery,DET0195,Behavioral Detection of System Network Configuration Discovery,62,5,4,ESXi,Delvis
-Discovery,T1016.001,Internet Connection Discovery,DET0357,Behavioral Detection of Internet Connection Discovery,6,4,3,ESXi,Delvis
-Discovery,T1016.002,Wi-Fi Discovery,DET0464,Behavioral Detection of Wi-Fi Discovery Activity,0,3,0,"Windows, Linux, macOS",Ingen regel
+Discovery,T1016,System Network Configuration Discovery,DET0195,Behavioral Detection of System Network Configuration Discovery,62,5,4,ESXi,Partial
+Discovery,T1016.001,Internet Connection Discovery,DET0357,Behavioral Detection of Internet Connection Discovery,6,4,3,ESXi,Partial
+Discovery,T1016.002,Wi-Fi Discovery,DET0464,Behavioral Detection of Wi-Fi Discovery Activity,0,3,0,"Windows, Linux, macOS",No rule
 Discovery,T1018,Remote System Discovery,DET0574,Detection Strategy for Remote System Enumeration Behavior,89,5,5,,Full
 Discovery,T1033,System Owner/User Discovery,DET0093,Behavioral Detection of User Discovery via Local and Remote Enumeration,86,4,4,,Full
 Discovery,T1040,Network Sniffing,DET0314,Detection Strategy for Network Sniffing Across Platforms,23,5,5,,Full
 Discovery,T1046,Network Service Discovery,DET0376,Behavioral Detection Strategy for Network Service Discovery Across Platforms,91,4,4,,Full
-Discovery,T1049,System Network Connections Discovery,DET0320,Detection of System Network Connections Discovery Across Platforms,41,6,5,ESXi,Delvis
-Discovery,T1057,Process Discovery,DET0034,Detection of Adversarial Process Discovery Behavior,33,5,4,ESXi,Delvis
+Discovery,T1049,System Network Connections Discovery,DET0320,Detection of System Network Connections Discovery Across Platforms,41,6,5,ESXi,Partial
+Discovery,T1057,Process Discovery,DET0034,Detection of Adversarial Process Discovery Behavior,33,5,4,ESXi,Partial
 Discovery,T1069,Permission Groups Discovery,DET0179,Behavioral Detection of Permission Groups Discovery,49,3,3,,Full
 Discovery,T1069.001,Local Groups,DET0114,Behavioral Detection of Local Group Enumeration Across OS Platforms,38,3,3,,Full
 Discovery,T1069.002,Domain Groups,DET0360,Behavioral Detection of Domain Group Discovery,64,3,3,,Full
-Discovery,T1069.003,Cloud Groups,DET0251,Behavioral Detection of Cloud Group Enumeration via API and CLI Access,20,3,2,Office Suite,Delvis
-Discovery,T1082,System Information Discovery,DET0525,System Discovery via Native and Remote Utilities,145,6,5,ESXi,Delvis
-Discovery,T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,71,5,4,ESXi,Delvis
-Discovery,T1087,Account Discovery,DET0587,Enumeration of User or Account Information Across Platforms,91,8,7,ESXi,Delvis
-Discovery,T1087.001,Local Account,DET0303,Local Account Enumeration Across Host Platforms,46,4,3,ESXi,Delvis
+Discovery,T1069.003,Cloud Groups,DET0251,Behavioral Detection of Cloud Group Enumeration via API and CLI Access,20,3,2,Office Suite,Partial
+Discovery,T1082,System Information Discovery,DET0525,System Discovery via Native and Remote Utilities,145,6,5,ESXi,Partial
+Discovery,T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,71,5,4,ESXi,Partial
+Discovery,T1087,Account Discovery,DET0587,Enumeration of User or Account Information Across Platforms,91,8,7,ESXi,Partial
+Discovery,T1087.001,Local Account,DET0303,Local Account Enumeration Across Host Platforms,46,4,3,ESXi,Partial
 Discovery,T1087.002,Domain Account,DET0129,Domain Account Enumeration Across Platforms,80,3,3,,Full
-Discovery,T1087.003,Email Account,DET0229,Enumeration of Global Address Lists via Email Account Discovery,1,2,1,Office Suite,Delvis
-Discovery,T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",29,4,3,Office Suite,Delvis
-Discovery,T1120,Peripheral Device Discovery,DET0491,Peripheral Device Enumeration via System Utilities and API Calls,6,3,1,"Linux, macOS",Delvis
-Discovery,T1124,System Time Discovery,DET0151,"Behavior-chain, platform-aware detection strategy for T1124 System Time Discovery",6,5,4,ESXi,Delvis
+Discovery,T1087.003,Email Account,DET0229,Enumeration of Global Address Lists via Email Account Discovery,1,2,1,Office Suite,Partial
+Discovery,T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",29,4,3,Office Suite,Partial
+Discovery,T1120,Peripheral Device Discovery,DET0491,Peripheral Device Enumeration via System Utilities and API Calls,6,3,1,"Linux, macOS",Partial
+Discovery,T1124,System Time Discovery,DET0151,"Behavior-chain, platform-aware detection strategy for T1124 System Time Discovery",6,5,4,ESXi,Partial
 Discovery,T1135,Network Share Discovery,DET0182,"Behavior-chain detection for T1135 Network Share Discovery across Windows, Linux, and macOS",26,3,3,,Full
 Discovery,T1201,Password Policy Discovery,DET0161,Password Policy Discovery – cross-platform behavior-chain analytics,23,7,7,,Full
-Discovery,T1217,Browser Information Discovery,DET0013,Detection of Local Browser Artifact Access for Reconnaissance,4,3,1,"Linux, macOS",Delvis
+Discovery,T1217,Browser Information Discovery,DET0013,Detection of Local Browser Artifact Access for Reconnaissance,4,3,1,"Linux, macOS",Partial
 Discovery,T1482,Domain Trust Discovery,DET0007,"Detection of Domain Trust Discovery via API, Script, and CLI Enumeration",56,1,1,,Full
 Discovery,T1497,Virtualization/Sandbox Evasion,DET0046,Detection Strategy for T1497 Virtualization/Sandbox Evasion,12,3,3,,Full
 Discovery,T1497.001,System Checks,DET0168,"Virtualization/Sandbox Evasion via System Checks across Windows, Linux, macOS",11,3,3,,Full
-Discovery,T1497.002,User Activity Based Checks,DET0420,Detect User Activity Based Sandbox Evasion via Input & Artifact Probing,0,3,0,"Windows, Linux, macOS",Ingen regel
+Discovery,T1497.002,User Activity Based Checks,DET0420,Detect User Activity Based Sandbox Evasion via Input & Artifact Probing,0,3,0,"Windows, Linux, macOS",No rule
 Discovery,T1497.003,Time Based Checks,DET0141,"Detect Time-Based Evasion via Sleep, Timer Loops, and Delayed Execution",4,3,3,,Full
-Discovery,T1518,Software Discovery,DET0392,Multi-Platform Software Discovery Behavior Chain,22,5,4,ESXi,Delvis
+Discovery,T1518,Software Discovery,DET0392,Multi-Platform Software Discovery Behavior Chain,22,5,4,ESXi,Partial
 Discovery,T1518.001,Security Software Discovery,DET0016,Security Software Discovery Across Platforms,20,3,3,,Full
-Discovery,T1518.002,Backup Software Discovery,DET0088,"Backup Software Discovery via CLI, Registry, and Process Inspection (T1518.002)",0,3,0,"Windows, Linux, macOS",Ingen regel
+Discovery,T1518.002,Backup Software Discovery,DET0088,"Backup Software Discovery via CLI, Registry, and Process Inspection (T1518.002)",0,3,0,"Windows, Linux, macOS",No rule
 Discovery,T1526,Cloud Service Discovery,DET0402,Detection Strategy for Cloud Service Discovery,57,4,4,,Full
-Discovery,T1538,Cloud Service Dashboard,DET0291,Detection of Cloud Service Dashboard Usage via GUI-Based Cloud Access,3,4,1,"SaaS, Office Suite, Identity Provider",Delvis
+Discovery,T1538,Cloud Service Dashboard,DET0291,Detection of Cloud Service Dashboard Usage via GUI-Based Cloud Access,3,4,1,"SaaS, Office Suite, Identity Provider",Partial
 Discovery,T1580,Cloud Infrastructure Discovery,DET0169,Detection Strategy for Cloud Infrastructure Discovery,45,1,1,,Full
 Discovery,T1613,Container and Resource Discovery,DET0490,Detection Strategy for Container and Resource Discovery,65,1,1,,Full
-Discovery,T1614,System Location Discovery,DET0043,Detection Strategy for System Location Discovery,2,4,1,"Windows, Linux, macOS",Delvis
-Discovery,T1614.001,System Language Discovery,DET0565,Detection Strategy for System Language Discovery,6,3,1,"Linux, macOS",Delvis
+Discovery,T1614,System Location Discovery,DET0043,Detection Strategy for System Location Discovery,2,4,1,"Windows, Linux, macOS",Partial
+Discovery,T1614.001,System Language Discovery,DET0565,Detection Strategy for System Language Discovery,6,3,1,"Linux, macOS",Partial
 Discovery,T1615,Group Policy Discovery,DET0055,Detection strategy for Group Policy Discovery on Windows,8,1,1,,Full
 Discovery,T1619,Cloud Storage Object Discovery,DET0578,Detection Strategy for Cloud Storage Object Discovery,12,1,1,,Full
-Discovery,T1622,Debugger Evasion,DET0371,Detection Strategy for Debugger Evasion (T1622),2,3,1,"Linux, macOS",Delvis
-Discovery,T1652,Device Driver Discovery,DET0579,Detection Strategy for Device Driver Discovery,1,3,1,"Linux, macOS",Delvis
-Discovery,T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,3,5,3,"ESXi, IaaS",Delvis
-Discovery,T1673,Virtual Machine Discovery,DET0199,Detection Strategy for Virtual Machine Discovery,4,4,3,ESXi,Delvis
-Discovery,T1680,Local Storage Discovery,DET0188,Local Storage Discovery via Drive Enumeration and Filesystem Probing,0,4,0,"Windows, Linux, macOS, ESXi",Ingen regel
+Discovery,T1622,Debugger Evasion,DET0371,Detection Strategy for Debugger Evasion (T1622),2,3,1,"Linux, macOS",Partial
+Discovery,T1652,Device Driver Discovery,DET0579,Detection Strategy for Device Driver Discovery,1,3,1,"Linux, macOS",Partial
+Discovery,T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,3,5,3,"ESXi, IaaS",Partial
+Discovery,T1673,Virtual Machine Discovery,DET0199,Detection Strategy for Virtual Machine Discovery,4,4,3,ESXi,Partial
+Discovery,T1680,Local Storage Discovery,DET0188,Local Storage Discovery via Drive Enumeration and Filesystem Probing,0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Lateral Movement,T1021,Remote Services,DET0269,Behavioral Detection Strategy for Remote Service Logins and Post-Access Activity,127,5,5,,Full
 Lateral Movement,T1021.001,Remote Desktop Protocol,DET0327,Multi-event Detection Strategy for RDP-Based Remote Logins and Post-Access Activity,69,1,1,,Full
 Lateral Movement,T1021.002,SMB/Windows Admin Shares,DET0530,Multi-Event Detection for SMB Admin Share Lateral Movement,92,1,1,,Full
@@ -725,68 +725,68 @@ Lateral Movement,T1021.003,Distributed Component Object Model,DET0285,Multi-Even
 Lateral Movement,T1021.004,SSH,DET0596,Behavioral Detection of Remote SSH Logins Followed by Post-Login Execution,52,3,3,,Full
 Lateral Movement,T1021.005,VNC,DET0178,Behavioral Detection of Unauthorized VNC Remote Control Sessions,3,3,3,,Full
 Lateral Movement,T1021.006,Windows Remote Management,DET0477,Behavioral Detection of WinRM-Based Remote Access,27,1,1,,Full
-Lateral Movement,T1021.007,Cloud Services,DET0008,Behavioral Detection of Remote Cloud Logins via Valid Accounts,17,4,3,Identity Provider,Delvis
+Lateral Movement,T1021.007,Cloud Services,DET0008,Behavioral Detection of Remote Cloud Logins via Valid Accounts,17,4,3,Identity Provider,Partial
 Lateral Movement,T1021.008,Direct Cloud VM Connections,DET0211,Detection of Direct VM Console Access via Cloud-Native Methods,2,1,1,,Full
-Lateral Movement,T1072,Software Deployment Tools,DET0223,Detection of Adversary Abuse of Software Deployment Tools,25,5,4,Network Devices,Delvis
-Lateral Movement,T1080,Taint Shared Content,DET0471,Detection of Tainted Content Written to Shared Storage,4,5,2,"Linux, macOS, Office Suite",Delvis
+Lateral Movement,T1072,Software Deployment Tools,DET0223,Detection of Adversary Abuse of Software Deployment Tools,25,5,4,Network Devices,Partial
+Lateral Movement,T1080,Taint Shared Content,DET0471,Detection of Tainted Content Written to Shared Storage,4,5,2,"Linux, macOS, Office Suite",Partial
 Lateral Movement,T1091,Replication Through Removable Media,DET0301,Removable Media Execution Chain Detection via File and Process Activity,9,1,1,,Full
 Lateral Movement,T1210,Exploitation of Remote Services,DET0118,Exploitation of Remote Services – multi-platform lateral movement detection,50,4,4,,Full
-Lateral Movement,T1534,Internal Spearphishing,DET0054,Internal Spearphishing via Trusted Accounts,2,5,0,"Windows, Linux, macOS, SaaS, Office Suite",Delvis
-Lateral Movement,T1550,Use Alternate Authentication Material,DET0338,Behavioral Detection Strategy for Use Alternate Authentication Material (T1550),94,7,6,Office Suite,Delvis
-Lateral Movement,T1550.001,Application Access Token,DET0185,Behavioral Detection Strategy for Use Alternate Authentication Material: Application Access Token (T1550.001),60,5,4,Office Suite,Delvis
+Lateral Movement,T1534,Internal Spearphishing,DET0054,Internal Spearphishing via Trusted Accounts,2,5,0,"Windows, Linux, macOS, SaaS, Office Suite",Partial
+Lateral Movement,T1550,Use Alternate Authentication Material,DET0338,Behavioral Detection Strategy for Use Alternate Authentication Material (T1550),94,7,6,Office Suite,Partial
+Lateral Movement,T1550.001,Application Access Token,DET0185,Behavioral Detection Strategy for Use Alternate Authentication Material: Application Access Token (T1550.001),60,5,4,Office Suite,Partial
 Lateral Movement,T1550.002,Pass the Hash,DET0409,Detection Strategy for T1550.002 - Pass the Hash (Windows),15,1,1,,Full
 Lateral Movement,T1550.003,Pass the Ticket,DET0352,Detection Strategy for T1550.003 - Pass the Ticket (Windows),12,1,1,,Full
-Lateral Movement,T1550.004,Web Session Cookie,DET0074,Detect Use of Stolen Web Session Cookies Across Platforms,8,3,2,Office Suite,Delvis
+Lateral Movement,T1550.004,Web Session Cookie,DET0074,Detect Use of Stolen Web Session Cookies Across Platforms,8,3,2,Office Suite,Partial
 Lateral Movement,T1563,Remote Service Session Hijacking,DET0079,Detection of Remote Service Session Hijacking,9,3,3,,Full
 Lateral Movement,T1563.001,SSH Hijacking,DET0256,Detection Strategy for SSH Session Hijacking,8,2,2,,Full
 Lateral Movement,T1563.002,RDP Hijacking,DET0588,Detection of Remote Service Session Hijacking for RDP.,6,1,1,,Full
-Lateral Movement,T1570,Lateral Tool Transfer,DET0183,Detection Strategy for Lateral Tool Transfer across OS platforms,47,4,2,"macOS, ESXi",Delvis
-Collection,T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,59,5,4,ESXi,Delvis
+Lateral Movement,T1570,Lateral Tool Transfer,DET0183,Detection Strategy for Lateral Tool Transfer across OS platforms,47,4,2,"macOS, ESXi",Partial
+Collection,T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,59,5,4,ESXi,Partial
 Collection,T1025,Data from Removable Media,DET0511,Detection of Data Access and Collection from Removable Media,4,3,3,,Full
-Collection,T1039,Data from Network Shared Drive,DET0410,Detection Strategy for Data from Network Shared Drive,14,3,1,"Linux, macOS",Delvis
+Collection,T1039,Data from Network Shared Drive,DET0410,Detection Strategy for Data from Network Shared Drive,14,3,1,"Linux, macOS",Partial
 Collection,T1056,Input Capture,DET0102,Behavioral Detection of Input Capture Across Platforms,8,4,4,,Full
-Collection,T1056.001,Keylogging,DET0089,Behavioral Detection of Keylogging Activity Across Platforms,5,4,2,"macOS, Network Devices",Delvis
+Collection,T1056.001,Keylogging,DET0089,Behavioral Detection of Keylogging Activity Across Platforms,5,4,2,"macOS, Network Devices",Partial
 Collection,T1056.002,GUI Input Capture,DET0521,Behavioral Detection of Spoofed GUI Credential Prompts,9,3,3,,Full
-Collection,T1056.003,Web Portal Capture,DET0480,Detection of Credential Harvesting via Web Portal Modification,0,3,0,"Windows, Linux, macOS",Ingen regel
-Collection,T1056.004,Credential API Hooking,DET0139,Detection of Credential Harvesting via API Hooking,4,3,1,"Linux, macOS",Delvis
-Collection,T1074,Data Staged,DET0014,Detection of Data Staging Prior to Exfiltration,19,5,4,ESXi,Delvis
-Collection,T1074.001,Local Data Staging,DET0261,Detection of Local Data Staging Prior to Exfiltration,30,4,3,ESXi,Delvis
-Collection,T1074.002,Remote Data Staging,DET0071,Detection of Remote Data Staging Prior to Exfiltration,3,5,2,"Linux, macOS, ESXi",Delvis
+Collection,T1056.003,Web Portal Capture,DET0480,Detection of Credential Harvesting via Web Portal Modification,0,3,0,"Windows, Linux, macOS",No rule
+Collection,T1056.004,Credential API Hooking,DET0139,Detection of Credential Harvesting via API Hooking,4,3,1,"Linux, macOS",Partial
+Collection,T1074,Data Staged,DET0014,Detection of Data Staging Prior to Exfiltration,19,5,4,ESXi,Partial
+Collection,T1074.001,Local Data Staging,DET0261,Detection of Local Data Staging Prior to Exfiltration,30,4,3,ESXi,Partial
+Collection,T1074.002,Remote Data Staging,DET0071,Detection of Remote Data Staging Prior to Exfiltration,3,5,2,"Linux, macOS, ESXi",Partial
 Collection,T1113,Screen Capture,DET0346,Detect Screen Capture via Commands and API Calls,21,3,3,,Full
-Collection,T1114,Email Collection,DET0476,Email Collection via Local Email Access and Auto-Forwarding Behavior,21,4,2,"Linux, macOS",Delvis
+Collection,T1114,Email Collection,DET0476,Email Collection via Local Email Access and Auto-Forwarding Behavior,21,4,2,"Linux, macOS",Partial
 Collection,T1114.001,Local Email Collection,DET0047,Detect Local Email Collection via Outlook Data File Access and Command Line Tooling,13,1,1,,Full
 Collection,T1114.002,Remote Email Collection,DET0048,Detect Remote Email Collection via Abnormal Login and Programmatic Access,20,2,2,,Full
-Collection,T1114.003,Email Forwarding Rule,DET0576,Email Forwarding Rule Abuse Detection Across Platforms,15,4,1,"Windows, Linux, macOS",Delvis
+Collection,T1114.003,Email Forwarding Rule,DET0576,Email Forwarding Rule Abuse Detection Across Platforms,15,4,1,"Windows, Linux, macOS",Partial
 Collection,T1115,Clipboard Data,DET0341,Clipboard Data Access with Anomalous Context,19,3,3,,Full
-Collection,T1119,Automated Collection,DET0186,Automated File and API Collection Detection Across Platforms,23,4,3,SaaS,Delvis
-Collection,T1123,Audio Capture,DET0221,"Behavioral Detection Strategy for T1123 Audio Capture Across Windows, Linux, macOS",11,3,2,macOS,Delvis
+Collection,T1119,Automated Collection,DET0186,Automated File and API Collection Detection Across Platforms,23,4,3,SaaS,Partial
+Collection,T1123,Audio Capture,DET0221,"Behavioral Detection Strategy for T1123 Audio Capture Across Windows, Linux, macOS",11,3,2,macOS,Partial
 Collection,T1125,Video Capture,DET0197,"Behavior-chain, platform-aware detection strategy for T1125 Video Capture",6,3,3,,Full
 Collection,T1185,Browser Session Hijacking,DET0507,"Detect browser session hijacking via privilege, handle access, and remote thread into browsers",19,1,1,,Full
 Collection,T1213,Data from Information Repositories,DET0413,Abuse of Information Repositories for Data Collection,50,4,4,,Full
-Collection,T1213.001,Confluence,DET0358,Programmatic and Excessive Access to Confluence Documentation,0,1,0,SaaS,Ingen regel
-Collection,T1213.002,Sharepoint,DET0500,Detecting Abnormal SharePoint Data Mining by Privileged or Rare Users,4,1,0,Windows,Delvis
+Collection,T1213.001,Confluence,DET0358,Programmatic and Excessive Access to Confluence Documentation,0,1,0,SaaS,No rule
+Collection,T1213.002,Sharepoint,DET0500,Detecting Abnormal SharePoint Data Mining by Privileged or Rare Users,4,1,0,Windows,Partial
 Collection,T1213.003,Code Repositories,DET0263,Detecting Bulk or Anomalous Access to Private Code Repositories via SaaS Platforms,17,1,1,,Full
-Collection,T1213.004,Customer Relationship Management Software,DET0550,Detecting Suspicious Access to CRM Data in SaaS Environments,0,1,0,SaaS,Ingen regel
-Collection,T1213.005,Messaging Applications,DET0567,Detecting Unauthorized Collection from Messaging Applications in SaaS and Office Environments,0,2,0,"SaaS, Office Suite",Ingen regel
-Collection,T1213.006,Databases,DET0242,Suspicious Database Access and Dump Activity Across Environments (T1213.006),2,5,1,"Windows, Linux, macOS, SaaS",Delvis
+Collection,T1213.004,Customer Relationship Management Software,DET0550,Detecting Suspicious Access to CRM Data in SaaS Environments,0,1,0,SaaS,No rule
+Collection,T1213.005,Messaging Applications,DET0567,Detecting Unauthorized Collection from Messaging Applications in SaaS and Office Environments,0,2,0,"SaaS, Office Suite",No rule
+Collection,T1213.006,Databases,DET0242,Suspicious Database Access and Dump Activity Across Environments (T1213.006),2,5,1,"Windows, Linux, macOS, SaaS",Partial
 Collection,T1530,Data from Cloud Storage,DET0484,Multi-Platform Cloud Storage Exfiltration Behavior Chain,79,3,3,,Full
 Collection,T1557,Adversary-in-the-Middle,DET0296,Detect Adversary-in-the-Middle via Network and Configuration Anomalies,37,4,4,,Full
 Collection,T1557.001,Name Resolution Poisoning and SMB Relay,DET0462,Detect LLMNR/NBT-NS Poisoning and SMB Relay on Windows,24,1,1,,Full
 Collection,T1557.002,ARP Cache Poisoning,DET0387,"Detect ARP Cache Poisoning Across Linux, Windows, and macOS",3,3,3,,Full
 Collection,T1557.003,DHCP Spoofing,DET0468,"Detect DHCP Spoofing Across Linux, Windows, and macOS",2,3,3,,Full
-Collection,T1557.004,Evil Twin,DET0379,Detect Evil Twin Wi-Fi Access Points on Network Devices,0,1,0,Network Devices,Ingen regel
+Collection,T1557.004,Evil Twin,DET0379,Detect Evil Twin Wi-Fi Access Points on Network Devices,0,1,0,Network Devices,No rule
 Collection,T1560,Archive Collected Data,DET0526,Detect Archiving and Encryption of Collected Data (T1560),17,3,3,,Full
 Collection,T1560.001,Archive via Utility,DET0298,Detect Archiving via Utility (T1560.001),26,3,3,,Full
 Collection,T1560.002,Archive via Library,DET0268,Detect Archiving via Library (T1560.002),1,3,3,,Full
-Collection,T1560.003,Archive via Custom Method,DET0438,Detect Archiving via Custom Method (T1560.003),0,3,0,"Windows, Linux, macOS",Ingen regel
+Collection,T1560.003,Archive via Custom Method,DET0438,Detect Archiving via Custom Method (T1560.003),0,3,0,"Windows, Linux, macOS",No rule
 Collection,T1602,Data from Configuration Repository,DET0592,Detection Strategy for Data from Configuration Repository on Network Devices,1,1,1,,Full
-Collection,T1602.001,SNMP (MIB Dump),DET0453,Detection Strategy for SNMP (MIB Dump) on Network Devices,0,1,0,Network Devices,Ingen regel
+Collection,T1602.001,SNMP (MIB Dump),DET0453,Detection Strategy for SNMP (MIB Dump) on Network Devices,0,1,0,Network Devices,No rule
 Collection,T1602.002,Network Device Configuration Dump,DET0233,Detection Strategy for Network Device Configuration Dump via Config Repositories,1,1,1,,Full
 Command and Control,T1001,Data Obfuscation,DET0053,Detect Obfuscated C2 via Network Traffic Analysis,3,3,3,,Full
-Command and Control,T1001.001,Junk Data,DET0011,Detecting Junk Data in C2 Channels via Behavioral Analysis,0,4,0,"Windows, Linux, macOS, ESXi",Ingen regel
-Command and Control,T1001.002,Steganography,DET0235,Detecting Steganographic Command and Control via File + Network Correlation,0,4,0,"Windows, Linux, macOS, ESXi",Ingen regel
-Command and Control,T1001.003,Protocol or Service Impersonation,DET0470,"Detecting Protocol or Service Impersonation via Anomalous TLS, HTTP Header, and Port Mismatch Correlation",2,4,1,"Linux, macOS, ESXi",Delvis
-Command and Control,T1008,Fallback Channels,DET0499,Behavioral Detection of Fallback or Alternate C2 Channels,5,4,3,ESXi,Delvis
+Command and Control,T1001.001,Junk Data,DET0011,Detecting Junk Data in C2 Channels via Behavioral Analysis,0,4,0,"Windows, Linux, macOS, ESXi",No rule
+Command and Control,T1001.002,Steganography,DET0235,Detecting Steganographic Command and Control via File + Network Correlation,0,4,0,"Windows, Linux, macOS, ESXi",No rule
+Command and Control,T1001.003,Protocol or Service Impersonation,DET0470,"Detecting Protocol or Service Impersonation via Anomalous TLS, HTTP Header, and Port Mismatch Correlation",2,4,1,"Linux, macOS, ESXi",Partial
+Command and Control,T1008,Fallback Channels,DET0499,Behavioral Detection of Fallback or Alternate C2 Channels,5,4,3,ESXi,Partial
 Command and Control,T1071,Application Layer Protocol,DET0444,Detection of Command and Control Over Application Layer Protocols,129,4,4,,Full
 Command and Control,T1071.001,Web Protocols,DET0027,"Detection of Web Protocol-Based C2 Over HTTP, HTTPS, or WebSockets",95,5,5,,Full
 Command and Control,T1071.002,File Transfer Protocols,DET0416,"Detection of File Transfer Protocol-Based C2 (FTP, FTPS, SMB, TFTP)",10,5,5,,Full
@@ -794,89 +794,89 @@ Command and Control,T1071.003,Mail Protocols,DET0135,"Detection of Mail Protocol
 Command and Control,T1071.004,DNS,DET0400,Behavioral Detection of DNS Tunneling and Application Layer Abuse,38,5,5,,Full
 Command and Control,T1071.005,Publish/Subscribe Protocols,DET0002,Behavioral Detection of Publish/Subscribe Protocol Misuse for C2,2,4,4,,Full
 Command and Control,T1090,Proxy,DET0445,Detection of Proxy Infrastructure Setup and Traffic Bridging,58,5,5,,Full
-Command and Control,T1090.001,Internal Proxy,DET0075,Internal Proxy Behavior via Lateral Host-to-Host C2 Relay,11,5,3,"ESXi, Network Devices",Delvis
+Command and Control,T1090.001,Internal Proxy,DET0075,Internal Proxy Behavior via Lateral Host-to-Host C2 Relay,11,5,3,"ESXi, Network Devices",Partial
 Command and Control,T1090.002,External Proxy,DET0325,External Proxy Behavior via Outbound Relay to Intermediate Infrastructure,12,5,5,,Full
 Command and Control,T1090.003,Multi-hop Proxy,DET0359,"Multi-hop Proxy Behavior via Relay Node Chaining, Onion Routing, and Network Tunneling",9,5,5,,Full
-Command and Control,T1090.004,Domain Fronting,DET0196,Domain Fronting Behavior via Mismatched TLS SNI and HTTP Host Headers,0,4,0,"Windows, Linux, macOS, ESXi",Ingen regel
-Command and Control,T1092,Communication Through Removable Media,DET0090,Cross-host C2 via Removable Media Relay,0,3,0,"Windows, Linux, macOS",Ingen regel
+Command and Control,T1090.004,Domain Fronting,DET0196,Domain Fronting Behavior via Mismatched TLS SNI and HTTP Host Headers,0,4,0,"Windows, Linux, macOS, ESXi",No rule
+Command and Control,T1092,Communication Through Removable Media,DET0090,Cross-host C2 via Removable Media Relay,0,3,0,"Windows, Linux, macOS",No rule
 Command and Control,T1095,Non-Application Layer Protocol,DET0457,Detection of Non-Application Layer Protocols for C2,42,5,5,,Full
 Command and Control,T1102,Web Service,DET0425,Suspicious Use of Web Services for C2,38,4,4,,Full
 Command and Control,T1102.001,Dead Drop Resolver,DET0058,Detection Strategy for Web Service: Dead Drop Resolver,9,4,4,,Full
 Command and Control,T1102.002,Bidirectional Communication,DET0035,Detect Bidirectional Web Service C2 Channels via Process & Network Correlation,16,3,3,,Full
 Command and Control,T1102.003,One-Way Communication,DET0581,Detect One-Way Web Service Command Channels,4,4,4,,Full
-Command and Control,T1104,Multi-Stage Channels,DET0228,Detect Multi-Stage Command and Control Channels,0,4,0,"Windows, Linux, macOS, ESXi",Ingen regel
+Command and Control,T1104,Multi-Stage Channels,DET0228,Detect Multi-Stage Command and Control Channels,0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Command and Control,T1105,Ingress Tool Transfer,DET0060,Detect Ingress Tool Transfers via Behavioral Chain,295,5,5,,Full
-Command and Control,T1132,Data Encoding,DET0108,Detection Strategy for Data Encoding in C2 Channels,10,4,2,"macOS, ESXi",Delvis
+Command and Control,T1132,Data Encoding,DET0108,Detection Strategy for Data Encoding in C2 Channels,10,4,2,"macOS, ESXi",Partial
 Command and Control,T1132.001,Standard Encoding,DET0124,"Behavior-chain detection for T1132.001 Data Encoding: Standard Encoding (Base64/Hex/MIME) across Windows, Linux, macOS, ESXi",6,4,4,,Full
-Command and Control,T1132.002,Non-Standard Encoding,DET0326,"Behavior-chain detection for T1132.002 Data Encoding: Non-Standard Encoding across Windows, Linux, macOS, ESXi",0,4,0,"Windows, Linux, macOS, ESXi",Ingen regel
-Command and Control,T1205,Traffic Signaling,DET0524,Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205,2,4,1,"Windows, macOS, Network Devices",Delvis
-Command and Control,T1205.001,Port Knocking,DET0302,Port-knock → rule/daemon change → first successful connect (T1205.001),2,4,1,"Windows, macOS, Network Devices",Delvis
-Command and Control,T1205.002,Socket Filters,DET0162,Socket-filter trigger → on-host raw-socket activity → reverse connection (T1205.002),0,3,0,"Windows, Linux, macOS",Ingen regel
+Command and Control,T1132.002,Non-Standard Encoding,DET0326,"Behavior-chain detection for T1132.002 Data Encoding: Non-Standard Encoding across Windows, Linux, macOS, ESXi",0,4,0,"Windows, Linux, macOS, ESXi",No rule
+Command and Control,T1205,Traffic Signaling,DET0524,Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205,2,4,1,"Windows, macOS, Network Devices",Partial
+Command and Control,T1205.001,Port Knocking,DET0302,Port-knock → rule/daemon change → first successful connect (T1205.001),2,4,1,"Windows, macOS, Network Devices",Partial
+Command and Control,T1205.002,Socket Filters,DET0162,Socket-filter trigger → on-host raw-socket activity → reverse connection (T1205.002),0,3,0,"Windows, Linux, macOS",No rule
 Command and Control,T1219,Remote Access Tools,DET0496,Behavior-Chain Detection for Remote Access Tools (Tool-Agnostic),76,3,3,,Full
-Command and Control,T1219.001,IDE Tunneling,DET0133,"IDE Tunneling Detection via Process, File, and Network Behaviors",0,3,0,"Windows, Linux, macOS",Ingen regel
+Command and Control,T1219.001,IDE Tunneling,DET0133,"IDE Tunneling Detection via Process, File, and Network Behaviors",0,3,0,"Windows, Linux, macOS",No rule
 Command and Control,T1219.002,Remote Desktop Software,DET0259,Remote Desktop Software Execution and Beaconing Detection,56,3,3,,Full
-Command and Control,T1219.003,Remote Access Hardware,DET0159,"Detect Remote Access via USB Hardware (TinyPilot, PiKVM)",0,3,0,"Windows, Linux, macOS",Ingen regel
+Command and Control,T1219.003,Remote Access Hardware,DET0159,"Detect Remote Access via USB Hardware (TinyPilot, PiKVM)",0,3,0,"Windows, Linux, macOS",No rule
 Command and Control,T1568,Dynamic Resolution,DET0039,Detection Strategy for Dynamic Resolution across OS Platforms,13,4,4,,Full
-Command and Control,T1568.001,Fast Flux DNS,DET0485,Detection Strategy for Dynamic Resolution using Fast Flux DNS,0,4,0,"Windows, Linux, macOS, ESXi",Ingen regel
+Command and Control,T1568.001,Fast Flux DNS,DET0485,Detection Strategy for Dynamic Resolution using Fast Flux DNS,0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Command and Control,T1568.002,Domain Generation Algorithms,DET0419,Detection Strategy for Dynamic Resolution using Domain Generation Algorithms.,12,4,4,,Full
-Command and Control,T1568.003,DNS Calculation,DET0262,Detection Strategy for Dynamic Resolution through DNS Calculation,0,4,0,"Windows, Linux, macOS, ESXi",Ingen regel
+Command and Control,T1568.003,DNS Calculation,DET0262,Detection Strategy for Dynamic Resolution through DNS Calculation,0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Command and Control,T1571,Non-Standard Port,DET0227,Detection Strategy for Non-Standard Ports,20,4,4,,Full
 Command and Control,T1572,Protocol Tunneling,DET0538,Detection Strategy for Protocol Tunneling accross OS platforms.,94,4,4,,Full
 Command and Control,T1573,Encrypted Channel,DET0273,Detection Strategy for Encrypted Channel across OS Platforms,13,5,5,,Full
-Command and Control,T1573.001,Symmetric Cryptography,DET0143,Detection Strategy for Encrypted Channel via Symmetric Cryptography across OS Platforms,1,5,2,"Windows, ESXi, Network Devices",Delvis
+Command and Control,T1573.001,Symmetric Cryptography,DET0143,Detection Strategy for Encrypted Channel via Symmetric Cryptography across OS Platforms,1,5,2,"Windows, ESXi, Network Devices",Partial
 Command and Control,T1573.002,Asymmetric Cryptography,DET0543,Detection Strategy for Encrypted Channel via Asymmetric Cryptography across OS Platforms,10,5,5,,Full
-Command and Control,T1659,Content Injection,DET0349,Detection Strategy for Content Injection,0,3,0,"Windows, Linux, macOS",Ingen regel
-Command and Control,T1665,Hide Infrastructure,DET0411,Detection Strategy for Hide Infrastructure,0,5,0,"Windows, Linux, macOS, ESXi, Network Devices",Ingen regel
+Command and Control,T1659,Content Injection,DET0349,Detection Strategy for Content Injection,0,3,0,"Windows, Linux, macOS",No rule
+Command and Control,T1665,Hide Infrastructure,DET0411,Detection Strategy for Hide Infrastructure,0,5,0,"Windows, Linux, macOS, ESXi, Network Devices",No rule
 Exfiltration,T1011,Exfiltration Over Other Network Medium,DET0077,Detection of Exfiltration Over Alternate Network Interfaces,2,3,3,,Full
-Exfiltration,T1011.001,Exfiltration Over Bluetooth,DET0554,Detection of Bluetooth-Based Data Exfiltration,1,3,0,"Windows, Linux, macOS",Delvis
+Exfiltration,T1011.001,Exfiltration Over Bluetooth,DET0554,Detection of Bluetooth-Based Data Exfiltration,1,3,0,"Windows, Linux, macOS",Partial
 Exfiltration,T1020,Automated Exfiltration,DET0397,Automated Exfiltration Detection Strategy,31,3,3,,Full
 Exfiltration,T1020.001,Traffic Duplication,DET0403,Detection Strategy for Traffic Duplication via Mirroring in IaaS and Network Devices,1,2,2,,Full
-Exfiltration,T1029,Scheduled Transfer,DET0399,Detection Strategy for Scheduled Transfer and Recurrent Exfiltration Patterns,1,3,1,"Linux, macOS",Delvis
+Exfiltration,T1029,Scheduled Transfer,DET0399,Detection Strategy for Scheduled Transfer and Recurrent Exfiltration Patterns,1,3,1,"Linux, macOS",Partial
 Exfiltration,T1030,Data Transfer Size Limits,DET0213,Detection Strategy for Data Transfer Size Limits and Chunked Exfiltration,18,3,3,,Full
 Exfiltration,T1041,Exfiltration Over C2 Channel,DET0348,Detection Strategy for Exfiltration Over C2 Channel,40,4,4,,Full
 Exfiltration,T1048,Exfiltration Over Alternative Protocol,DET0131,Behavioral Detection Strategy for Exfiltration Over Alternative Protocol,59,5,5,,Full
-Exfiltration,T1048.001,Exfiltration Over Symmetric Encrypted Non-C2 Protocol,DET0503,Behavioral Detection Strategy for Exfiltration Over Symmetric Encrypted Non-C2 Protocol,5,4,3,ESXi,Delvis
-Exfiltration,T1048.002,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,DET0512,Detection of Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,0,4,0,"Windows, Linux, macOS, ESXi",Ingen regel
+Exfiltration,T1048.001,Exfiltration Over Symmetric Encrypted Non-C2 Protocol,DET0503,Behavioral Detection Strategy for Exfiltration Over Symmetric Encrypted Non-C2 Protocol,5,4,3,ESXi,Partial
+Exfiltration,T1048.002,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,DET0512,Detection of Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Exfiltration,T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,DET0149,Detection of Exfiltration Over Unencrypted Non-C2 Protocol,42,5,5,,Full
-Exfiltration,T1052,Exfiltration Over Physical Medium,DET0123,Detection of Data Exfiltration via Removable Media,4,3,2,Linux,Delvis
-Exfiltration,T1052.001,Exfiltration over USB,DET0220,Detection of USB-Based Data Exfiltration,4,3,2,Linux,Delvis
+Exfiltration,T1052,Exfiltration Over Physical Medium,DET0123,Detection of Data Exfiltration via Removable Media,4,3,2,Linux,Partial
+Exfiltration,T1052.001,Exfiltration over USB,DET0220,Detection of USB-Based Data Exfiltration,4,3,2,Linux,Partial
 Exfiltration,T1537,Transfer Data to Cloud Account,DET0573,Cross-Platform Detection of Data Transfer to Cloud Account,45,3,3,,Full
 Exfiltration,T1567,Exfiltration Over Web Service,DET0548,Detection Strategy for Exfiltration Over Web Service,98,5,5,,Full
-Exfiltration,T1567.001,Exfiltration to Code Repository,DET0318,Detection Strategy for Exfiltration to Code Repository,12,4,2,"macOS, ESXi",Delvis
+Exfiltration,T1567.001,Exfiltration to Code Repository,DET0318,Detection Strategy for Exfiltration to Code Repository,12,4,2,"macOS, ESXi",Partial
 Exfiltration,T1567.002,Exfiltration to Cloud Storage,DET0570,Detection Strategy for Exfiltration to Cloud Storage,46,4,4,,Full
-Exfiltration,T1567.003,Exfiltration to Text Storage Sites,DET0284,Detection Strategy for Exfiltration to Text Storage Sites,3,4,3,ESXi,Delvis
-Exfiltration,T1567.004,Exfiltration Over Webhook,DET0153,Detection Strategy for Exfiltration Over Webhook,2,5,2,"Windows, Linux, ESXi",Delvis
-Exfiltration,T1700,AI-Enabled Exfiltration,DET0927,Detect AI-Enabled Exfiltration,0,3,0,"Windows, Linux, SaaS",Ingen regel
-Impact,T1485,Data Destruction,DET0146,Detection of Data Destruction Across Platforms via Mass Overwrite and Deletion Patterns,142,6,3,"macOS, ESXi, Containers",Delvis
+Exfiltration,T1567.003,Exfiltration to Text Storage Sites,DET0284,Detection Strategy for Exfiltration to Text Storage Sites,3,4,3,ESXi,Partial
+Exfiltration,T1567.004,Exfiltration Over Webhook,DET0153,Detection Strategy for Exfiltration Over Webhook,2,5,2,"Windows, Linux, ESXi",Partial
+Exfiltration,T1700,AI-Enabled Exfiltration,DET0927,Detect AI-Enabled Exfiltration,0,3,0,"Windows, Linux, SaaS",No rule
+Impact,T1485,Data Destruction,DET0146,Detection of Data Destruction Across Platforms via Mass Overwrite and Deletion Patterns,142,6,3,"macOS, ESXi, Containers",Partial
 Impact,T1485.001,Lifecycle-Triggered Deletion,DET0041,Detection of Lifecycle Policy Modifications for Triggered Deletion in IaaS Cloud Storage,5,1,1,,Full
-Impact,T1486,Data Encrypted for Impact,DET0215,Detection of Multi-Platform File Encryption for Impact,53,5,4,ESXi,Delvis
-Impact,T1489,Service Stop,DET0021,Behavioral Detection for Service Stop across Platforms,71,4,3,ESXi,Delvis
-Impact,T1490,Inhibit System Recovery,DET0329,Behavioral Detection for T1490 - Inhibit System Recovery,80,5,4,ESXi,Delvis
-Impact,T1491,Defacement,DET0238,Defacement via File and Web Content Modification Across Platforms,3,5,4,ESXi,Delvis
-Impact,T1491.001,Internal Defacement,DET0082,Internal Website and System Content Defacement via UI or Messaging Modifications,4,4,1,"Linux, macOS, ESXi",Delvis
-Impact,T1491.002,External Defacement,DET0590,Behavioral Detection of External Website Defacement across Platforms,1,4,1,"Windows, Linux, macOS",Delvis
-Impact,T1495,Firmware Corruption,DET0167,Firmware Modification via Flash Tool or Corrupted Firmware Upload,1,4,1,"Windows, Linux, macOS",Delvis
+Impact,T1486,Data Encrypted for Impact,DET0215,Detection of Multi-Platform File Encryption for Impact,53,5,4,ESXi,Partial
+Impact,T1489,Service Stop,DET0021,Behavioral Detection for Service Stop across Platforms,71,4,3,ESXi,Partial
+Impact,T1490,Inhibit System Recovery,DET0329,Behavioral Detection for T1490 - Inhibit System Recovery,80,5,4,ESXi,Partial
+Impact,T1491,Defacement,DET0238,Defacement via File and Web Content Modification Across Platforms,3,5,4,ESXi,Partial
+Impact,T1491.001,Internal Defacement,DET0082,Internal Website and System Content Defacement via UI or Messaging Modifications,4,4,1,"Linux, macOS, ESXi",Partial
+Impact,T1491.002,External Defacement,DET0590,Behavioral Detection of External Website Defacement across Platforms,1,4,1,"Windows, Linux, macOS",Partial
+Impact,T1495,Firmware Corruption,DET0167,Firmware Modification via Flash Tool or Corrupted Firmware Upload,1,4,1,"Windows, Linux, macOS",Partial
 Impact,T1496,Resource Hijacking,DET0267,Resource Hijacking Detection Strategy,38,6,6,,Full
-Impact,T1496.001,Compute Hijacking,DET0540,Multi-Platform Behavioral Detection for Compute Hijacking,2,5,1,"Windows, macOS, Containers, IaaS",Delvis
-Impact,T1496.002,Bandwidth Hijacking,DET0028,"Detect Excessive or Unauthorized Bandwidth Usage for Botnet, Proxyjacking, or Scanning Purposes",0,5,0,"Windows, Linux, macOS, Containers, IaaS",Ingen regel
-Impact,T1496.003,SMS Pumping,DET0156,Detection Strategy for Resource Hijacking: SMS Pumping via SaaS Application Logs,0,1,0,SaaS,Ingen regel
-Impact,T1496.004,Cloud Service Hijacking,DET0147,Detection Strategy for Cloud Service Hijacking via SaaS Abuse,5,1,0,SaaS,Delvis
+Impact,T1496.001,Compute Hijacking,DET0540,Multi-Platform Behavioral Detection for Compute Hijacking,2,5,1,"Windows, macOS, Containers, IaaS",Partial
+Impact,T1496.002,Bandwidth Hijacking,DET0028,"Detect Excessive or Unauthorized Bandwidth Usage for Botnet, Proxyjacking, or Scanning Purposes",0,5,0,"Windows, Linux, macOS, Containers, IaaS",No rule
+Impact,T1496.003,SMS Pumping,DET0156,Detection Strategy for Resource Hijacking: SMS Pumping via SaaS Application Logs,0,1,0,SaaS,No rule
+Impact,T1496.004,Cloud Service Hijacking,DET0147,Detection Strategy for Cloud Service Hijacking via SaaS Abuse,5,1,0,SaaS,Partial
 Impact,T1498,Network Denial of Service,DET0518,Behavioral Detection of T1498 – Network Denial of Service Across Platforms,16,2,2,,Full
 Impact,T1498.001,Direct Network Flood,DET0343,"Direct Network Flood Detection across IaaS, Linux, Windows, and macOS",1,4,4,,Full
 Impact,T1498.002,Reflection Amplification,DET0408,Detection Strategy for Reflection Amplification DoS (T1498.002),1,4,4,,Full
-Impact,T1499,Endpoint Denial of Service,DET0208,Endpoint Resource Saturation and Crash Pattern Detection Across Platforms,18,5,3,"macOS, Containers",Delvis
-Impact,T1499.001,OS Exhaustion Flood,DET0356,Endpoint DoS via OS Exhaustion Flood Detection Strategy,1,3,1,"Linux, macOS",Delvis
+Impact,T1499,Endpoint Denial of Service,DET0208,Endpoint Resource Saturation and Crash Pattern Detection Across Platforms,18,5,3,"macOS, Containers",Partial
+Impact,T1499.001,OS Exhaustion Flood,DET0356,Endpoint DoS via OS Exhaustion Flood Detection Strategy,1,3,1,"Linux, macOS",Partial
 Impact,T1499.002,Service Exhaustion Flood,DET0173,Detection Strategy for Endpoint DoS via Service Exhaustion Flood,2,4,4,,Full
-Impact,T1499.003,Application Exhaustion Flood,DET0415,Application Exhaustion Flood Detection Across Platforms,2,4,0,"Windows, Linux, macOS, IaaS",Delvis
+Impact,T1499.003,Application Exhaustion Flood,DET0415,Application Exhaustion Flood Detection Across Platforms,2,4,0,"Windows, Linux, macOS, IaaS",Partial
 Impact,T1499.004,Application or System Exploitation,DET0304,Detection Strategy for Endpoint DoS via Application or System Exploitation,7,4,4,,Full
-Impact,T1529,System Shutdown/Reboot,DET0559,Multi-Platform Shutdown or Reboot Detection via Execution and Host Status Events,23,5,4,ESXi,Delvis
-Impact,T1531,Account Access Removal,DET0120,Account Access Removal via Multi-Platform Audit Correlation,56,6,4,"ESXi, Office Suite",Delvis
-Impact,T1561,Disk Wipe,DET0137,Detection Strategy for Disk Wipe via Direct Disk Access and Destructive Commands,0,4,0,"Windows, Linux, macOS, Network Devices",Ingen regel
-Impact,T1561.001,Disk Content Wipe,DET0316,Detection Strategy for Disk Content Wipe via Direct Access and Overwrite,2,4,1,"Windows, Linux, macOS",Delvis
-Impact,T1561.002,Disk Structure Wipe,DET0297,Detection Strategy for Disk Structure Wipe via Boot/Partition Overwrite,3,4,3,Windows,Delvis
-Impact,T1565,Data Manipulation,DET0059,Detection Strategy for Data Manipulation,23,3,2,macOS,Delvis
-Impact,T1565.001,Stored Data Manipulation,DET0193,Detection Strategy for Stored Data Manipulation across OS Platforms.,24,3,2,macOS,Delvis
-Impact,T1565.002,Transmitted Data Manipulation,DET0254,Detection Strategy of Transmitted Data Manipulation,3,3,1,"Linux, macOS",Delvis
-Impact,T1565.003,Runtime Data Manipulation,DET0391,Detection Strategy for Runtime Data Manipulation.,0,3,0,"Windows, Linux, macOS",Ingen regel
-Impact,T1657,Financial Theft,DET0495,Detection Strategy for Financial Theft,1,5,0,"Windows, Linux, macOS, SaaS, Office Suite",Delvis
-Impact,T1667,Email Bombing,DET0355,Detection Strategy for Email Bombing,0,4,0,"Windows, Linux, macOS, Office Suite",Ingen regel
+Impact,T1529,System Shutdown/Reboot,DET0559,Multi-Platform Shutdown or Reboot Detection via Execution and Host Status Events,23,5,4,ESXi,Partial
+Impact,T1531,Account Access Removal,DET0120,Account Access Removal via Multi-Platform Audit Correlation,56,6,4,"ESXi, Office Suite",Partial
+Impact,T1561,Disk Wipe,DET0137,Detection Strategy for Disk Wipe via Direct Disk Access and Destructive Commands,0,4,0,"Windows, Linux, macOS, Network Devices",No rule
+Impact,T1561.001,Disk Content Wipe,DET0316,Detection Strategy for Disk Content Wipe via Direct Access and Overwrite,2,4,1,"Windows, Linux, macOS",Partial
+Impact,T1561.002,Disk Structure Wipe,DET0297,Detection Strategy for Disk Structure Wipe via Boot/Partition Overwrite,3,4,3,Windows,Partial
+Impact,T1565,Data Manipulation,DET0059,Detection Strategy for Data Manipulation,23,3,2,macOS,Partial
+Impact,T1565.001,Stored Data Manipulation,DET0193,Detection Strategy for Stored Data Manipulation across OS Platforms.,24,3,2,macOS,Partial
+Impact,T1565.002,Transmitted Data Manipulation,DET0254,Detection Strategy of Transmitted Data Manipulation,3,3,1,"Linux, macOS",Partial
+Impact,T1565.003,Runtime Data Manipulation,DET0391,Detection Strategy for Runtime Data Manipulation.,0,3,0,"Windows, Linux, macOS",No rule
+Impact,T1657,Financial Theft,DET0495,Detection Strategy for Financial Theft,1,5,0,"Windows, Linux, macOS, SaaS, Office Suite",Partial
+Impact,T1667,Email Bombing,DET0355,Detection Strategy for Email Bombing,0,4,0,"Windows, Linux, macOS, Office Suite",No rule

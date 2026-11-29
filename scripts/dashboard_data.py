@@ -8,7 +8,7 @@ writes five files to dashboard/ (or --out-dir):
   platforms.csv     one row per tactic x platform: analytics with a rule, of all analytics
   sources.csv       one row per tactic x source: number of rules
   strategies.csv    one row per tactic x detection strategy: rules, analytics with a rule,
-                    platforms without a rule, status (Full / Delvis / Ingen regel)
+                    platforms without a rule, status (Full / Partial / No rule)
   unique_rules.csv  one row per source: unique rule ids over all tactics
 
 Tactics are taken in ATT&CK kill-chain order from data/attack_enterprise.json; a tactic
@@ -30,7 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RULES_CSV = "MITRE ATT&CK Detection Rules - {}.csv"
 
-STATUS_FULL, STATUS_PARTIAL, STATUS_NONE = "Full", "Delvis", "Ingen regel"
+STATUS_FULL, STATUS_PARTIAL, STATUS_NONE = "Full", "Partial", "No rule"
 
 
 def read_csv(path: Path) -> list[dict]:
