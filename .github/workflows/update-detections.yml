@@ -1,0 +1,68 @@
+name: Update detection rules CSV
+
+on:
+  schedule:
+    # Monday and Thursday 06:00 Swedish time. Cron runs in UTC, so both 04:00
+    # (summer, CEST) and 05:00 (winter, CET) are scheduled and the job below
+    # only continues in the run where it is 06 in Europe/Stockholm.
+    - cron: "0 4,5 * * 1,4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  CSV: "MITRE ATT&CK Detection Rules - Command and Control.csv"
+
+concurrency:
+  group: update-detections
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check Swedish local time
+        id: gate
+        run: |
+          hour=$(TZ=Europe/Stockholm date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$hour" != "06" ]; then
+            echo "Local time in Stockholm is ${hour}:xx, skipping this scheduled run."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Refresh CSV from source repositories
+        if: steps.gate.outputs.run == 'true'
+        run: python scripts/update_detections.py --summary "$RUNNER_TEMP/summary.md"
+
+      - name: Job summary
+        if: always() && steps.gate.outputs.run == 'true'
+        run: cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Commit changes
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          if git diff --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "$CSV"
+          git commit -m "Update detection rules CSV ($(date -u +%Y-%m-%d))" -m "$(head -n 7 "$RUNNER_TEMP/summary.md")"
+          git push
