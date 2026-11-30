@@ -10,6 +10,9 @@ writes five files to dashboard/ (or --out-dir):
   strategies.csv    one row per tactic x detection strategy: rules, analytics with a rule,
                     platforms without a rule, status (Full / Partial / No rule)
   unique_rules.csv  one row per source: unique rule ids over all tactics
+  priority.csv      one row per prioritized technique (data/priority_techniques.csv):
+                    rules, rules per source, analytics with a rule, platforms without a
+                    rule, rules ingested in the last 7 days, deployed rules, status
 
 and, from data/siem_support.csv (which rule sources each SIEM can run, natively or by
 converting Sigma rules with a pySigma backend):
@@ -34,10 +37,12 @@ import csv
 import json
 import re
 import sys
+from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from attack_mapping import PLATFORM_ORDER, Mapper, rule_key, strategy_coverage  # noqa: E402
+from priority import covers, load_priority, rule_techs  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 RULES_CSV = "MITRE ATT&CK Detection Rules - {}.csv"
@@ -106,6 +111,55 @@ def strategy_rows(cov: list[dict], tactic: str) -> list[dict]:
     return out
 
 
+def priority_rows(prio: list[dict], techniques: dict, tactic_names: dict, rules: dict, cov: list[dict],
+                  deployed: list[dict], today: date) -> list[dict]:
+    """One row per prioritized technique, over the rules and coverage views of all tactics.
+
+    rules: {rule key: row} over all tactics; cov: all coverage CSV rows.
+    """
+    from deployed_coverage import matches  # local import: only needed here
+
+    since = (today - timedelta(days=7)).isoformat()
+    out = []
+    for p in prio:
+        t = p["technique_id"]
+        hits = [r for r in rules.values() if covers(t, rule_techs(r))]
+        by_source = collections.Counter(r["Source"] for r in hits)
+        analytics: dict[str, dict] = {}
+        for r in cov:
+            tid = r["Technique ID"]
+            if r["Analytic ID"] and (tid == t or tid.startswith(t + ".")):
+                a = analytics.setdefault(r["Analytic ID"], dict(tid=tid, platform=r["Platform"], covered=False))
+                a["covered"] |= r["Status"] == "Covered"
+        missing = [a["platform"] if a["tid"] == t else f"{a['platform']} ({a['tid']})"
+                   for a in analytics.values() if not a["covered"]]
+        covered = sum(1 for a in analytics.values() if a["covered"])
+        focus = [f"{s}: {sum(1 for r in hits if covers(s, rule_techs(r)))}" for s in p["focus"]]
+        no_rule_focus = [s for s in p["focus"] if not any(covers(s, rule_techs(r)) for r in hits)]
+        if not hits:
+            status = STATUS_NONE
+        elif covered == len(analytics) and not no_rule_focus:
+            status = STATUS_FULL
+        else:
+            status = STATUS_PARTIAL
+        info = techniques.get(t, {})
+        out.append(dict(
+            rank=p["rank"], technique_id=t, technique=info.get("name") or p.get("technique", ""),
+            tactics=", ".join(tactic_names.get(x, x) for x in info.get("tactics", [])),
+            rules=len(hits), rules_by_source="; ".join(f"{s}: {n}" for s, n in sorted(by_source.items())),
+            focus_rules="; ".join(focus), analytics=len(analytics), analytics_covered=covered,
+            platforms_missing=", ".join(missing),
+            rules_ingested_7d=sum(1 for r in hits if (r.get("Ingested At") or "")[:10] >= since),
+            deployed_rules=sum(1 for r in hits if any(matches(e, r) for e in deployed)) if deployed else "",
+            status=status, sources=p.get("sources", ""), note=p.get("note", "")))
+    return out
+
+
+PRIORITY_FIELDS = ["rank", "technique_id", "technique", "tactics", "rules", "rules_by_source", "focus_rules",
+                   "analytics", "analytics_covered", "platforms_missing", "rules_ingested_7d", "deployed_rules",
+                   "status", "sources", "note"]
+
+
 def siem_key(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
 
@@ -137,9 +191,14 @@ def main() -> int:
     ap.add_argument("--attack-json", type=Path, default=ROOT / "data" / "attack_enterprise.json")
     ap.add_argument("--out-dir", type=Path, default=ROOT / "dashboard")
     ap.add_argument("--siems", type=Path, default=ROOT / "data" / "siem_support.csv")
+    ap.add_argument("--priority", type=Path, default=ROOT / "data" / "priority_techniques.csv")
+    ap.add_argument("--deployed", type=Path, default=ROOT / "deployed" / "deployed_rules.csv")
     args = ap.parse_args()
 
-    tactics_meta = json.loads(args.attack_json.read_text(encoding="utf-8"))["tactics"]
+    attack = json.loads(args.attack_json.read_text(encoding="utf-8"))
+    tactics_meta = attack["tactics"]
+    all_rules: dict[tuple[str, str], dict] = {}
+    all_cov: list[dict] = []
     tactics, platforms, sources, strategies = [], [], [], []
     unique: dict[str, str] = {}
     siems = load_siems(args.siems) if args.siems.exists() else []
@@ -156,8 +215,12 @@ def main() -> int:
         md = md_path.read_text(encoding="utf-8")
         tactics.append(dict(order=len(tactics) + 1, tactic=t["name"], tactic_id=t["id"], **summary_numbers(md, md_path)))
         platforms += platform_rows(md, t["name"])
-        strategies += strategy_rows(read_csv(cov_path), t["name"])
+        cov_rows = read_csv(cov_path)
+        all_cov += cov_rows
+        strategies += strategy_rows(cov_rows, t["name"])
         rules = read_csv(rules_path)
+        for r in rules:
+            all_rules.setdefault(rule_key(r), r)
         for source, n in sorted(collections.Counter(r["Source"] for r in rules).items()):
             sources.append(dict(tactic=t["name"], source=source, rules=n))
         for r in rules:
@@ -210,6 +273,13 @@ def main() -> int:
     write_csv(args.out_dir / "unique_rules.csv",
               [dict(source=s, rules=n) for s, n in sorted(counts.items(), key=lambda x: (-x[1], x[0]))],
               ["source", "rules"])
+    prio = load_priority(args.priority)
+    if prio:
+        from deployed_coverage import load_list
+        write_csv(args.out_dir / "priority.csv",
+                  priority_rows(prio, attack["techniques"], {t["short"]: t["name"] for t in tactics_meta},
+                                all_rules, all_cov, load_list(args.deployed), date.today()),
+                  PRIORITY_FIELDS)
     if siems:
         write_csv(args.out_dir / "siems.csv",
                   [dict(order=i + 1, siem=sm["siem"], key=sm["key"], usable_rules=len(siem_unique[sm["key"]]),

@@ -34,6 +34,7 @@ med både HTML- och textdel, redo att skickas.
 ## Innehåll i mailet
 
 1. Summering per taktik: antal nya, ändrade och borttagna regler.
+1. Prioriterade tekniker (topp 20, från `data/priority_techniques.csv`): regler före → efter per teknik och fokus-subteknik, antal nya/ändrade/borttagna, tekniker utan regler och en lista över nya och borttagna regler för dem. Stäng av med `--priority ""`.
 2. Att uppmärksamma: nya regler med allvarlighetsgrad Critical/High.
 3. Förändrad täckning: tekniker som fått sin första regel, eller tappat sin sista.
 4. Förändrad täckning per detection strategy (ATT&CK DET/AN): antal strategier och analyser med regler före/efter, och vilka strategier eller plattformar som fått sin första regel eller tappat sin sista. Räknas med `scripts/attack_mapping.py` för båda versionerna, så även en gammal CSV utan mappningskolumner fungerar. Taktik väljs med `--coverage-tactic` (standard `command-and-control`).
