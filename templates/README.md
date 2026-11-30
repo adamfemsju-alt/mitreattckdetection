@@ -33,6 +33,7 @@ med både HTML- och textdel, redo att skickas.
 
 ## Innehåll i mailet
 
+1. Länk till dashboard-arket i Google Sheets (ändra med `--sheet-url`, ta bort med `--sheet-url ""`).
 1. Summering per taktik: antal nya, ändrade och borttagna regler.
 1. Prioriterade tekniker (topp 20, från `data/priority_techniques.csv`): regler före → efter per teknik och fokus-subteknik, antal nya/ändrade/borttagna, tekniker utan regler och en lista över nya och borttagna regler för dem. Stäng av med `--priority ""`.
 2. Att uppmärksamma: nya regler med allvarlighetsgrad Critical/High.
