@@ -144,7 +144,7 @@ def priority_rows(prio: list[dict], techniques: dict, tactic_names: dict, rules:
             status = STATUS_PARTIAL
         info = techniques.get(t, {})
         out.append(dict(
-            rank=p["rank"], technique_id=t, technique=info.get("name") or p.get("technique", ""),
+            rank=p["rank"], technique_id=t, technique=info.get("name") or p.get("technique", ""), group=p.get("group", ""),
             tactics=", ".join(tactic_names.get(x, x) for x in info.get("tactics", [])),
             rules=len(hits), rules_by_source="; ".join(f"{s}: {n}" for s, n in sorted(by_source.items())),
             focus_rules="; ".join(focus), analytics=len(analytics), analytics_covered=covered,
@@ -155,7 +155,7 @@ def priority_rows(prio: list[dict], techniques: dict, tactic_names: dict, rules:
     return out
 
 
-PRIORITY_FIELDS = ["rank", "technique_id", "technique", "tactics", "rules", "rules_by_source", "focus_rules",
+PRIORITY_FIELDS = ["rank", "technique_id", "technique", "group", "tactics", "rules", "rules_by_source", "focus_rules",
                    "analytics", "analytics_covered", "platforms_missing", "rules_ingested_7d", "deployed_rules",
                    "status", "sources", "note"]
 

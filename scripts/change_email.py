@@ -257,7 +257,7 @@ def build(old, new, attack, args):
             detail = table(["", "Allvar", "Regel", "Teknik", "Källa"], rows)
             if len(lst) > args.max_highlights:
                 detail += f'<p style="font-size:12px;color:#616e7c;margin:0;">…och {len(lst) - args.max_highlights} till.</p>'
-        prio_html = ('<tr><td style="padding:8px 24px;"><h3 style="margin:8px 0;font-size:16px;color:#1f3864;">Prioriterade tekniker (topp 20)</h3>'
+        prio_html = ('<tr><td style="padding:8px 24px;"><h3 style="margin:8px 0;font-size:16px;color:#1f3864;">Prioriterade tekniker ({len(pr)} st)</h3>'
                      f'<p style="margin:0 0 6px 0;font-size:13px;">{e(lead)}</p>'
                      + table(["#", "Teknik", "Regler", "Nya", "Ändrade", "Borttagna"], [cell(x) for x in pr]) + detail + "</td></tr>")
 
@@ -299,7 +299,7 @@ def build(old, new, attack, args):
     if args.intro: L += [args.intro, ""]
     if args.sheet_url: L += [f"Dashboard (Google Sheets): {args.sheet_url}", ""]
     if pr:
-        L += ["## Prioriterade tekniker (topp 20)"]
+        L += [f"## Prioriterade tekniker ({len(pr)} st)"]
         for x in pr:
             ch = " ".join(f"{sym}{len(x[k])}" for sym, k in (("+", "new"), ("~", "chg"), ("-", "rem")) if x[k])
             foc = "".join(f", {s}: {n}" for s, n in x["focus_after"].items())
