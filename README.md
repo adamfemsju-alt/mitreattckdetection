@@ -41,6 +41,13 @@ built, and writes summary CSVs for the coverage dashboard to `dashboard/`:
 
 Run it locally with `python scripts/dashboard_data.py`.
 
+`scripts/sheet_rules.py` writes `dashboard/rules/<tactic>.csv`, one file per tactic with the
+rules in ATT&CK order: one row per rule and technique, sorted by technique, sub-technique,
+source and title, with the detection strategies, platforms, log source and a link to the
+rule. Rules without a technique of the tactic come last. Each file can be pulled into its
+own spreadsheet tab with
+`=IMPORTDATA("https://raw.githubusercontent.com/adamfemsju-alt/mitreattckdetection/main/dashboard/rules/<tactic>.csv")`.
+
 ## Prioritized techniques
 
 `data/priority_techniques.csv` lists the 20 most used ATT&CK techniques according to the
