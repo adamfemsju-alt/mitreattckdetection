@@ -2,10 +2,10 @@ name: Update detection rules CSV
 
 on:
   schedule:
-    # Monday and Thursday 06:00 Swedish time. Cron runs in UTC, so both 04:00
+    # Every day 06:00 Swedish time. Cron runs in UTC, so both 04:00
     # (summer, CEST) and 05:00 (winter, CET) are scheduled and the job below
     # only continues in the run where it is 06 in Europe/Stockholm.
-    - cron: "0 4,5 * * 1,4"
+    - cron: "0 4,5 * * *"
   workflow_dispatch:
 
 permissions:
