@@ -20,6 +20,7 @@ from email.utils import formatdate
 from string import Template
 
 from attack_mapping import MAPPING_COLUMNS, Mapper, strategy_coverage
+from priority import PRIORITY_CSV, covers, load_priority
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 IGNORE = {"Ingested At", *MAPPING_COLUMNS}   # fält som inte räknas som ändring (mappningen visas i täckningssektionen)
@@ -152,6 +153,20 @@ def strategy_changes(old, new, attack, tactics):
     return rows, totals
 
 
+def priority_changes(old, new, added, changed, removed, prio):
+    """Per prioriterad teknik: regler före/efter och vilka regler som är nya, ändrade eller borttagna."""
+    out = []
+    for p in prio:
+        t = p["technique_id"]
+        hit = lambda r: covers(t, techs(r))
+        out.append(dict(rank=p["rank"], tech=t, focus=p["focus"],
+                        before=sum(1 for r in old.values() if hit(r)), after=sum(1 for r in new.values() if hit(r)),
+                        focus_after={s: sum(1 for r in new.values() if covers(s, techs(r))) for s in p["focus"]},
+                        new=[r for r in added if hit(r)], chg=[r for r, _ in changed if hit(r)],
+                        rem=[r for r in removed if hit(r)]))
+    return out
+
+
 def build(old, new, attack, args):
     added, changed, removed = diff(old, new)
     tnames = {t["short"]: (t["id"], t["name"]) for t in attack["tactics"]}
@@ -210,6 +225,41 @@ def build(old, new, attack, args):
         strat_html = ('<tr><td style="padding:8px 24px;"><h3 style="margin:8px 0;font-size:16px;color:#1f3864;">Förändrad täckning per detection strategy</h3>'
                       + intro + body + "</td></tr>")
 
+    # Prioriterade tekniker (data/priority_techniques.csv)
+    prio = load_priority(args.priority) if args.priority else []
+    pr = priority_changes(old, new, added, changed, removed, prio)
+    prio_html = ""
+    if pr:
+        tname = lambda t: attack["techniques"].get(t, {}).get("name", "")
+        def cell(x):
+            rules = f'{x["before"]}&nbsp;→&nbsp;{x["after"]}' if x["before"] != x["after"] else str(x["after"])
+            if x["after"] == 0:
+                rules = f'<b style="color:#9b1c1c;">{rules}</b>'
+            focus = "".join(f'<br><span style="font-size:11px;color:{"#9b1c1c" if n == 0 else "#616e7c"};">{e(s)} {e(tname(s))}: {n}</span>'
+                            for s, n in x["focus_after"].items())
+            return [e(x["rank"]), f'<b>{e(x["tech"])}</b> {e(tname(x["tech"]))}{focus}', rules,
+                    f'<span style="color:#2f855a;">+{len(x["new"])}</span>' if x["new"] else "–",
+                    f'<span style="color:#b7791f;">~{len(x["chg"])}</span>' if x["chg"] else "–",
+                    f'<b style="color:#9b1c1c;">−{len(x["rem"])}</b>' if x["rem"] else "–"]
+        moved = [x for x in pr if x["new"] or x["chg"] or x["rem"]]
+        lead = (f"{len(moved)} av {len(pr)} prioriterade tekniker har förändrade regler." if moved
+                else f"Inga förändrade regler för de {len(pr)} prioriterade teknikerna.")
+        gaps = [x["tech"] for x in pr if x["after"] == 0] + [s for x in pr for s, n in x["focus_after"].items() if n == 0]
+        if gaps:
+            lead += " Utan regler: " + ", ".join(gaps) + "."
+        detail = ""
+        lst = sorted({id(r): r for x in moved for r in x["new"] + x["rem"]}.values(), key=sev_key)
+        if lst:
+            remkeys = {id(r) for x in pr for r in x["rem"]}
+            rows = [[("<b style=\"color:#9b1c1c;\">Borttagen</b>" if id(r) in remkeys else '<span style="color:#2f855a;">Ny</span>'),
+                     badge(sev(r)), title_link(r), e(", ".join(techs(r))), e(r.get("Source", ""))] for r in lst[:args.max_highlights]]
+            detail = table(["", "Allvar", "Regel", "Teknik", "Källa"], rows)
+            if len(lst) > args.max_highlights:
+                detail += f'<p style="font-size:12px;color:#616e7c;margin:0;">…och {len(lst) - args.max_highlights} till.</p>'
+        prio_html = ('<tr><td style="padding:8px 24px;"><h3 style="margin:8px 0;font-size:16px;color:#1f3864;">Prioriterade tekniker (topp 20)</h3>'
+                     f'<p style="margin:0 0 6px 0;font-size:13px;">{e(lead)}</p>'
+                     + table(["#", "Teknik", "Regler", "Nya", "Ändrade", "Borttagna"], [cell(x) for x in pr]) + detail + "</td></tr>")
+
     # Per taktik
     sec = []
     for s in active:
@@ -235,7 +285,7 @@ def build(old, new, attack, args):
     subject = args.subject or f"Detektionsregler: {n[0]} nya, {n[1]} ändrade, {n[2]} borttagna ({period})"
     vals = dict(subject=e(subject), period=e(period), n_new=n[0], n_changed=n[1], n_removed=n[2],
                 intro_extra=f'<p style="margin:0 0 12px 0;">{e(args.intro)}</p>' if args.intro else "",
-                summary_table=summary, highlights=highlights, coverage=cov_html, strategy_coverage=strat_html, tactic_sections="".join(sec),
+                summary_table=summary, priority=prio_html, highlights=highlights, coverage=cov_html, strategy_coverage=strat_html, tactic_sections="".join(sec),
                 old_name=e(", ".join(pathlib.Path(x).name for x in args.old)), new_name=e(", ".join(pathlib.Path(x).name for x in args.new)),
                 attack_version=e(str(attack["version"])), signature=e(args.signature or ""))
     html_out = Template(pathlib.Path(args.template).read_text(encoding="utf-8")).safe_substitute(vals)
@@ -243,6 +293,14 @@ def build(old, new, attack, args):
     # Textversion
     L = [subject, "=" * len(subject), "", f"Totalt {n[0]} nya, {n[1]} ändrade och {n[2]} borttagna regler.", ""]
     if args.intro: L += [args.intro, ""]
+    if pr:
+        L += ["## Prioriterade tekniker (topp 20)"]
+        for x in pr:
+            ch = " ".join(f"{sym}{len(x[k])}" for sym, k in (("+", "new"), ("~", "chg"), ("-", "rem")) if x[k])
+            foc = "".join(f", {s}: {n}" for s, n in x["focus_after"].items())
+            L.append(f"  {x['rank']}. {x['tech']} {attack['techniques'].get(x['tech'], {}).get('name', '')}: "
+                     f"{x['before']} -> {x['after']} regler{foc}{(' (' + ch + ')') if ch else ''}")
+        L.append("")
     for s in active:
         g = groups[s]
         L += [f"## {tnames[s][1]} {tnames[s][0]}".rstrip()]
@@ -282,6 +340,8 @@ def main():
     p.add_argument("--max-highlights", type=int, default=15)
     p.add_argument("--template", default=str(ROOT / "templates" / "change_email.html"))
     p.add_argument("--attack", default=str(ROOT / "data" / "attack_enterprise.json"))
+    p.add_argument("--priority", default=str(PRIORITY_CSV),
+                   help="lista över prioriterade tekniker (tom sträng stänger av sektionen)")
     p.add_argument("--coverage-tactic", action="append",
                    help="taktik (short name) för täckning per detection strategy; kan anges flera gånger (standard: taktikerna i CSV-namnen)")
     args = p.parse_args()

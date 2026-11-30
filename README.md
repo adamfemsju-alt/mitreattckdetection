@@ -37,8 +37,24 @@ built, and writes summary CSVs for the coverage dashboard to `dashboard/`:
 | `dashboard/sources.csv` | tactic x source: number of rules |
 | `dashboard/strategies.csv` | tactic x detection strategy: rules, analytics with a rule, platforms without a rule, status |
 | `dashboard/unique_rules.csv` | source: unique rule ids over all tactics |
+| `dashboard/priority.csv` | prioritized technique: rules (incl. sub-techniques), rules per source, rules per focus sub-technique, analytics with a rule, platforms without a rule, rules ingested in the last 7 days, deployed rules, status |
 
 Run it locally with `python scripts/dashboard_data.py`.
+
+## Prioritized techniques
+
+`data/priority_techniques.csv` lists the 20 most used ATT&CK techniques according to the
+latest public threat reports (ENISA Threat Landscape, Verizon DBIR, Red Canary Threat
+Detection Report, Picus Red Report, Mandiant M-Trends, CrowdStrike Global Threat Report),
+with rank, focus sub-techniques and which reports support each one. Edit the file to change
+the list. It drives:
+
+- `dashboard/priority.csv`, rebuilt every day, for the "Prioriterade" sheet tab,
+- the "Prioriterade tekniker (topp 20)" section at the top of the daily e-mail report:
+  rules before and after per technique, new/changed/removed rules, and focus sub-techniques
+  without any rule.
+
+A rule counts for a technique when it maps to the technique or one of its sub-techniques.
 
 ## Deployed rules
 
