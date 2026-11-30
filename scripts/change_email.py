@@ -26,6 +26,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 IGNORE = {"Ingested At", *MAPPING_COLUMNS}   # fält som inte räknas som ändring (mappningen visas i täckningssektionen)
 SEV_ORDER = ["Critical", "High", "Medium", "Low", "Info", ""]
 SEV_COLOR = {"Critical": "#9b1c1c", "High": "#c2410c", "Medium": "#b7791f", "Low": "#2f855a", "Info": "#4a5568", "": "#718096"}
+SHEET_URL = "https://docs.google.com/spreadsheets/d/1VDg0mFVtSwaF2d3OEVx9Y9vIztQrsYNtJitzHeiHpZE/edit?gid=359549217#gid=359549217"
 TECH_RE = re.compile(r"T\d{4}(?:\.\d{3})?")
 
 
@@ -285,6 +286,9 @@ def build(old, new, attack, args):
     subject = args.subject or f"Detektionsregler: {n[0]} nya, {n[1]} ändrade, {n[2]} borttagna ({period})"
     vals = dict(subject=e(subject), period=e(period), n_new=n[0], n_changed=n[1], n_removed=n[2],
                 intro_extra=f'<p style="margin:0 0 12px 0;">{e(args.intro)}</p>' if args.intro else "",
+                sheet_link=(f'<p style="margin:0 0 12px 0;">Täckning och prioriterade tekniker i dashboarden: '
+                            f'<a href="{e(args.sheet_url)}" style="color:#1d4ed8;font-weight:bold;text-decoration:none;">Öppna arket i Google Sheets</a></p>'
+                            if args.sheet_url else ""),
                 summary_table=summary, priority=prio_html, highlights=highlights, coverage=cov_html, strategy_coverage=strat_html, tactic_sections="".join(sec),
                 old_name=e(", ".join(pathlib.Path(x).name for x in args.old)), new_name=e(", ".join(pathlib.Path(x).name for x in args.new)),
                 attack_version=e(str(attack["version"])), signature=e(args.signature or ""))
@@ -293,6 +297,7 @@ def build(old, new, attack, args):
     # Textversion
     L = [subject, "=" * len(subject), "", f"Totalt {n[0]} nya, {n[1]} ändrade och {n[2]} borttagna regler.", ""]
     if args.intro: L += [args.intro, ""]
+    if args.sheet_url: L += [f"Dashboard (Google Sheets): {args.sheet_url}", ""]
     if pr:
         L += ["## Prioriterade tekniker (topp 20)"]
         for x in pr:
@@ -340,6 +345,7 @@ def main():
     p.add_argument("--max-highlights", type=int, default=15)
     p.add_argument("--template", default=str(ROOT / "templates" / "change_email.html"))
     p.add_argument("--attack", default=str(ROOT / "data" / "attack_enterprise.json"))
+    p.add_argument("--sheet-url", default=SHEET_URL, help="länk till dashboard-arket (tom sträng tar bort länken)")
     p.add_argument("--priority", default=str(PRIORITY_CSV),
                    help="lista över prioriterade tekniker (tom sträng stänger av sektionen)")
     p.add_argument("--coverage-tactic", action="append",
