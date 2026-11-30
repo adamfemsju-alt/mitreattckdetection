@@ -99,6 +99,10 @@ jobs:
         if: always() && steps.gate.outputs.run == 'true'
         run: python scripts/sheet_rules.py
 
+      - name: Log rule changes for the spreadsheet (New / Modified / Removed, last 30 days)
+        if: always() && steps.gate.outputs.run == 'true'
+        run: python scripts/rule_changes.py
+
       - name: Build deployed coverage (rules listed in deployed/deployed_rules.csv)
         if: always() && steps.gate.outputs.run == 'true'
         run: python scripts/deployed_coverage.py
