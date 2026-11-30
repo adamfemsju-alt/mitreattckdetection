@@ -1,1 +1,3 @@
 Date,Status,Tactics,Technique IDs,Rule,Source,Severity,Changed fields,Priority technique,Rule link
+2026-11-30,New,Initial Access,T1195,GitHub Branch Protection Policy Override by Bot,Panther Rules,High,,,https://github.com/panther-labs/panther-analysis/blob/develop/rules/github_rules/github_branch_policy_override_by_bot.yml
+2026-11-30,New,Initial Access,T1195.002,GitHub Pull Request Approved by Bot,Panther Rules,High,,,https://github.com/panther-labs/panther-analysis/blob/develop/rules/github_rules/github_bot_pull_request_approval.yml

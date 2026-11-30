@@ -1,7 +1,7 @@
 order,tactic,tactic_id,strategies,strategies_covered,analytics,analytics_covered,rules,rules_mapped
 1,Reconnaissance,TA0043,46,19,46,5,87,81
 2,Resource Development,TA0042,51,21,51,0,108,105
-3,Initial Access,TA0001,22,18,86,60,1249,1235
+3,Initial Access,TA0001,22,18,86,60,1251,1237
 4,Execution,TA0002,66,56,127,101,2252,2079
 5,Persistence,TA0003,113,103,253,192,2667,2439
 6,Privilege Escalation,TA0004,96,90,177,150,2551,2374
