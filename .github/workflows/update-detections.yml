@@ -95,6 +95,10 @@ jobs:
         if: always() && steps.gate.outputs.run == 'true'
         run: python scripts/dashboard_data.py
 
+      - name: Build per-tactic rule lists for the spreadsheet
+        if: always() && steps.gate.outputs.run == 'true'
+        run: python scripts/sheet_rules.py
+
       - name: Build deployed coverage (rules listed in deployed/deployed_rules.csv)
         if: always() && steps.gate.outputs.run == 'true'
         run: python scripts/deployed_coverage.py
