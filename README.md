@@ -48,6 +48,13 @@ rule. Rules without a technique of the tactic come last. Each file can be pulled
 own spreadsheet tab with
 `=IMPORTDATA("https://raw.githubusercontent.com/adamfemsju-alt/mitreattckdetection/main/dashboard/rules/<tactic>.csv")`.
 
+`scripts/rule_changes.py` keeps `dashboard/changes.csv`, a log of rule changes over the last
+30 days: one row per rule that is New, Modified or Removed, with date, tactics, techniques,
+source, severity, which fields changed, whether it touches a prioritized technique, and a
+link. It compares the updated rule CSVs with the last committed version, so it runs before
+the commit step. Pull it into a tab with
+`=IMPORTDATA("https://raw.githubusercontent.com/adamfemsju-alt/mitreattckdetection/main/dashboard/changes.csv")`.
+
 ## Prioritized techniques
 
 `data/priority_techniques.csv` lists the 20 most used ATT&CK techniques according to the
