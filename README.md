@@ -20,7 +20,7 @@ One CSV per ATT&CK tactic lists the public detection rules that cover it:
 | Reconnaissance (TA0043) | `MITRE ATT&CK Detection Rules - Reconnaissance.csv` | [coverage/reconnaissance.md](coverage/reconnaissance.md) |
 | Resource Development (TA0042) | `MITRE ATT&CK Detection Rules - Resource Development.csv` | [coverage/resource-development.md](coverage/resource-development.md) |
 
-They are refreshed automatically every Monday and Thursday at 06:00 Swedish time by a
+They are refreshed automatically every day at 06:00 Swedish time by a
 GitHub Action. To add a tactic, add a `<tactic>|<CSV file>` line to `TACTICS` in
 `.github/workflows/update-detections.yml` (and, if new log sources show up in its
 coverage view, extend `LOG_SOURCE_RULES` in `scripts/attack_mapping.py`).
@@ -115,8 +115,8 @@ The workflow can also be started by hand under **Actions → Update detection ru
 
 ## E-mail report
 
-The change report is not sent from GitHub. A scheduled Claude task runs on Mondays and
-Thursdays shortly after the 06:00 update. It compares each tactic's CSV on `main` with the CSV as
+The change report is not sent from GitHub. A scheduled Claude task runs every day
+shortly after the 06:00 update (06:43). It compares each tactic's CSV on `main` with the CSV as
 it was before the update, builds the report with `scripts/change_email.py` and sends it
 through the Gmail connector. The report includes a section on changed coverage per
 detection strategy (strategies or platforms that gained their first rule or lost their
