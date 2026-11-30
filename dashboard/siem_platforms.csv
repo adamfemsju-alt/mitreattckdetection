@@ -120,8 +120,8 @@ Securonix,Initial Access,SaaS,3,0
 Securonix,Initial Access,Office Suite,3,0
 Securonix,Initial Access,Identity Provider,8,0
 Splunk Enterprise Security,Execution,Windows,44,35
-Splunk Enterprise Security,Execution,Linux,27,21
-Splunk Enterprise Security,Execution,macOS,28,20
+Splunk Enterprise Security,Execution,Linux,27,20
+Splunk Enterprise Security,Execution,macOS,28,19
 Splunk Enterprise Security,Execution,ESXi,7,0
 Splunk Enterprise Security,Execution,Network Devices,5,1
 Splunk Enterprise Security,Execution,Containers,6,4
@@ -410,7 +410,7 @@ Securonix,Privilege Escalation,SaaS,4,0
 Securonix,Privilege Escalation,Office Suite,5,0
 Securonix,Privilege Escalation,Identity Provider,11,0
 Splunk Enterprise Security,Stealth,Windows,132,90
-Splunk Enterprise Security,Stealth,Linux,83,41
+Splunk Enterprise Security,Stealth,Linux,83,42
 Splunk Enterprise Security,Stealth,macOS,77,38
 Splunk Enterprise Security,Stealth,ESXi,13,0
 Splunk Enterprise Security,Stealth,Network Devices,13,3
@@ -800,8 +800,8 @@ Securonix,Discovery,SaaS,6,0
 Securonix,Discovery,Office Suite,6,0
 Securonix,Discovery,Identity Provider,5,0
 Splunk Enterprise Security,Lateral Movement,Windows,17,15
-Splunk Enterprise Security,Lateral Movement,Linux,11,5
-Splunk Enterprise Security,Lateral Movement,macOS,10,4
+Splunk Enterprise Security,Lateral Movement,Linux,11,4
+Splunk Enterprise Security,Lateral Movement,macOS,10,3
 Splunk Enterprise Security,Lateral Movement,ESXi,4,3
 Splunk Enterprise Security,Lateral Movement,Network Devices,1,0
 Splunk Enterprise Security,Lateral Movement,Containers,2,0

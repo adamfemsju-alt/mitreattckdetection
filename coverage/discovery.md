@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Discovery.csv` and MITRE ATT&CK Enter
 
 - Detection strategies with at least one rule: **45 of 49**
 - Analytics (strategy x platform) with at least one rule: **128 of 175**
-- Rules that map to a Discovery strategy: 964 of 1009
+- Rules that map to a Discovery strategy: 965 of 1010
 
 ## Per platform
 
@@ -29,7 +29,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | T1007 System Service Discovery | [DET0483](https://attack.mitre.org/detectionstrategies/DET0483) Detection of System Service Discovery Commands Across OS Platforms | 14 | 9 | 2 |  |  |  |  |  |  |  | 27 |
 | T1010 Application Window Discovery | [DET0097](https://attack.mitre.org/detectionstrategies/DET0097) Detection of Application Window Enumeration via API or Scripting | 1 | **0** | **0** |  |  |  |  |  |  |  | 1 |
-| T1012 Query Registry | [DET0209](https://attack.mitre.org/detectionstrategies/DET0209) Detection of Registry Query for Environmental Discovery | 27 |  |  |  |  |  |  |  |  |  | 31 |
+| T1012 Query Registry | [DET0209](https://attack.mitre.org/detectionstrategies/DET0209) Detection of Registry Query for Environmental Discovery | 28 |  |  |  |  |  |  |  |  |  | 32 |
 | T1016 System Network Configuration Discovery | [DET0195](https://attack.mitre.org/detectionstrategies/DET0195) Behavioral Detection of System Network Configuration Discovery | 38 | 20 | 18 | **0** | 1 |  |  |  |  |  | 62 |
 | T1016.001 Internet Connection Discovery | [DET0357](https://attack.mitre.org/detectionstrategies/DET0357) Behavioral Detection of Internet Connection Discovery | 4 | 1 | 3 | **0** |  |  |  |  |  |  | 6 |
 | T1016.002 Wi-Fi Discovery | [DET0464](https://attack.mitre.org/detectionstrategies/DET0464) Behavioral Detection of Wi-Fi Discovery Activity | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
@@ -118,7 +118,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 637 |
+| platform+data component | 638 |
 | platform | 154 |
 | data component | 38 |
 | technique only | 158 |

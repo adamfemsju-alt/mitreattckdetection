@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Credential Access.csv` and MITRE ATT&
 
 - Detection strategies with at least one rule: **61 of 68**
 - Analytics (strategy x platform) with at least one rule: **148 of 201**
-- Rules that map to a Credential Access strategy: 1309 of 1356
+- Rules that map to a Credential Access strategy: 1311 of 1358
 
 ## Per platform
 
@@ -29,7 +29,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1003 OS Credential Dumping | [DET0234](https://attack.mitre.org/detectionstrategies/DET0234) Credential Dumping via Sensitive Memory and Registry Access Correlation | 103 | 27 | 14 |  |  |  |  |  |  | 141 |
 | T1003.001 LSASS Memory | [DET0363](https://attack.mitre.org/detectionstrategies/DET0363) Detection of Credential Dumping from LSASS Memory via Access and Dump Sequence | 117 |  |  |  |  |  |  |  |  | 129 |
 | T1003.002 Security Account Manager | [DET0085](https://attack.mitre.org/detectionstrategies/DET0085) Credential Dumping from SAM via Registry Dump and Local File Access | 51 |  |  |  |  |  |  |  |  | 60 |
-| T1003.003 NTDS | [DET0586](https://attack.mitre.org/detectionstrategies/DET0586) Detection of NTDS.dit Credential Dumping from Domain Controllers | 51 |  |  |  |  |  |  |  |  | 65 |
+| T1003.003 NTDS | [DET0586](https://attack.mitre.org/detectionstrategies/DET0586) Detection of NTDS.dit Credential Dumping from Domain Controllers | 52 |  |  |  |  |  |  |  |  | 66 |
 | T1003.004 LSA Secrets | [DET0437](https://attack.mitre.org/detectionstrategies/DET0437) Detection of LSA Secrets Dumping via Registry and Memory Extraction | 19 |  |  |  |  |  |  |  |  | 20 |
 | T1003.005 Cached Domain Credentials | [DET0513](https://attack.mitre.org/detectionstrategies/DET0513) Detection of Cached Domain Credential Dumping via Local Hash Cache Access | 15 | 1 |  |  |  |  |  |  |  | 17 |
 | T1003.006 DCSync | [DET0594](https://attack.mitre.org/detectionstrategies/DET0594) Detection of Unauthorized DCSync Operations via Replication API Abuse | 19 |  |  |  |  |  |  |  |  | 19 |
@@ -50,20 +50,20 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1187 Forced Authentication | [DET0022](https://attack.mitre.org/detectionstrategies/DET0022) Detect Forced SMB/WebDAV Authentication via lure files and outbound NTLM | 23 |  |  |  |  |  |  |  |  | 25 |
 | T1212 Exploitation for Credential Access | [DET0174](https://attack.mitre.org/detectionstrategies/DET0174) Detection Strategy for Exploitation for Credential Access | 5 | 5 | 1 |  |  |  |  |  | 1 | 12 |
 | T1528 Steal Application Access Token | [DET0515](https://attack.mitre.org/detectionstrategies/DET0515) Detection Strategy for T1528 - Steal Application Access Token |  |  |  |  | 3 | 49 | 15 | **0** | 45 | 79 |
-| T1539 Steal Web Session Cookie | [DET0509](https://attack.mitre.org/detectionstrategies/DET0509) Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts | 5 | **0** | 4 |  |  |  | 3 | 1 |  | 26 |
+| T1539 Steal Web Session Cookie | [DET0509](https://attack.mitre.org/detectionstrategies/DET0509) Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts | 6 | **0** | 4 |  |  |  | 3 | 1 |  | 27 |
 | T1552 Unsecured Credentials | [DET0412](https://attack.mitre.org/detectionstrategies/DET0412) Detect Access or Search for Unsecured Credentials Across Platforms | 31 | 42 | 20 | 6 | 48 |  | 11 |  | 16 | 156 |
 | T1552.001 Credentials In Files | [DET0307](https://attack.mitre.org/detectionstrategies/DET0307) Detect Access to Unsecured Credential Files Across Platforms | 36 | 34 | 17 |  | 15 | 15 |  |  |  | 92 |
-| T1552.002 Credentials in Registry | [DET0250](https://attack.mitre.org/detectionstrategies/DET0250) Detect Credential Discovery via Windows Registry Enumeration | 10 |  |  |  |  |  |  |  |  | 12 |
+| T1552.002 Credentials in Registry | [DET0250](https://attack.mitre.org/detectionstrategies/DET0250) Detect Credential Discovery via Windows Registry Enumeration | 11 |  |  |  |  |  |  |  |  | 13 |
 | T1552.003 Shell History | [DET0385](https://attack.mitre.org/detectionstrategies/DET0385) Detect Access and Parsing of .bash_history Files for Credential Harvesting |  | 2 | 1 |  |  |  |  |  |  | 4 |
 | T1552.004 Private Keys | [DET0549](https://attack.mitre.org/detectionstrategies/DET0549) Detect Suspicious Access to Private Key Files and Export Attempts Across Platforms | 16 | 11 | 7 | 1 |  |  |  |  |  | 26 |
 | T1552.005 Cloud Instance Metadata API | [DET0001](https://attack.mitre.org/detectionstrategies/DET0001) Detect Access to Cloud Instance Metadata API (IaaS) |  |  |  |  |  | 24 |  |  |  | 35 |
 | T1552.006 Group Policy Preferences | [DET0381](https://attack.mitre.org/detectionstrategies/DET0381) Detect Access and Decryption of Group Policy Preference (GPP) Credentials in SYSVOL | 8 |  |  |  |  |  |  |  |  | 8 |
 | T1552.007 Container API | [DET0198](https://attack.mitre.org/detectionstrategies/DET0198) Detect Abuse of Container APIs for Credential Access |  |  |  |  | 30 |  |  |  |  | 39 |
 | T1552.008 Chat Messages | [DET0111](https://attack.mitre.org/detectionstrategies/DET0111) Detect Unsecured Credentials Shared in Chat Messages |  |  |  |  |  |  | **0** | **0** |  | **0** |
-| T1555 Credentials from Password Stores | [DET0430](https://attack.mitre.org/detectionstrategies/DET0430) Detect Credentials Access from Password Stores | 26 | 7 | 14 |  |  | 16 |  |  |  | 53 |
+| T1555 Credentials from Password Stores | [DET0430](https://attack.mitre.org/detectionstrategies/DET0430) Detect Credentials Access from Password Stores | 27 | 8 | 15 |  |  | 16 |  |  |  | 54 |
 | T1555.001 Keychain | [DET0396](https://attack.mitre.org/detectionstrategies/DET0396) Detect Access to macOS Keychain for Credential Theft |  |  | 8 |  |  |  |  |  |  | 11 |
 | T1555.002 Securityd Memory | [DET0057](https://attack.mitre.org/detectionstrategies/DET0057) Detect Suspicious Access to securityd Memory for Credential Extraction |  | **0** | **0** |  |  |  |  |  |  | **0** |
-| T1555.003 Credentials from Web Browsers | [DET0037](https://attack.mitre.org/detectionstrategies/DET0037) Detect Suspicious Access to Browser Credential Stores | 16 | 1 | 8 |  |  |  |  |  |  | 21 |
+| T1555.003 Credentials from Web Browsers | [DET0037](https://attack.mitre.org/detectionstrategies/DET0037) Detect Suspicious Access to Browser Credential Stores | 15 | 1 | 7 |  |  |  |  |  |  | 20 |
 | T1555.004 Windows Credential Manager | [DET0134](https://attack.mitre.org/detectionstrategies/DET0134) Detect Suspicious Access to Windows Credential Manager | 9 |  |  |  |  |  |  |  |  | 9 |
 | T1555.005 Password Managers | [DET0597](https://attack.mitre.org/detectionstrategies/DET0597) Detect Unauthorized Access to Password Managers | 4 | **0** | 3 |  |  |  |  |  |  | 4 |
 | T1555.006 Cloud Secrets Management Stores | [DET0130](https://attack.mitre.org/detectionstrategies/DET0130) Detect Unauthorized Access to Cloud Secrets Management Stores |  |  |  |  |  | 10 |  |  |  | 11 |
@@ -134,7 +134,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 800 |
+| platform+data component | 802 |
 | platform | 254 |
 | data component | 39 |
 | technique only | 244 |

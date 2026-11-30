@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Execution.csv` and MITRE ATT&CK Enter
 
 - Detection strategies with at least one rule: **57 of 66**
 - Analytics (strategy x platform) with at least one rule: **101 of 127**
-- Rules that map to a Execution strategy: 2186 of 2360
+- Rules that map to a Execution strategy: 2196 of 2370
 
 ## Per platform
 
@@ -26,15 +26,15 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 
 | Technique | Detection strategy | Windows | Linux | macOS | ESXi | Network Devices | Containers | IaaS | SaaS | Office Suite | Strategy |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| T1047 Windows Management Instrumentation | [DET0364](https://attack.mitre.org/detectionstrategies/DET0364) Behavioral Detection Strategy for WMI Execution Abuse on Windows | 104 |  |  |  |  |  |  |  |  | 115 |
+| T1047 Windows Management Instrumentation | [DET0364](https://attack.mitre.org/detectionstrategies/DET0364) Behavioral Detection Strategy for WMI Execution Abuse on Windows | 106 |  |  |  |  |  |  |  |  | 117 |
 | T1053 Scheduled Task/Job | [DET0094](https://attack.mitre.org/detectionstrategies/DET0094) Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse | 41 | 22 | 11 | **0** |  | 6 |  |  |  | 71 |
 | T1053.002 At | [DET0333](https://attack.mitre.org/detectionstrategies/DET0333) Cross-Platform Detection of Scheduled Task/Job Abuse via `at` Utility | 7 | 10 | 4 |  |  |  |  |  |  | 18 |
 | T1053.003 Cron | [DET0290](https://attack.mitre.org/detectionstrategies/DET0290) Cross-Platform Detection of Cron Job Abuse for Persistence and Execution |  | 24 | 4 | **0** |  |  |  |  |  | 37 |
-| T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 92 |  |  |  |  |  |  |  |  | 97 |
+| T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 97 |  |  |  |  |  |  |  |  | 102 |
 | T1053.006 Systemd Timers | [DET0231](https://attack.mitre.org/detectionstrategies/DET0231) Behavioral Detection of Systemd Timer Abuse for Scheduled Execution |  | 6 |  |  |  |  |  |  |  | 6 |
 | T1053.007 Container Orchestration Job | [DET0206](https://attack.mitre.org/detectionstrategies/DET0206) Detection of Malicious Kubernetes CronJob Scheduling |  |  |  |  |  | 4 |  |  |  | 5 |
-| T1059 Command and Scripting Interpreter | [DET0516](https://attack.mitre.org/detectionstrategies/DET0516) Behavioral Detection of Command and Scripting Interpreter Abuse | 319 | 231 | 102 | **0** | 2 |  |  |  |  | 634 |
-| T1059.001 PowerShell | [DET0455](https://attack.mitre.org/detectionstrategies/DET0455) Abuse of PowerShell for Arbitrary Execution | 418 |  |  |  |  |  |  |  |  | 465 |
+| T1059 Command and Scripting Interpreter | [DET0516](https://attack.mitre.org/detectionstrategies/DET0516) Behavioral Detection of Command and Scripting Interpreter Abuse | 318 | 230 | 101 | **0** | 2 |  |  |  |  | 633 |
+| T1059.001 PowerShell | [DET0455](https://attack.mitre.org/detectionstrategies/DET0455) Abuse of PowerShell for Arbitrary Execution | 422 |  |  |  |  |  |  |  |  | 469 |
 | T1059.002 AppleScript | [DET0414](https://attack.mitre.org/detectionstrategies/DET0414) Detection of AppleScript-Based Execution on macOS |  |  | 32 |  |  |  |  |  |  | 32 |
 | T1059.003 Windows Command Shell | [DET0202](https://attack.mitre.org/detectionstrategies/DET0202) Behavioral Detection of Windows Command Shell Execution | 132 |  |  |  |  |  |  |  |  | 160 |
 | T1059.004 Unix Shell | [DET0384](https://attack.mitre.org/detectionstrategies/DET0384) Behavioral Detection of Unix Shell Execution |  | 197 | 41 | **0** | 3 |  |  |  |  | 269 |
@@ -47,7 +47,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1059.011 Lua | [DET0101](https://attack.mitre.org/detectionstrategies/DET0101) Detection Strategy for Lua Scripting Abuse | 1 | 8 | 1 |  | **0** |  |  |  |  | 10 |
 | T1059.012 Hypervisor CLI | [DET0558](https://attack.mitre.org/detectionstrategies/DET0558) Detection Strategy for ESXi Hypervisor CLI Abuse |  |  |  | **0** |  |  |  |  |  | 9 |
 | T1059.013 Container CLI/API | [DET0083](https://attack.mitre.org/detectionstrategies/DET0083) Container CLI and API Abuse via Docker/Kubernetes (T1059.013) |  |  |  |  |  | **0** |  |  |  | 1 |
-| T1072 Software Deployment Tools | [DET0223](https://attack.mitre.org/detectionstrategies/DET0223) Detection of Adversary Abuse of Software Deployment Tools | 10 | 2 | 2 |  | **0** |  |  | 7 |  | 25 |
+| T1072 Software Deployment Tools | [DET0223](https://attack.mitre.org/detectionstrategies/DET0223) Detection of Adversary Abuse of Software Deployment Tools | 9 | 1 | 1 |  | **0** |  |  | 7 |  | 24 |
 | T1106 Native API | [DET0529](https://attack.mitre.org/detectionstrategies/DET0529) Behavioral Detection of Native API Invocation via Unusual DLL Loads and Direct Syscalls | 24 | 6 | 1 |  |  |  |  |  |  | 29 |
 | T1127 Trusted Developer Utilities Proxy Execution | [DET0172](https://attack.mitre.org/detectionstrategies/DET0172) Behavior-chain, platform-aware detection strategy for T1127 Trusted Developer Utilities Proxy Execution (Windows) | 45 |  |  |  |  |  |  |  |  | 55 |
 | T1127.001 MSBuild | [DET0556](https://attack.mitre.org/detectionstrategies/DET0556) Behavior-chain detection strategy for T1127.001 Trusted Developer Utilities Proxy Execution: MSBuild (Windows) | 19 |  |  |  |  |  |  |  |  | 21 |
@@ -68,10 +68,10 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1559.003 XPC Services | [DET0335](https://attack.mitre.org/detectionstrategies/DET0335) Detect Abuse of XPC Services (T1559.003) |  |  | **0** |  |  |  |  |  |  | **0** |
 | T1569 System Services | [DET0279](https://attack.mitre.org/detectionstrategies/DET0279) Detection Strategy for System Services across OS platforms. | 15 | 1 | 1 |  |  |  |  |  |  | 17 |
 | T1569.001 Launchctl | [DET0265](https://attack.mitre.org/detectionstrategies/DET0265) Detection Strategy for System Services: Launchctl |  |  | 2 |  |  |  |  |  |  | 2 |
-| T1569.002 Service Execution | [DET0421](https://attack.mitre.org/detectionstrategies/DET0421) Detection Strategy for System Services Service Execution | 76 |  |  |  |  |  |  |  |  | 82 |
+| T1569.002 Service Execution | [DET0421](https://attack.mitre.org/detectionstrategies/DET0421) Detection Strategy for System Services Service Execution | 77 |  |  |  |  |  |  |  |  | 83 |
 | T1569.003 Systemctl | [DET0073](https://attack.mitre.org/detectionstrategies/DET0073) Detection Strategy for System Services: Systemctl |  | **0** |  |  |  |  |  |  |  | **0** |
 | T1574 Hijack Execution Flow | [DET0218](https://attack.mitre.org/detectionstrategies/DET0218) Detection Strategy for Hijack Execution Flow across OS platforms. | 37 | 56 | 11 |  |  |  |  |  |  | 90 |
-| T1574.001 DLL | [DET0201](https://attack.mitre.org/detectionstrategies/DET0201) Detection Strategy for Hijack Execution Flow for DLLs | 111 |  |  |  |  |  |  |  |  | 112 |
+| T1574.001 DLL | [DET0201](https://attack.mitre.org/detectionstrategies/DET0201) Detection Strategy for Hijack Execution Flow for DLLs | 112 |  |  |  |  |  |  |  |  | 113 |
 | T1574.004 Dylib Hijacking | [DET0152](https://attack.mitre.org/detectionstrategies/DET0152) Detection Strategy for Hijack Execution Flow: Dylib Hijacking |  |  | **0** |  |  |  |  |  |  | **0** |
 | T1574.005 Executable Installer File Permissions Weakness | [DET0038](https://attack.mitre.org/detectionstrategies/DET0038) Detection Strategy for Hijack Execution Flow using Executable Installer File Permissions Weakness | 2 |  |  |  |  |  |  |  |  | 2 |
 | T1574.006 Dynamic Linker Hijacking | [DET0435](https://attack.mitre.org/detectionstrategies/DET0435) Detection Strategy for Hijack Execution Flow: Dynamic Linker Hijacking |  | 25 | 7 |  |  |  |  |  |  | 28 |
@@ -131,7 +131,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1681 |
+| platform+data component | 1691 |
 | platform | 218 |
 | data component | 77 |
 | technique only | 294 |

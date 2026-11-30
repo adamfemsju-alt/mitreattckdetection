@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Exfiltration.csv` and MITRE ATT&CK En
 
 - Detection strategies with at least one rule: **18 of 20**
 - Analytics (strategy x platform) with at least one rule: **52 of 73**
-- Rules that map to a Exfiltration strategy: 335 of 364
+- Rules that map to a Exfiltration strategy: 338 of 367
 
 ## Per platform
 
@@ -32,7 +32,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1029 Scheduled Transfer | [DET0399](https://attack.mitre.org/detectionstrategies/DET0399) Detection Strategy for Scheduled Transfer and Recurrent Exfiltration Patterns | 1 | **0** | **0** |  |  |  |  |  | 1 |
 | T1030 Data Transfer Size Limits | [DET0213](https://attack.mitre.org/detectionstrategies/DET0213) Detection Strategy for Data Transfer Size Limits and Chunked Exfiltration | 8 | 9 | 6 |  |  |  |  |  | 18 |
 | T1041 Exfiltration Over C2 Channel | [DET0348](https://attack.mitre.org/detectionstrategies/DET0348) Detection Strategy for Exfiltration Over C2 Channel | 28 | 25 | 21 | 18 |  |  |  |  | 40 |
-| T1048 Exfiltration Over Alternative Protocol | [DET0131](https://attack.mitre.org/detectionstrategies/DET0131) Behavioral Detection Strategy for Exfiltration Over Alternative Protocol | 38 | 23 | 15 | 8 |  | 11 |  |  | 59 |
+| T1048 Exfiltration Over Alternative Protocol | [DET0131](https://attack.mitre.org/detectionstrategies/DET0131) Behavioral Detection Strategy for Exfiltration Over Alternative Protocol | 41 | 26 | 18 | 8 |  | 11 |  |  | 62 |
 | T1048.001 Exfiltration Over Symmetric Encrypted Non-C2 Protocol | [DET0503](https://attack.mitre.org/detectionstrategies/DET0503) Behavioral Detection Strategy for Exfiltration Over Symmetric Encrypted Non-C2 Protocol | 2 | 2 | 1 | **0** |  |  |  |  | 5 |
 | T1048.002 Exfiltration Over Asymmetric Encrypted Non-C2 Protocol | [DET0512](https://attack.mitre.org/detectionstrategies/DET0512) Detection of Exfiltration Over Asymmetric Encrypted Non-C2 Protocol | **0** | **0** | **0** | **0** |  |  |  |  | **0** |
 | T1048.003 Exfiltration Over Unencrypted Non-C2 Protocol | [DET0149](https://attack.mitre.org/detectionstrategies/DET0149) Detection of Exfiltration Over Unencrypted Non-C2 Protocol | 30 | 21 | 16 | 11 | 12 |  |  |  | 42 |
@@ -70,7 +70,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 169 |
+| platform+data component | 172 |
 | platform | 65 |
 | data component | 47 |
 | technique only | 73 |

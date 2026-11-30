@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Privilege Escalation.csv` and MITRE A
 
 - Detection strategies with at least one rule: **90 of 96**
 - Analytics (strategy x platform) with at least one rule: **150 of 177**
-- Rules that map to a Privilege Escalation strategy: 2392 of 2569
+- Rules that map to a Privilege Escalation strategy: 2399 of 2576
 
 ## Per platform
 
@@ -36,7 +36,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1053 Scheduled Task/Job | [DET0094](https://attack.mitre.org/detectionstrategies/DET0094) Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse | 41 | 22 | 11 | **0** |  | 6 |  |  |  |  | 71 |
 | T1053.002 At | [DET0333](https://attack.mitre.org/detectionstrategies/DET0333) Cross-Platform Detection of Scheduled Task/Job Abuse via `at` Utility | 7 | 10 | 4 |  |  |  |  |  |  |  | 18 |
 | T1053.003 Cron | [DET0290](https://attack.mitre.org/detectionstrategies/DET0290) Cross-Platform Detection of Cron Job Abuse for Persistence and Execution |  | 24 | 4 | **0** |  |  |  |  |  |  | 37 |
-| T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 92 |  |  |  |  |  |  |  |  |  | 97 |
+| T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 97 |  |  |  |  |  |  |  |  |  | 102 |
 | T1053.006 Systemd Timers | [DET0231](https://attack.mitre.org/detectionstrategies/DET0231) Behavioral Detection of Systemd Timer Abuse for Scheduled Execution |  | 6 |  |  |  |  |  |  |  |  | 6 |
 | T1053.007 Container Orchestration Job | [DET0206](https://attack.mitre.org/detectionstrategies/DET0206) Detection of Malicious Kubernetes CronJob Scheduling |  |  |  |  |  | 4 |  |  |  |  | 5 |
 | T1055 Process Injection | [DET0508](https://attack.mitre.org/detectionstrategies/DET0508) Behavioral Detection of Process Injection Across Platforms | 92 | 7 | 31 |  |  |  |  |  |  |  | 113 |
@@ -101,7 +101,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1546.017 Udev Rules | [DET0375](https://attack.mitre.org/detectionstrategies/DET0375) Detection Strategy for T1546.017 - Udev Rules (Linux) |  | 3 |  |  |  |  |  |  |  |  | 3 |
 | T1546.018 Python Startup Hooks | [DET0258](https://attack.mitre.org/detectionstrategies/DET0258) Linux Python Startup Hook Persistence via .pth and Customize Files (T1546.018) |  | 2 |  |  |  |  |  |  |  |  | 2 |
 | T1547 Boot or Logon Autostart Execution | [DET0274](https://attack.mitre.org/detectionstrategies/DET0274) Boot or Logon Autostart Execution Detection Strategy | 37 | 25 | 14 |  |  |  |  |  |  |  | 67 |
-| T1547.001 Registry Run Keys / Startup Folder | [DET0365](https://attack.mitre.org/detectionstrategies/DET0365) Detect Registry and Startup Folder Persistence (Windows) | 76 |  |  |  |  |  |  |  |  |  | 85 |
+| T1547.001 Registry Run Keys / Startup Folder | [DET0365](https://attack.mitre.org/detectionstrategies/DET0365) Detect Registry and Startup Folder Persistence (Windows) | 79 |  |  |  |  |  |  |  |  |  | 88 |
 | T1547.002 Authentication Package | [DET0207](https://attack.mitre.org/detectionstrategies/DET0207) Detect LSA Authentication Package Persistence via Registry and LSASS DLL Load | 7 |  |  |  |  |  |  |  |  |  | 12 |
 | T1547.003 Time Providers | [DET0122](https://attack.mitre.org/detectionstrategies/DET0122) Detect Abuse of Windows Time Providers for Persistence | 3 |  |  |  |  |  |  |  |  |  | 3 |
 | T1547.004 Winlogon Helper DLL | [DET0404](https://attack.mitre.org/detectionstrategies/DET0404) Detect Winlogon Helper DLL Abuse via Registry and Process Artifacts on Windows | 7 |  |  |  |  |  |  |  |  |  | 10 |
@@ -158,7 +158,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1697 |
+| platform+data component | 1704 |
 | platform | 373 |
 | data component | 20 |
 | technique only | 441 |

@@ -1,5 +1,5 @@
 order,siem,key,usable_rules,rule_sources
-1,Splunk Enterprise Security,splunk_enterprise_security,6822,Splunk Security Content: native (Splunk ESCU detections (SPL)); Anvilogic Forge (Splunk): native (Anvilogic rules written in SPL); Sigma Rules: Sigma conversion (pySigma-backend-splunk)
+1,Splunk Enterprise Security,splunk_enterprise_security,6829,Splunk Security Content: native (Splunk ESCU detections (SPL)); Anvilogic Forge (Splunk): native (Anvilogic rules written in SPL); Sigma Rules: Sigma conversion (pySigma-backend-splunk)
 2,Microsoft Sentinel,microsoft_sentinel,3163,Sigma Rules: Sigma conversion (pySigma-backend-kusto (KQL))
 3,Google SecOps,google_secops,3163,Sigma Rules: Sigma conversion (pySigma-backend-secops (YARA-L))
 4,Elastic Security,elastic_security,5469,Elastic Detection Rules: native (Elastic detection-rules (EQL / KQL / ES|QL)); Sigma Rules: Sigma conversion (pySigma-backend-elasticsearch)

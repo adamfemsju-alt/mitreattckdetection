@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Defense Impairment.csv` and MITRE ATT
 
 - Detection strategies with at least one rule: **49 of 57**
 - Analytics (strategy x platform) with at least one rule: **75 of 111**
-- Rules that map to a Defense Impairment strategy: 1056 of 1082
+- Rules that map to a Defense Impairment strategy: 1057 of 1083
 
 ## Per platform
 
@@ -27,7 +27,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 
 | Technique | Detection strategy | Windows | Linux | macOS | ESXi | Network Devices | Containers | IaaS | SaaS | Office Suite | Identity Provider | Strategy |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T1112 Modify Registry | [DET0280](https://attack.mitre.org/detectionstrategies/DET0280) Behavior-Based Registry Modification Detection on Windows | 230 |  |  |  |  |  |  |  |  |  | 247 |
+| T1112 Modify Registry | [DET0280](https://attack.mitre.org/detectionstrategies/DET0280) Behavior-Based Registry Modification Detection on Windows | 231 |  |  |  |  |  |  |  |  |  | 248 |
 | T1207 Rogue Domain Controller | [DET0276](https://attack.mitre.org/detectionstrategies/DET0276) Detection Strategy for Rogue Domain Controller (DCShadow) Registration and Replication Abuse | 8 |  |  |  |  |  |  |  |  |  | 8 |
 | T1222 File and Directory Permissions Modification | [DET0299](https://attack.mitre.org/detectionstrategies/DET0299) Multi-Platform File and Directory Permissions Modification Detection Strategy | 14 | 17 | 7 | **0** |  |  |  |  |  |  | 34 |
 | T1222.001 Windows Permissions | [DET0418](https://attack.mitre.org/detectionstrategies/DET0418) Windows DACL Manipulation Behavioral Chain Detection Strategy | 33 |  |  |  |  |  |  |  |  |  | 40 |
@@ -123,7 +123,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 709 |
+| platform+data component | 710 |
 | platform | 192 |
 | data component | 19 |
 | technique only | 137 |

@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Stealth.csv` and MITRE ATT&CK Enterpr
 
 - Detection strategies with at least one rule: **110 of 151**
 - Analytics (strategy x platform) with at least one rule: **202 of 346**
-- Rules that map to a Stealth strategy: 2569 of 3161
+- Rules that map to a Stealth strategy: 2575 of 3167
 
 ## Per platform
 
@@ -48,7 +48,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1027.016 Junk Code Insertion | [DET0322](https://attack.mitre.org/detectionstrategies/DET0322) Detection Strategy for Junk Code Obfuscation with Suspicious Execution Patterns | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1027.017 SVG Smuggling | [DET0510](https://attack.mitre.org/detectionstrategies/DET0510) Detection Strategy for SVG Smuggling with Script Execution and Delivery Behavior | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1027.018 Invisible Unicode | [DET0920](https://attack.mitre.org/detectionstrategies/DET0920) Detection Strategy for Invisible Unicode | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
-| T1036 Masquerading | [DET0127](https://attack.mitre.org/detectionstrategies/DET0127) Behavioral Detection of Masquerading Across Platforms via Metadata and Execution Discrepancy | 115 | 41 | 18 | **0** |  | 2 |  |  |  |  | 162 |
+| T1036 Masquerading | [DET0127](https://attack.mitre.org/detectionstrategies/DET0127) Behavioral Detection of Masquerading Across Platforms via Metadata and Execution Discrepancy | 116 | 42 | 19 | **0** |  | 2 |  |  |  |  | 163 |
 | T1036.001 Invalid Code Signature | [DET0031](https://attack.mitre.org/detectionstrategies/DET0031) Invalid Code Signature Execution Detection via Metadata and Behavioral Context | 11 |  | **0** |  |  |  |  |  |  |  | 11 |
 | T1036.002 Right-to-Left Override | [DET0527](https://attack.mitre.org/detectionstrategies/DET0527) Right-to-Left Override Masquerading Detection via Filename and Execution Context | 6 | 2 | 2 |  |  |  |  |  |  |  | 6 |
 | T1036.003 Rename Legitimate Utilities | [DET0005](https://attack.mitre.org/detectionstrategies/DET0005) Renamed Legitimate Utility Execution with Metadata Mismatch and Suspicious Path | 47 | 15 | 12 |  |  |  |  |  |  |  | 55 |
@@ -98,7 +98,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1134.003 Make and Impersonate Token | [DET0498](https://attack.mitre.org/detectionstrategies/DET0498) Behavior‑chain detection for T1134.003 Make and Impersonate Token (Windows) | 6 |  |  |  |  |  |  |  |  |  | 6 |
 | T1134.004 Parent PID Spoofing | [DET0489](https://attack.mitre.org/detectionstrategies/DET0489) Behavior-chain detection for T1134.004 Access Token Manipulation: Parent PID Spoofing (Windows) | 6 |  |  |  |  |  |  |  |  |  | 6 |
 | T1134.005 SID-History Injection | [DET0136](https://attack.mitre.org/detectionstrategies/DET0136) Behavior-chain detection for T1134.005 Access Token Manipulation: SID-History Injection (Windows) | 5 |  |  |  |  |  |  |  |  |  | 5 |
-| T1140 Deobfuscate/Decode Files or Information | [DET0275](https://attack.mitre.org/detectionstrategies/DET0275) Detect Adversary Deobfuscation or Decoding of Files and Payloads | 39 | 23 | 9 |  |  |  |  |  |  |  | 65 |
+| T1140 Deobfuscate/Decode Files or Information | [DET0275](https://attack.mitre.org/detectionstrategies/DET0275) Detect Adversary Deobfuscation or Decoding of Files and Payloads | 40 | 24 | 10 |  |  |  |  |  |  |  | 66 |
 | T1197 BITS Jobs | [DET0098](https://attack.mitre.org/detectionstrategies/DET0098) Detect abuse of Windows BITS Jobs for download, execution and persistence | 29 |  |  |  |  |  |  |  |  |  | 31 |
 | T1202 Indirect Command Execution | [DET0200](https://attack.mitre.org/detectionstrategies/DET0200) Indirect Command Execution – Windows utility abuse behavior chain | 65 |  |  |  |  |  |  |  |  |  | 77 |
 | T1205 Traffic Signaling | [DET0524](https://attack.mitre.org/detectionstrategies/DET0524) Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205 | **0** | 2 | **0** |  | **0** |  |  |  |  |  | 2 |
@@ -113,12 +113,12 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1218.002 Control Panel | [DET0194](https://attack.mitre.org/detectionstrategies/DET0194) Detection of Malicious Control Panel Item Execution via control.exe or Rundll32 | 9 |  |  |  |  |  |  |  |  |  | 11 |
 | T1218.003 CMSTP | [DET0328](https://attack.mitre.org/detectionstrategies/DET0328) Detection of Malicious Profile Installation via CMSTP.exe | 23 |  |  |  |  |  |  |  |  |  | 25 |
 | T1218.004 InstallUtil | [DET0138](https://attack.mitre.org/detectionstrategies/DET0138) Detection of Malicious Code Execution via InstallUtil.exe | 15 |  |  |  |  |  |  |  |  |  | 15 |
-| T1218.005 Mshta | [DET0506](https://attack.mitre.org/detectionstrategies/DET0506) Detecting Mshta-based Proxy Execution via Suspicious HTA or Script Invocation | 54 |  |  |  |  |  |  |  |  |  | 58 |
+| T1218.005 Mshta | [DET0506](https://attack.mitre.org/detectionstrategies/DET0506) Detecting Mshta-based Proxy Execution via Suspicious HTA or Script Invocation | 56 |  |  |  |  |  |  |  |  |  | 60 |
 | T1218.007 Msiexec | [DET0158](https://attack.mitre.org/detectionstrategies/DET0158) Detection of Msiexec Abuse for Local, Network, and DLL Execution | 48 |  |  |  |  |  |  |  |  |  | 58 |
 | T1218.008 Odbcconf | [DET0486](https://attack.mitre.org/detectionstrategies/DET0486) Detecting Odbcconf Proxy Execution of Malicious DLLs | 17 |  |  |  |  |  |  |  |  |  | 17 |
 | T1218.009 Regsvcs/Regasm | [DET0361](https://attack.mitre.org/detectionstrategies/DET0361) Detecting .NET COM Registration Abuse via Regsvcs/Regasm | 17 |  |  |  |  |  |  |  |  |  | 18 |
 | T1218.010 Regsvr32 | [DET0282](https://attack.mitre.org/detectionstrategies/DET0282) Detection Strategy for System Binary Proxy Execution: Regsvr32 | 44 |  |  |  |  |  |  |  |  |  | 47 |
-| T1218.011 Rundll32 | [DET0475](https://attack.mitre.org/detectionstrategies/DET0475) Detection Strategy for T1218.011 Rundll32 Abuse | 105 |  |  |  |  |  |  |  |  |  | 127 |
+| T1218.011 Rundll32 | [DET0475](https://attack.mitre.org/detectionstrategies/DET0475) Detection Strategy for T1218.011 Rundll32 Abuse | 106 |  |  |  |  |  |  |  |  |  | 128 |
 | T1218.012 Verclsid | [DET0042](https://attack.mitre.org/detectionstrategies/DET0042) Detection Strategy for T1218.012 Verclsid Abuse | 1 |  |  |  |  |  |  |  |  |  | 1 |
 | T1218.013 Mavinject | [DET0433](https://attack.mitre.org/detectionstrategies/DET0433) Detecting Code Injection via mavinject.exe (App-V Injector) | 3 |  |  |  |  |  |  |  |  |  | 3 |
 | T1218.014 MMC | [DET0222](https://attack.mitre.org/detectionstrategies/DET0222) Detecting MMC (.msc) Proxy Execution and Malicious COM Activation | 19 |  |  |  |  |  |  |  |  |  | 25 |
@@ -141,7 +141,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1542.005 TFTP Boot | [DET0582](https://attack.mitre.org/detectionstrategies/DET0582) Detection Strategy for T1542.005 Pre-OS Boot: TFTP Boot |  |  |  |  | 1 |  |  |  |  |  | 1 |
 | T1564 Hide Artifacts | [DET0502](https://attack.mitre.org/detectionstrategies/DET0502) Detection Strategy for Hidden Artifacts Across Platforms | 33 | 24 | 9 | **0** |  |  |  |  | 2 |  | 71 |
 | T1564.001 Hidden Files and Directories | [DET0032](https://attack.mitre.org/detectionstrategies/DET0032) Detection Strategy for Hidden Files and Directories | 9 | 17 | 7 |  |  |  |  |  |  |  | 32 |
-| T1564.002 Hidden Users | [DET0353](https://attack.mitre.org/detectionstrategies/DET0353) Detection Strategy for Hidden User Accounts | 6 | 2 | 2 |  |  |  |  |  |  |  | 12 |
+| T1564.002 Hidden Users | [DET0353](https://attack.mitre.org/detectionstrategies/DET0353) Detection Strategy for Hidden User Accounts | 6 | 3 | 3 |  |  |  |  |  |  |  | 13 |
 | T1564.003 Hidden Window | [DET0128](https://attack.mitre.org/detectionstrategies/DET0128) Detection Strategy for Hidden Windows | 13 | 3 | 3 |  |  |  |  |  |  |  | 14 |
 | T1564.004 NTFS File Attributes | [DET0432](https://attack.mitre.org/detectionstrategies/DET0432) Detection Strategy for NTFS File Attribute Abuse (ADS/EAs) | 34 |  |  |  |  |  |  |  |  |  | 37 |
 | T1564.005 Hidden File System | [DET0461](https://attack.mitre.org/detectionstrategies/DET0461) Detection Strategy for Hidden File System Abuse | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
@@ -155,7 +155,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1564.013 Bind Mounts | [DET0428](https://attack.mitre.org/detectionstrategies/DET0428) Detection Strategy for Bind Mounts on Linux |  | **0** |  |  |  |  |  |  |  |  | **0** |
 | T1564.014 Extended Attributes | [DET0406](https://attack.mitre.org/detectionstrategies/DET0406) Detection Strategy for Extended Attributes Abuse |  | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1574 Hijack Execution Flow | [DET0218](https://attack.mitre.org/detectionstrategies/DET0218) Detection Strategy for Hijack Execution Flow across OS platforms. | 37 | 56 | 11 |  |  |  |  |  |  |  | 90 |
-| T1574.001 DLL | [DET0201](https://attack.mitre.org/detectionstrategies/DET0201) Detection Strategy for Hijack Execution Flow for DLLs | 111 |  |  |  |  |  |  |  |  |  | 112 |
+| T1574.001 DLL | [DET0201](https://attack.mitre.org/detectionstrategies/DET0201) Detection Strategy for Hijack Execution Flow for DLLs | 112 |  |  |  |  |  |  |  |  |  | 113 |
 | T1574.004 Dylib Hijacking | [DET0152](https://attack.mitre.org/detectionstrategies/DET0152) Detection Strategy for Hijack Execution Flow: Dylib Hijacking |  |  | **0** |  |  |  |  |  |  |  | **0** |
 | T1574.005 Executable Installer File Permissions Weakness | [DET0038](https://attack.mitre.org/detectionstrategies/DET0038) Detection Strategy for Hijack Execution Flow using Executable Installer File Permissions Weakness | 2 |  |  |  |  |  |  |  |  |  | 2 |
 | T1574.006 Dynamic Linker Hijacking | [DET0435](https://attack.mitre.org/detectionstrategies/DET0435) Detection Strategy for Hijack Execution Flow: Dynamic Linker Hijacking |  | 25 | 7 |  |  |  |  |  |  |  | 28 |
@@ -266,7 +266,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 2140 |
+| platform+data component | 2146 |
 | platform | 269 |
 | data component | 23 |
 | technique only | 446 |

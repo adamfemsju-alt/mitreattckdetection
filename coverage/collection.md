@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Collection.csv` and MITRE ATT&CK Ente
 
 - Detection strategies with at least one rule: **34 of 41**
 - Analytics (strategy x platform) with at least one rule: **79 of 115**
-- Rules that map to a Collection strategy: 494 of 503
+- Rules that map to a Collection strategy: 495 of 504
 
 ## Per platform
 
@@ -25,7 +25,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 
 | Technique | Detection strategy | Windows | Linux | macOS | ESXi | Network Devices | IaaS | SaaS | Office Suite | Strategy |
 |---|---|---|---|---|---|---|---|---|---|---|
-| T1005 Data from Local System | [DET0380](https://attack.mitre.org/detectionstrategies/DET0380) Detection of Local Data Collection Prior to Exfiltration | 24 | 26 | 14 | **0** | 1 |  |  |  | 61 |
+| T1005 Data from Local System | [DET0380](https://attack.mitre.org/detectionstrategies/DET0380) Detection of Local Data Collection Prior to Exfiltration | 25 | 27 | 15 | **0** | 1 |  |  |  | 62 |
 | T1025 Data from Removable Media | [DET0511](https://attack.mitre.org/detectionstrategies/DET0511) Detection of Data Access and Collection from Removable Media | 4 | 3 | 3 |  |  |  |  |  | 4 |
 | T1039 Data from Network Shared Drive | [DET0410](https://attack.mitre.org/detectionstrategies/DET0410) Detection Strategy for Data from Network Shared Drive | 8 | **0** | **0** |  |  |  |  |  | 14 |
 | T1056 Input Capture | [DET0102](https://attack.mitre.org/detectionstrategies/DET0102) Behavioral Detection of Input Capture Across Platforms | 2 | 2 | 3 |  | 2 |  |  |  | 9 |
@@ -101,7 +101,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 275 |
+| platform+data component | 276 |
 | platform | 96 |
 | data component | 32 |
 | technique only | 98 |

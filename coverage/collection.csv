@@ -1,9 +1,9 @@
 Technique ID,Technique Name,Detection Strategy ID,Detection Strategy,Analytic ID,Platform,Analytic Data Components,Rules (analytic),Rules (strategy),Rules by Source,Status
-T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,AN1070,Windows,"Process Creation, File Creation",24,61,Anvilogic Forge: 4; Elastic Detection Rules: 8; Sigma Rules: 8; Splunk Security Content: 4,Covered
-T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,AN1071,Linux,"File Access, Process Creation",26,61,Elastic Detection Rules: 20; Sigma Rules: 1; Splunk Security Content: 4; ThreatDefence Agentic: 1,Covered
-T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,AN1072,macOS,"Process Creation, File Access",14,61,Elastic Detection Rules: 10; Splunk Security Content: 4,Covered
-T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,AN1074,ESXi,"File Access, Command Execution",0,61,,Gap (strategy covered)
-T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,AN1073,Network Devices,Command Execution,1,61,Sigma Rules: 1,Covered
+T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,AN1070,Windows,"Process Creation, File Creation",25,62,Anvilogic Forge: 4; Elastic Detection Rules: 8; Sigma Rules: 8; Splunk Security Content: 5,Covered
+T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,AN1071,Linux,"File Access, Process Creation",27,62,Elastic Detection Rules: 20; Sigma Rules: 1; Splunk Security Content: 5; ThreatDefence Agentic: 1,Covered
+T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,AN1072,macOS,"Process Creation, File Access",15,62,Elastic Detection Rules: 10; Splunk Security Content: 5,Covered
+T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,AN1074,ESXi,"File Access, Command Execution",0,62,,Gap (strategy covered)
+T1005,Data from Local System,DET0380,Detection of Local Data Collection Prior to Exfiltration,AN1073,Network Devices,Command Execution,1,62,Sigma Rules: 1,Covered
 T1025,Data from Removable Media,DET0511,Detection of Data Access and Collection from Removable Media,AN1410,Windows,"File Access, Drive Creation, Process Creation",4,4,Anvilogic Forge: 1; Splunk Security Content: 3,Covered
 T1025,Data from Removable Media,DET0511,Detection of Data Access and Collection from Removable Media,AN1411,Linux,"File Access, Drive Creation, Process Creation",3,4,Splunk Security Content: 3,Covered
 T1025,Data from Removable Media,DET0511,Detection of Data Access and Collection from Removable Media,AN1412,macOS,"Drive Creation, File Access, Process Creation",3,4,Splunk Security Content: 3,Covered

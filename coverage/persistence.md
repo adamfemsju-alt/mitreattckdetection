@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Persistence.csv` and MITRE ATT&CK Ent
 
 - Detection strategies with at least one rule: **103 of 113**
 - Analytics (strategy x platform) with at least one rule: **192 of 253**
-- Rules that map to a Persistence strategy: 2469 of 2699
+- Rules that map to a Persistence strategy: 2475 of 2705
 
 ## Per platform
 
@@ -36,7 +36,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1053 Scheduled Task/Job | [DET0094](https://attack.mitre.org/detectionstrategies/DET0094) Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse | 41 | 22 | 11 | **0** |  | 6 |  |  |  |  | 71 |
 | T1053.002 At | [DET0333](https://attack.mitre.org/detectionstrategies/DET0333) Cross-Platform Detection of Scheduled Task/Job Abuse via `at` Utility | 7 | 10 | 4 |  |  |  |  |  |  |  | 18 |
 | T1053.003 Cron | [DET0290](https://attack.mitre.org/detectionstrategies/DET0290) Cross-Platform Detection of Cron Job Abuse for Persistence and Execution |  | 24 | 4 | **0** |  |  |  |  |  |  | 37 |
-| T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 92 |  |  |  |  |  |  |  |  |  | 97 |
+| T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 97 |  |  |  |  |  |  |  |  |  | 102 |
 | T1053.006 Systemd Timers | [DET0231](https://attack.mitre.org/detectionstrategies/DET0231) Behavioral Detection of Systemd Timer Abuse for Scheduled Execution |  | 6 |  |  |  |  |  |  |  |  | 6 |
 | T1053.007 Container Orchestration Job | [DET0206](https://attack.mitre.org/detectionstrategies/DET0206) Detection of Malicious Kubernetes CronJob Scheduling |  |  |  |  |  | 4 |  |  |  |  | 5 |
 | T1078 Valid Accounts | [DET0560](https://attack.mitre.org/detectionstrategies/DET0560) Detection of Valid Account Abuse Across Platforms | 59 | 32 | 28 |  |  | 14 |  |  |  | 150 | 472 |
@@ -52,10 +52,10 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1098.005 Device Registration | [DET0036](https://attack.mitre.org/detectionstrategies/DET0036) Suspicious Device Registration via Entra ID or MFA Platform | **0** |  |  |  |  |  |  |  |  | 22 | 36 |
 | T1098.006 Additional Container Cluster Roles | [DET0572](https://attack.mitre.org/detectionstrategies/DET0572) Suspicious RoleBinding or ClusterRoleBinding Assignment in Kubernetes |  |  |  |  |  | 33 |  |  |  |  | 33 |
 | T1098.007 Additional Local or Domain Groups | [DET0310](https://attack.mitre.org/detectionstrategies/DET0310) Suspicious Addition to Local or Domain Groups | 3 | 3 | 2 |  |  |  |  |  |  |  | 9 |
-| T1112 Modify Registry | [DET0280](https://attack.mitre.org/detectionstrategies/DET0280) Behavior-Based Registry Modification Detection on Windows | 230 |  |  |  |  |  |  |  |  |  | 247 |
+| T1112 Modify Registry | [DET0280](https://attack.mitre.org/detectionstrategies/DET0280) Behavior-Based Registry Modification Detection on Windows | 231 |  |  |  |  |  |  |  |  |  | 248 |
 | T1133 External Remote Services | [DET0354](https://attack.mitre.org/detectionstrategies/DET0354) Behavior-chain detection for T1133 External Remote Services across Windows, Linux, macOS, Containers | 71 | 58 | 54 |  |  | 43 |  |  |  |  | 102 |
 | T1136 Create Account | [DET0583](https://attack.mitre.org/detectionstrategies/DET0583) Detection Strategy for T1136 - Create Account across platforms | 8 | 10 | 5 |  |  |  | 19 |  |  | 13 | 63 |
-| T1136.001 Local Account | [DET0447](https://attack.mitre.org/detectionstrategies/DET0447) T1136.001 Detection Strategy - Local Account Creation Across Platforms | 24 | 11 | 12 | **0** | 3 | **0** |  |  |  |  | 50 |
+| T1136.001 Local Account | [DET0447](https://attack.mitre.org/detectionstrategies/DET0447) T1136.001 Detection Strategy - Local Account Creation Across Platforms | 25 | 11 | 13 | **0** | 3 | **0** |  |  |  |  | 51 |
 | T1136.002 Domain Account | [DET0003](https://attack.mitre.org/detectionstrategies/DET0003) T1136.002 Detection Strategy - Domain Account Creation Across Platforms | 17 | 6 | 5 |  |  |  |  |  |  |  | 22 |
 | T1136.003 Cloud Account | [DET0319](https://attack.mitre.org/detectionstrategies/DET0319) Detection Strategy for T1136.003 - Cloud Account Creation across IaaS, IdP, SaaS, Office |  |  |  |  |  |  | 17 | 6 | 1 | 10 | 48 |
 | T1137 Office Application Startup | [DET0398](https://attack.mitre.org/detectionstrategies/DET0398) Detect Office Startup-Based Persistence via Macros, Forms, and Registry Hooks | 16 |  |  |  |  |  |  |  | 2 |  | 18 |
@@ -112,7 +112,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1546.017 Udev Rules | [DET0375](https://attack.mitre.org/detectionstrategies/DET0375) Detection Strategy for T1546.017 - Udev Rules (Linux) |  | 3 |  |  |  |  |  |  |  |  | 3 |
 | T1546.018 Python Startup Hooks | [DET0258](https://attack.mitre.org/detectionstrategies/DET0258) Linux Python Startup Hook Persistence via .pth and Customize Files (T1546.018) |  | 2 |  |  |  |  |  |  |  |  | 2 |
 | T1547 Boot or Logon Autostart Execution | [DET0274](https://attack.mitre.org/detectionstrategies/DET0274) Boot or Logon Autostart Execution Detection Strategy | 37 | 25 | 14 |  |  |  |  |  |  |  | 67 |
-| T1547.001 Registry Run Keys / Startup Folder | [DET0365](https://attack.mitre.org/detectionstrategies/DET0365) Detect Registry and Startup Folder Persistence (Windows) | 76 |  |  |  |  |  |  |  |  |  | 85 |
+| T1547.001 Registry Run Keys / Startup Folder | [DET0365](https://attack.mitre.org/detectionstrategies/DET0365) Detect Registry and Startup Folder Persistence (Windows) | 79 |  |  |  |  |  |  |  |  |  | 88 |
 | T1547.002 Authentication Package | [DET0207](https://attack.mitre.org/detectionstrategies/DET0207) Detect LSA Authentication Package Persistence via Registry and LSASS DLL Load | 7 |  |  |  |  |  |  |  |  |  | 12 |
 | T1547.003 Time Providers | [DET0122](https://attack.mitre.org/detectionstrategies/DET0122) Detect Abuse of Windows Time Providers for Persistence | 3 |  |  |  |  |  |  |  |  |  | 3 |
 | T1547.004 Winlogon Helper DLL | [DET0404](https://attack.mitre.org/detectionstrategies/DET0404) Detect Winlogon Helper DLL Abuse via Registry and Process Artifacts on Windows | 7 |  |  |  |  |  |  |  |  |  | 10 |
@@ -126,7 +126,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1547.013 XDG Autostart Entries | [DET0390](https://attack.mitre.org/detectionstrategies/DET0390) Linux Detection Strategy for T1547.013 - XDG Autostart Entries |  | 5 |  |  |  |  |  |  |  |  | 5 |
 | T1547.014 Active Setup | [DET0312](https://attack.mitre.org/detectionstrategies/DET0312) Detect Active Setup Persistence via StubPath Execution | 4 |  |  |  |  |  |  |  |  |  | 4 |
 | T1547.015 Login Items | [DET0121](https://attack.mitre.org/detectionstrategies/DET0121) Detection Strategy for T1547.015 – Login Items on macOS |  |  | 1 |  |  |  |  |  |  |  | 2 |
-| T1554 Compromise Host Software Binary | [DET0336](https://attack.mitre.org/detectionstrategies/DET0336) Detect Compromise of Host Software Binaries | 10 | 8 | 4 | **0** |  |  |  |  |  |  | 19 |
+| T1554 Compromise Host Software Binary | [DET0336](https://attack.mitre.org/detectionstrategies/DET0336) Detect Compromise of Host Software Binaries | 10 | 8 | 4 | **0** |  |  |  |  |  |  | 17 |
 | T1556 Modify Authentication Process | [DET0104](https://attack.mitre.org/detectionstrategies/DET0104) Detect Modification of Authentication Processes Across Platforms | 10 | 14 | 1 |  |  |  | 38 |  |  | 57 | 111 |
 | T1556.001 Domain Controller Authentication | [DET0271](https://attack.mitre.org/detectionstrategies/DET0271) Detect Domain Controller Authentication Process Modification (Skeleton Key) | **0** |  |  |  |  |  |  |  |  |  | **0** |
 | T1556.002 Password Filter DLL | [DET0472](https://attack.mitre.org/detectionstrategies/DET0472) Detect Malicious Password Filter DLL Registration | 5 |  |  |  |  |  |  |  |  |  | 7 |
@@ -194,10 +194,10 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1687 |
+| platform+data component | 1695 |
 | platform | 409 |
 | data component | 81 |
-| technique only | 461 |
+| technique only | 459 |
 | no strategy | 61 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

@@ -28,8 +28,8 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | T1485 Data Destruction | [DET0146](https://attack.mitre.org/detectionstrategies/DET0146) Detection of Data Destruction Across Platforms via Mass Overwrite and Deletion Patterns | 38 | 27 | **0** | **0** |  | **0** | 73 |  |  | 142 |
 | T1485.001 Lifecycle-Triggered Deletion | [DET0041](https://attack.mitre.org/detectionstrategies/DET0041) Detection of Lifecycle Policy Modifications for Triggered Deletion in IaaS Cloud Storage |  |  |  |  |  |  | 3 |  |  | 5 |
-| T1486 Data Encrypted for Impact | [DET0215](https://attack.mitre.org/detectionstrategies/DET0215) Detection of Multi-Platform File Encryption for Impact | 17 | 12 | 7 | **0** |  |  | 18 |  |  | 53 |
-| T1489 Service Stop | [DET0021](https://attack.mitre.org/detectionstrategies/DET0021) Behavioral Detection for Service Stop across Platforms | 34 | 28 | 18 | **0** |  |  |  |  |  | 71 |
+| T1486 Data Encrypted for Impact | [DET0215](https://attack.mitre.org/detectionstrategies/DET0215) Detection of Multi-Platform File Encryption for Impact | 18 | 13 | 8 | **0** |  |  | 18 |  |  | 54 |
+| T1489 Service Stop | [DET0021](https://attack.mitre.org/detectionstrategies/DET0021) Behavioral Detection for Service Stop across Platforms | 33 | 27 | 17 | **0** |  |  |  |  |  | 70 |
 | T1490 Inhibit System Recovery | [DET0329](https://attack.mitre.org/detectionstrategies/DET0329) Behavioral Detection for T1490 - Inhibit System Recovery | 42 | 15 |  | **0** | 1 |  | 30 |  |  | 80 |
 | T1491 Defacement | [DET0238](https://attack.mitre.org/detectionstrategies/DET0238) Defacement via File and Web Content Modification Across Platforms | 2 | 2 | 2 | **0** |  |  | 1 |  |  | 3 |
 | T1491.001 Internal Defacement | [DET0082](https://attack.mitre.org/detectionstrategies/DET0082) Internal Website and System Content Defacement via UI or Messaging Modifications | 4 | **0** | **0** | **0** |  |  |  |  |  | 4 |
