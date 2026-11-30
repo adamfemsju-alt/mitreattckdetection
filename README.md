@@ -25,6 +25,29 @@ GitHub Action. To add a tactic, add a `<tactic>|<CSV file>` line to `TACTICS` in
 `.github/workflows/update-detections.yml` (and, if new log sources show up in its
 coverage view, extend `LOG_SOURCE_RULES` in `scripts/attack_mapping.py`).
 
+## Dashboard data
+
+`scripts/dashboard_data.py` runs in the same workflow, right after the coverage views are
+built, and writes summary CSVs for the coverage dashboard to `dashboard/`:
+
+| File | One row per |
+|---|---|
+| `dashboard/tactics.csv` | tactic: strategies, analytics and rules, covered and total |
+| `dashboard/platforms.csv` | tactic x platform: analytics with a rule, of all analytics |
+| `dashboard/sources.csv` | tactic x source: number of rules |
+| `dashboard/strategies.csv` | tactic x detection strategy: rules, analytics with a rule, platforms without a rule, status |
+| `dashboard/unique_rules.csv` | source: unique rule ids over all tactics |
+
+Run it locally with `python scripts/dashboard_data.py`.
+
+## Deployed rules
+
+To see coverage for the rules you actually run, list them in `deployed/deployed_rules.csv`
+(by rule ID, or by title). `scripts/deployed_coverage.py` then writes a coverage view per tactic
+counting only those rules to `coverage/deployed/`, a public-vs-deployed summary to
+`dashboard/deployed_tactics.csv`, and `deployed/match_report.csv` showing list entries that
+matched no rule. See [deployed/README.md](deployed/README.md). The workflow runs it on every refresh.
+
 ## Sources
 
 | Source | Repository | Files read |

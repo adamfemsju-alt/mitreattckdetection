@@ -1,0 +1,121 @@
+tactic,platform,analytics,covered
+Reconnaissance,PRE,46,5
+Resource Development,PRE,51,0
+Initial Access,Windows,21,15
+Initial Access,Linux,20,13
+Initial Access,macOS,19,12
+Initial Access,ESXi,3,1
+Initial Access,Network Devices,3,1
+Initial Access,Containers,3,3
+Initial Access,IaaS,3,3
+Initial Access,SaaS,3,3
+Initial Access,Office Suite,3,3
+Initial Access,Identity Provider,8,6
+Execution,Windows,44,39
+Execution,Linux,27,25
+Execution,macOS,28,23
+Execution,ESXi,7,0
+Execution,Network Devices,5,3
+Execution,Containers,6,5
+Execution,IaaS,4,4
+Execution,SaaS,5,2
+Execution,Office Suite,1,0
+Persistence,Windows,79,66
+Persistence,Linux,47,41
+Persistence,macOS,46,35
+Persistence,ESXi,12,1
+Persistence,Network Devices,12,3
+Persistence,Containers,9,8
+Persistence,IaaS,12,12
+Persistence,SaaS,8,7
+Persistence,Office Suite,15,7
+Persistence,Identity Provider,13,12
+Privilege Escalation,Windows,63,57
+Privilege Escalation,Linux,33,31
+Privilege Escalation,macOS,33,30
+Privilege Escalation,ESXi,9,0
+Privilege Escalation,Network Devices,4,0
+Privilege Escalation,Containers,8,8
+Privilege Escalation,IaaS,7,7
+Privilege Escalation,SaaS,4,4
+Privilege Escalation,Office Suite,5,3
+Privilege Escalation,Identity Provider,11,10
+Stealth,Windows,132,93
+Stealth,Linux,83,51
+Stealth,macOS,77,39
+Stealth,ESXi,13,0
+Stealth,Network Devices,13,3
+Stealth,Containers,6,5
+Stealth,IaaS,3,3
+Stealth,SaaS,7,1
+Stealth,Office Suite,8,5
+Stealth,Identity Provider,4,2
+Defense Impairment,Windows,30,24
+Defense Impairment,Linux,15,12
+Defense Impairment,macOS,18,12
+Defense Impairment,ESXi,4,0
+Defense Impairment,Network Devices,13,3
+Defense Impairment,Containers,1,0
+Defense Impairment,IaaS,15,14
+Defense Impairment,SaaS,5,2
+Defense Impairment,Office Suite,3,1
+Defense Impairment,Identity Provider,7,7
+Credential Access,Windows,52,43
+Credential Access,Linux,38,27
+Credential Access,macOS,36,25
+Credential Access,Network Devices,12,6
+Credential Access,Containers,6,4
+Credential Access,IaaS,15,14
+Credential Access,SaaS,15,10
+Credential Access,Office Suite,10,4
+Credential Access,Identity Provider,17,15
+Discovery,Windows,42,37
+Discovery,Linux,38,27
+Discovery,macOS,38,27
+Discovery,ESXi,14,1
+Discovery,Network Devices,10,10
+Discovery,Containers,2,2
+Discovery,IaaS,14,13
+Discovery,SaaS,6,5
+Discovery,Office Suite,6,2
+Discovery,Identity Provider,5,4
+Lateral Movement,Windows,17,16
+Lateral Movement,Linux,11,9
+Lateral Movement,macOS,10,7
+Lateral Movement,ESXi,4,3
+Lateral Movement,Network Devices,1,0
+Lateral Movement,Containers,2,2
+Lateral Movement,IaaS,6,6
+Lateral Movement,SaaS,7,6
+Lateral Movement,Office Suite,6,1
+Lateral Movement,Identity Provider,3,2
+Collection,Windows,32,27
+Collection,Linux,27,19
+Collection,macOS,27,17
+Collection,ESXi,4,0
+Collection,Network Devices,8,5
+Collection,IaaS,4,4
+Collection,SaaS,8,3
+Collection,Office Suite,5,4
+Command and Control,Windows,45,29
+Command and Control,Linux,45,31
+Command and Control,macOS,45,28
+Command and Control,ESXi,31,18
+Command and Control,Network Devices,18,13
+Exfiltration,Windows,18,14
+Exfiltration,Linux,18,11
+Exfiltration,macOS,17,13
+Exfiltration,ESXi,10,5
+Exfiltration,Network Devices,2,2
+Exfiltration,IaaS,3,3
+Exfiltration,SaaS,4,3
+Exfiltration,Office Suite,1,1
+Impact,Windows,30,19
+Impact,Linux,30,18
+Impact,macOS,28,11
+Impact,ESXi,8,0
+Impact,Network Devices,6,5
+Impact,Containers,5,1
+Impact,IaaS,15,12
+Impact,SaaS,5,2
+Impact,Office Suite,3,0
