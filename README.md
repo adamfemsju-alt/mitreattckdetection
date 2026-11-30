@@ -20,7 +20,7 @@ One CSV per ATT&CK tactic lists the public detection rules that cover it:
 | Reconnaissance (TA0043) | `MITRE ATT&CK Detection Rules - Reconnaissance.csv` | [coverage/reconnaissance.md](coverage/reconnaissance.md) |
 | Resource Development (TA0042) | `MITRE ATT&CK Detection Rules - Resource Development.csv` | [coverage/resource-development.md](coverage/resource-development.md) |
 
-They are refreshed automatically every day at 06:00 Swedish time by a
+They are refreshed automatically four times a day, at 06:00, 12:00, 18:00 and 23:59 Swedish time, by a
 GitHub Action. To add a tactic, add a `<tactic>|<CSV file>` line to `TACTICS` in
 `.github/workflows/update-detections.yml` (and, if new log sources show up in its
 coverage view, extend `LOG_SOURCE_RULES` in `scripts/attack_mapping.py`).
@@ -65,7 +65,7 @@ top 20 (from MITRE campaign C0062, Elastic Security Labs, CSA, Google GTIG and T
 `group` column tells the two apart. Each row has a rank, focus sub-techniques and the
 sources that support it. Edit the file to change the list. It drives:
 
-- `dashboard/priority.csv`, rebuilt every day, for the "Prioriterade" sheet tab,
+- `dashboard/priority.csv`, rebuilt on every refresh, for the "Prioriterade" sheet tab,
 - the "Prioriterade tekniker" section at the top of the daily e-mail report:
   rules before and after per technique, new/changed/removed rules, and focus sub-techniques
   without any rule.
@@ -177,9 +177,8 @@ The workflow can also be started by hand under **Actions → Update detection ru
 
 ## E-mail report
 
-The change report is not sent from GitHub. A scheduled Claude task runs every day
-shortly after the 06:00 update (06:43). It compares each tactic's CSV on `main` with the CSV as
-it was before the update, builds the report with `scripts/change_email.py` and sends it
-through the Gmail connector. The report includes a section on changed coverage per
+The scheduled e-mail report is switched off (30 Nov 2026). `scripts/change_email.py` is kept:
+it compares each tactic's CSV with an earlier version and builds an HTML/text report, so
+sending can be switched on again. The report includes a section on changed coverage per
 detection strategy (strategies or platforms that gained their first rule or lost their
 last one); choose tactics with `--coverage-tactic` (default `command-and-control`).
