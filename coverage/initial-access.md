@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Initial Access.csv` and MITRE ATT&CK 
 
 - Detection strategies with at least one rule: **18 of 22**
 - Analytics (strategy x platform) with at least one rule: **60 of 86**
-- Rules that map to a Initial Access strategy: 1237 of 1251
+- Rules that map to a Initial Access strategy: 1281 of 1295
 
 ## Per platform
 
@@ -31,11 +31,11 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1078.001 Default Accounts | [DET0465](https://attack.mitre.org/detectionstrategies/DET0465) Detection of Default Account Abuse Across Platforms | 5 | 2 |  | **0** | **0** |  |  |  |  | **0** | 21 |
 | T1078.002 Domain Accounts | [DET0210](https://attack.mitre.org/detectionstrategies/DET0210) Abuse of Domain Accounts | 24 | **0** | **0** | **0** |  |  |  |  |  |  | 28 |
 | T1078.003 Local Accounts | [DET0407](https://attack.mitre.org/detectionstrategies/DET0407) Detection of Local Account Abuse for Initial Access and Persistence | 9 | 7 | 13 |  |  |  |  |  |  |  | 28 |
-| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 199 | 36 | 11 | 138 | 260 |
+| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 201 | 36 | 11 | 140 | 263 |
 | T1091 Replication Through Removable Media | [DET0301](https://attack.mitre.org/detectionstrategies/DET0301) Removable Media Execution Chain Detection via File and Process Activity | 9 |  |  |  |  |  |  |  |  |  | 9 |
-| T1133 External Remote Services | [DET0354](https://attack.mitre.org/detectionstrategies/DET0354) Behavior-chain detection for T1133 External Remote Services across Windows, Linux, macOS, Containers | 70 | 57 | 54 |  |  | 42 |  |  |  |  | 101 |
+| T1133 External Remote Services | [DET0354](https://attack.mitre.org/detectionstrategies/DET0354) Behavior-chain detection for T1133 External Remote Services across Windows, Linux, macOS, Containers | 71 | 58 | 54 |  |  | 43 |  |  |  |  | 102 |
 | T1189 Drive-by Compromise | [DET0176](https://attack.mitre.org/detectionstrategies/DET0176) Drive-by Compromise — Behavior-based, Multi-platform Detection Strategy (T1189) | 11 | 7 | 9 |  |  |  |  |  |  | 1 | 14 |
-| T1190 Exploit Public-Facing Application | [DET0080](https://attack.mitre.org/detectionstrategies/DET0080) Exploit Public-Facing Application – multi-signal correlation (request → error → post-exploit process/egress) | 259 | 256 | 229 | 183 | 183 | 189 | 190 |  |  |  | 322 |
+| T1190 Exploit Public-Facing Application | [DET0080](https://attack.mitre.org/detectionstrategies/DET0080) Exploit Public-Facing Application – multi-signal correlation (request → error → post-exploit process/egress) | 291 | 296 | 268 | 222 | 222 | 228 | 229 |  |  |  | 362 |
 | T1195 Supply Chain Compromise | [DET0537](https://attack.mitre.org/detectionstrategies/DET0537) Behavioral detection for Supply Chain Compromise (package/update tamper → install → first-run) | 33 | 29 | 27 |  |  |  |  |  |  |  | 60 |
 | T1195.001 Compromise Software Dependencies and Development Tools | [DET0009](https://attack.mitre.org/detectionstrategies/DET0009) Supply-chain tamper in dependencies/dev-tools (manager→write/install→first-run→egress) | 5 | 5 | 6 |  |  |  |  |  |  |  | 12 |
 | T1195.002 Compromise Software Supply Chain | [DET0309](https://attack.mitre.org/detectionstrategies/DET0309) Compromised software/update chain (installer/write → first-run/child → egress/signature anomaly) | 18 | 13 | 10 |  |  |  |  |  |  |  | 40 |
@@ -72,9 +72,9 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 712 |
-| platform | 47 |
-| data component | 232 |
+| platform+data component | 715 |
+| platform | 48 |
+| data component | 272 |
 | technique only | 251 |
 | no strategy | 9 |
 

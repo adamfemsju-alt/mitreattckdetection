@@ -350,6 +350,8 @@ def main():
                    help="lista över prioriterade tekniker (tom sträng stänger av sektionen)")
     p.add_argument("--coverage-tactic", action="append",
                    help="taktik (short name) för täckning per detection strategy; kan anges flera gånger (standard: taktikerna i CSV-namnen)")
+    p.add_argument("--exclude-source", action="append", default=[], metavar="SOURCE",
+                   help='utelämna regler från en källa, t.ex. "ThreatDefence Agentic"; kan anges flera gånger')
     args = p.parse_args()
     if len(args.files) % 2:
         p.error("ange CSV:erna parvis: GAMMAL NY [GAMMAL2 NY2 ...]")
@@ -365,7 +367,9 @@ def main():
             if short and short not in args.coverage_tactic:
                 args.coverage_tactic.append(short)
         args.coverage_tactic = args.coverage_tactic or ["command-and-control"]
-    subject, h, t, n = build(load(*args.old), load(*args.new), attack, args)
+    skip = {x.strip() for x in args.exclude_source}
+    keep = lambda rows: {k: r for k, r in rows.items() if k[0] not in skip}
+    subject, h, t, n = build(keep(load(*args.old)), keep(load(*args.new)), attack, args)
     out = pathlib.Path(args.out); out.parent.mkdir(parents=True, exist_ok=True)
     out.with_suffix(".html").write_text(h, encoding="utf-8")
     out.with_suffix(".txt").write_text(t, encoding="utf-8")

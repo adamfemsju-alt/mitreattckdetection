@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Privilege Escalation.csv` and MITRE A
 
 - Detection strategies with at least one rule: **90 of 96**
 - Analytics (strategy x platform) with at least one rule: **150 of 177**
-- Rules that map to a Privilege Escalation strategy: 2374 of 2551
+- Rules that map to a Privilege Escalation strategy: 2392 of 2569
 
 ## Per platform
 
@@ -35,8 +35,8 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1037.005 Startup Items | [DET0429](https://attack.mitre.org/detectionstrategies/DET0429) Detect Modification of macOS Startup Items |  |  | 3 |  |  |  |  |  |  |  | 3 |
 | T1053 Scheduled Task/Job | [DET0094](https://attack.mitre.org/detectionstrategies/DET0094) Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse | 41 | 22 | 11 | **0** |  | 6 |  |  |  |  | 71 |
 | T1053.002 At | [DET0333](https://attack.mitre.org/detectionstrategies/DET0333) Cross-Platform Detection of Scheduled Task/Job Abuse via `at` Utility | 7 | 10 | 4 |  |  |  |  |  |  |  | 18 |
-| T1053.003 Cron | [DET0290](https://attack.mitre.org/detectionstrategies/DET0290) Cross-Platform Detection of Cron Job Abuse for Persistence and Execution |  | 22 | 4 | **0** |  |  |  |  |  |  | 35 |
-| T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 87 |  |  |  |  |  |  |  |  |  | 92 |
+| T1053.003 Cron | [DET0290](https://attack.mitre.org/detectionstrategies/DET0290) Cross-Platform Detection of Cron Job Abuse for Persistence and Execution |  | 24 | 4 | **0** |  |  |  |  |  |  | 37 |
+| T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 92 |  |  |  |  |  |  |  |  |  | 97 |
 | T1053.006 Systemd Timers | [DET0231](https://attack.mitre.org/detectionstrategies/DET0231) Behavioral Detection of Systemd Timer Abuse for Scheduled Execution |  | 6 |  |  |  |  |  |  |  |  | 6 |
 | T1053.007 Container Orchestration Job | [DET0206](https://attack.mitre.org/detectionstrategies/DET0206) Detection of Malicious Kubernetes CronJob Scheduling |  |  |  |  |  | 4 |  |  |  |  | 5 |
 | T1055 Process Injection | [DET0508](https://attack.mitre.org/detectionstrategies/DET0508) Behavioral Detection of Process Injection Across Platforms | 92 | 7 | 31 |  |  |  |  |  |  |  | 113 |
@@ -57,11 +57,11 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1078.001 Default Accounts | [DET0465](https://attack.mitre.org/detectionstrategies/DET0465) Detection of Default Account Abuse Across Platforms | 5 | 2 |  | **0** | **0** |  |  |  |  | **0** | 21 |
 | T1078.002 Domain Accounts | [DET0210](https://attack.mitre.org/detectionstrategies/DET0210) Abuse of Domain Accounts | 24 | **0** | **0** | **0** |  |  |  |  |  |  | 28 |
 | T1078.003 Local Accounts | [DET0407](https://attack.mitre.org/detectionstrategies/DET0407) Detection of Local Account Abuse for Initial Access and Persistence | 9 | 7 | 13 |  |  |  |  |  |  |  | 28 |
-| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 199 | 36 | 11 | 138 | 260 |
+| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 201 | 36 | 11 | 140 | 263 |
 | T1098 Account Manipulation | [DET0096](https://attack.mitre.org/detectionstrategies/DET0096) Account Manipulation Behavior Chain Detection | 59 | 17 | 4 | **0** |  |  |  | 67 |  | 76 | 402 |
-| T1098.001 Additional Cloud Credentials | [DET0531](https://attack.mitre.org/detectionstrategies/DET0531) Detection Strategy for Additional Cloud Credentials in IaaS/IdP/SaaS |  |  |  |  |  |  | 32 | 13 |  | 17 | 48 |
+| T1098.001 Additional Cloud Credentials | [DET0531](https://attack.mitre.org/detectionstrategies/DET0531) Detection Strategy for Additional Cloud Credentials in IaaS/IdP/SaaS |  |  |  |  |  |  | 33 | 13 |  | 18 | 49 |
 | T1098.002 Additional Email Delegate Permissions | [DET0373](https://attack.mitre.org/detectionstrategies/DET0373) Detection Strategy for Addition of Email Delegate Permissions | 1 |  |  |  |  |  |  |  | 1 |  | 8 |
-| T1098.003 Additional Cloud Roles | [DET0277](https://attack.mitre.org/detectionstrategies/DET0277) Detection Strategy for Role Addition to Cloud Accounts |  |  |  |  |  |  | 45 |  | 2 | 35 | 79 |
+| T1098.003 Additional Cloud Roles | [DET0277](https://attack.mitre.org/detectionstrategies/DET0277) Detection Strategy for Role Addition to Cloud Accounts |  |  |  |  |  |  | 46 |  | 2 | 36 | 80 |
 | T1098.004 SSH Authorized Keys | [DET0126](https://attack.mitre.org/detectionstrategies/DET0126) Detection Strategy for SSH Key Injection in Authorized Keys |  | 13 | 6 | **0** | **0** |  | 1 |  |  |  | 20 |
 | T1098.005 Device Registration | [DET0036](https://attack.mitre.org/detectionstrategies/DET0036) Suspicious Device Registration via Entra ID or MFA Platform | **0** |  |  |  |  |  |  |  |  | 22 | 36 |
 | T1098.006 Additional Container Cluster Roles | [DET0572](https://attack.mitre.org/detectionstrategies/DET0572) Suspicious RoleBinding or ClusterRoleBinding Assignment in Kubernetes |  |  |  |  |  | 33 |  |  |  |  | 33 |
@@ -76,8 +76,8 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1484.001 Group Policy Modification | [DET0305](https://attack.mitre.org/detectionstrategies/DET0305) Detection of Group Policy Modifications via AD Object Changes and File Activity | 20 |  |  |  |  |  |  |  |  |  | 21 |
 | T1484.002 Trust Modification | [DET0458](https://attack.mitre.org/detectionstrategies/DET0458) Detection of Trust Relationship Modifications in Domain or Tenant Policies | **0** |  |  |  |  |  |  |  |  | 4 | 15 |
 | T1543 Create or Modify System Process | [DET0571](https://attack.mitre.org/detectionstrategies/DET0571) Detection of System Process Creation or Modification Across Platforms | 47 | 62 | 24 |  |  | 3 |  |  |  |  | 114 |
-| T1543.001 Launch Agent | [DET0434](https://attack.mitre.org/detectionstrategies/DET0434) Detection of Launch Agent Creation or Modification on macOS |  |  | 13 |  |  |  |  |  |  |  | 13 |
-| T1543.002 Systemd Service | [DET0253](https://attack.mitre.org/detectionstrategies/DET0253) Detection of Systemd Service Creation or Modification on Linux |  | 15 |  |  |  |  |  |  |  |  | 15 |
+| T1543.001 Launch Agent | [DET0434](https://attack.mitre.org/detectionstrategies/DET0434) Detection of Launch Agent Creation or Modification on macOS |  |  | 14 |  |  |  |  |  |  |  | 14 |
+| T1543.002 Systemd Service | [DET0253](https://attack.mitre.org/detectionstrategies/DET0253) Detection of Systemd Service Creation or Modification on Linux |  | 18 |  |  |  |  |  |  |  |  | 18 |
 | T1543.003 Windows Service | [DET0552](https://attack.mitre.org/detectionstrategies/DET0552) Detection of Windows Service Creation or Modification | 83 |  |  |  |  |  |  |  |  |  | 85 |
 | T1543.004 Launch Daemon | [DET0401](https://attack.mitre.org/detectionstrategies/DET0401) Detection Strategy for Launch Daemon Creation or Modification (macOS) |  |  | 10 |  |  |  |  |  |  |  | 11 |
 | T1543.005 Container Service | [DET0473](https://attack.mitre.org/detectionstrategies/DET0473) Detect persistent or elevated container services via container runtime or cluster manipulation |  |  |  |  |  | 2 |  |  |  |  | 2 |
@@ -85,7 +85,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1546.001 Change Default File Association | [DET0061](https://attack.mitre.org/detectionstrategies/DET0061) Detect Default File Association Hijack via Registry & Execution Correlation on Windows | 7 |  |  |  |  |  |  |  |  |  | 7 |
 | T1546.002 Screensaver | [DET0154](https://attack.mitre.org/detectionstrategies/DET0154) Detect Screensaver-Based Persistence via Registry and Execution Chains | 6 |  |  |  |  |  |  |  |  |  | 8 |
 | T1546.003 Windows Management Instrumentation Event Subscription | [DET0086](https://attack.mitre.org/detectionstrategies/DET0086) Detect WMI Event Subscription for Persistence via WmiPrvSE Process and MOF Compilation | 19 |  |  |  |  |  |  |  |  |  | 21 |
-| T1546.004 Unix Shell Configuration Modification | [DET0020](https://attack.mitre.org/detectionstrategies/DET0020) Detect Shell Configuration Modification for Persistence via Event-Triggered Execution |  | 13 | 6 |  |  |  |  |  |  |  | 16 |
+| T1546.004 Unix Shell Configuration Modification | [DET0020](https://attack.mitre.org/detectionstrategies/DET0020) Detect Shell Configuration Modification for Persistence via Event-Triggered Execution |  | 14 | 6 |  |  |  |  |  |  |  | 17 |
 | T1546.005 Trap | [DET0369](https://attack.mitre.org/detectionstrategies/DET0369) Detection Strategy for Event Triggered Execution via Trap (T1546.005) |  | 1 | 1 |  |  |  |  |  |  |  | 1 |
 | T1546.006 LC_LOAD_DYLIB Addition | [DET0216](https://attack.mitre.org/detectionstrategies/DET0216) Detection Strategy for LC_LOAD_DYLIB Modification in Mach-O Binaries on macOS |  |  | **0** |  |  |  |  |  |  |  | **0** |
 | T1546.007 Netsh Helper DLL | [DET0575](https://attack.mitre.org/detectionstrategies/DET0575) Detection Strategy for Netsh Helper DLL Persistence via Registry and Child Process Monitoring (Windows) | 5 |  |  |  |  |  |  |  |  |  | 5 |
@@ -101,7 +101,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1546.017 Udev Rules | [DET0375](https://attack.mitre.org/detectionstrategies/DET0375) Detection Strategy for T1546.017 - Udev Rules (Linux) |  | 3 |  |  |  |  |  |  |  |  | 3 |
 | T1546.018 Python Startup Hooks | [DET0258](https://attack.mitre.org/detectionstrategies/DET0258) Linux Python Startup Hook Persistence via .pth and Customize Files (T1546.018) |  | 2 |  |  |  |  |  |  |  |  | 2 |
 | T1547 Boot or Logon Autostart Execution | [DET0274](https://attack.mitre.org/detectionstrategies/DET0274) Boot or Logon Autostart Execution Detection Strategy | 37 | 25 | 14 |  |  |  |  |  |  |  | 67 |
-| T1547.001 Registry Run Keys / Startup Folder | [DET0365](https://attack.mitre.org/detectionstrategies/DET0365) Detect Registry and Startup Folder Persistence (Windows) | 71 |  |  |  |  |  |  |  |  |  | 80 |
+| T1547.001 Registry Run Keys / Startup Folder | [DET0365](https://attack.mitre.org/detectionstrategies/DET0365) Detect Registry and Startup Folder Persistence (Windows) | 76 |  |  |  |  |  |  |  |  |  | 85 |
 | T1547.002 Authentication Package | [DET0207](https://attack.mitre.org/detectionstrategies/DET0207) Detect LSA Authentication Package Persistence via Registry and LSASS DLL Load | 7 |  |  |  |  |  |  |  |  |  | 12 |
 | T1547.003 Time Providers | [DET0122](https://attack.mitre.org/detectionstrategies/DET0122) Detect Abuse of Windows Time Providers for Persistence | 3 |  |  |  |  |  |  |  |  |  | 3 |
 | T1547.004 Winlogon Helper DLL | [DET0404](https://attack.mitre.org/detectionstrategies/DET0404) Detect Winlogon Helper DLL Abuse via Registry and Process Artifacts on Windows | 7 |  |  |  |  |  |  |  |  |  | 10 |
@@ -122,7 +122,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1548.004 Elevated Execution with Prompt | [DET0395](https://attack.mitre.org/detectionstrategies/DET0395) macOS AuthorizationExecuteWithPrivileges Elevation Prompt Detection |  |  | 2 |  |  |  |  |  |  |  | 2 |
 | T1548.005 Temporary Elevated Cloud Access | [DET0393](https://attack.mitre.org/detectionstrategies/DET0393) Detection Strategy for Temporary Elevated Cloud Access Abuse (T1548.005) |  |  |  |  |  |  | 5 |  | **0** | 2 | 7 |
 | T1548.006 TCC Manipulation | [DET0534](https://attack.mitre.org/detectionstrategies/DET0534) TCC Database Manipulation via Launchctl and Unprotected SIP |  |  | 3 |  |  |  |  |  |  |  | 3 |
-| T1611 Escape to Host | [DET0219](https://attack.mitre.org/detectionstrategies/DET0219) Detection Strategy for Escape to Host | 2 | 29 |  | **0** |  | 39 |  |  |  |  | 68 |
+| T1611 Escape to Host | [DET0219](https://attack.mitre.org/detectionstrategies/DET0219) Detection Strategy for Escape to Host | 2 | 30 |  | **0** |  | 39 |  |  |  |  | 69 |
 
 ## Gaps
 
@@ -158,8 +158,8 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1681 |
-| platform | 371 |
+| platform+data component | 1697 |
+| platform | 373 |
 | data component | 20 |
 | technique only | 441 |
 | no strategy | 38 |

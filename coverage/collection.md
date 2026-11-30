@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Collection.csv` and MITRE ATT&CK Ente
 
 - Detection strategies with at least one rule: **34 of 41**
 - Analytics (strategy x platform) with at least one rule: **79 of 115**
-- Rules that map to a Collection strategy: 486 of 495
+- Rules that map to a Collection strategy: 494 of 503
 
 ## Per platform
 
@@ -25,16 +25,16 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 
 | Technique | Detection strategy | Windows | Linux | macOS | ESXi | Network Devices | IaaS | SaaS | Office Suite | Strategy |
 |---|---|---|---|---|---|---|---|---|---|---|
-| T1005 Data from Local System | [DET0380](https://attack.mitre.org/detectionstrategies/DET0380) Detection of Local Data Collection Prior to Exfiltration | 24 | 25 | 14 | **0** | 1 |  |  |  | 59 |
+| T1005 Data from Local System | [DET0380](https://attack.mitre.org/detectionstrategies/DET0380) Detection of Local Data Collection Prior to Exfiltration | 24 | 26 | 14 | **0** | 1 |  |  |  | 61 |
 | T1025 Data from Removable Media | [DET0511](https://attack.mitre.org/detectionstrategies/DET0511) Detection of Data Access and Collection from Removable Media | 4 | 3 | 3 |  |  |  |  |  | 4 |
 | T1039 Data from Network Shared Drive | [DET0410](https://attack.mitre.org/detectionstrategies/DET0410) Detection Strategy for Data from Network Shared Drive | 8 | **0** | **0** |  |  |  |  |  | 14 |
-| T1056 Input Capture | [DET0102](https://attack.mitre.org/detectionstrategies/DET0102) Behavioral Detection of Input Capture Across Platforms | 2 | 2 | 3 |  | 1 |  |  |  | 8 |
+| T1056 Input Capture | [DET0102](https://attack.mitre.org/detectionstrategies/DET0102) Behavioral Detection of Input Capture Across Platforms | 2 | 2 | 3 |  | 2 |  |  |  | 9 |
 | T1056.001 Keylogging | [DET0089](https://attack.mitre.org/detectionstrategies/DET0089) Behavioral Detection of Keylogging Activity Across Platforms | 4 | 1 | **0** |  | **0** |  |  |  | 5 |
 | T1056.002 GUI Input Capture | [DET0521](https://attack.mitre.org/detectionstrategies/DET0521) Behavioral Detection of Spoofed GUI Credential Prompts | 4 | 2 | 4 |  |  |  |  |  | 9 |
 | T1056.003 Web Portal Capture | [DET0480](https://attack.mitre.org/detectionstrategies/DET0480) Detection of Credential Harvesting via Web Portal Modification | **0** | **0** | **0** |  |  |  |  |  | **0** |
 | T1056.004 Credential API Hooking | [DET0139](https://attack.mitre.org/detectionstrategies/DET0139) Detection of Credential Harvesting via API Hooking | 2 | **0** | **0** |  |  |  |  |  | 4 |
 | T1074 Data Staged | [DET0014](https://attack.mitre.org/detectionstrategies/DET0014) Detection of Data Staging Prior to Exfiltration | 5 | 3 | 4 | **0** |  | 4 |  |  | 19 |
-| T1074.001 Local Data Staging | [DET0261](https://attack.mitre.org/detectionstrategies/DET0261) Detection of Local Data Staging Prior to Exfiltration | 15 | 7 | 4 | **0** |  |  |  |  | 30 |
+| T1074.001 Local Data Staging | [DET0261](https://attack.mitre.org/detectionstrategies/DET0261) Detection of Local Data Staging Prior to Exfiltration | 15 | 7 | 4 | **0** |  |  |  |  | 31 |
 | T1074.002 Remote Data Staging | [DET0071](https://attack.mitre.org/detectionstrategies/DET0071) Detection of Remote Data Staging Prior to Exfiltration | 1 | **0** | **0** | **0** |  | 2 |  |  | 3 |
 | T1113 Screen Capture | [DET0346](https://attack.mitre.org/detectionstrategies/DET0346) Detect Screen Capture via Commands and API Calls | 16 | 8 | 6 |  |  |  |  |  | 21 |
 | T1114 Email Collection | [DET0476](https://attack.mitre.org/detectionstrategies/DET0476) Email Collection via Local Email Access and Auto-Forwarding Behavior | 7 | **0** | **0** |  |  |  |  | 10 | 21 |
@@ -42,9 +42,9 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1114.002 Remote Email Collection | [DET0048](https://attack.mitre.org/detectionstrategies/DET0048) Detect Remote Email Collection via Abnormal Login and Programmatic Access | 7 |  |  |  |  |  |  | 4 | 20 |
 | T1114.003 Email Forwarding Rule | [DET0576](https://attack.mitre.org/detectionstrategies/DET0576) Email Forwarding Rule Abuse Detection Across Platforms | **0** | **0** | **0** |  |  |  |  | 7 | 15 |
 | T1115 Clipboard Data | [DET0341](https://attack.mitre.org/detectionstrategies/DET0341) Clipboard Data Access with Anomalous Context | 11 | 8 | 7 |  |  |  |  |  | 19 |
-| T1119 Automated Collection | [DET0186](https://attack.mitre.org/detectionstrategies/DET0186) Automated File and API Collection Detection Across Platforms | 12 | 5 | 3 |  |  |  | **0** |  | 23 |
+| T1119 Automated Collection | [DET0186](https://attack.mitre.org/detectionstrategies/DET0186) Automated File and API Collection Detection Across Platforms | 12 | 5 | 3 |  |  |  | **0** |  | 25 |
 | T1123 Audio Capture | [DET0221](https://attack.mitre.org/detectionstrategies/DET0221) Behavioral Detection Strategy for T1123 Audio Capture Across Windows, Linux, macOS | 5 | 2 | **0** |  |  |  |  |  | 11 |
-| T1125 Video Capture | [DET0197](https://attack.mitre.org/detectionstrategies/DET0197) Behavior-chain, platform-aware detection strategy for T1125 Video Capture | 4 | 3 | 2 |  |  |  |  |  | 6 |
+| T1125 Video Capture | [DET0197](https://attack.mitre.org/detectionstrategies/DET0197) Behavior-chain, platform-aware detection strategy for T1125 Video Capture | 4 | 4 | 2 |  |  |  |  |  | 7 |
 | T1185 Browser Session Hijacking | [DET0507](https://attack.mitre.org/detectionstrategies/DET0507) Detect browser session hijacking via privilege, handle access, and remote thread into browsers | 11 |  |  |  |  |  |  |  | 19 |
 | T1213 Data from Information Repositories | [DET0413](https://attack.mitre.org/detectionstrategies/DET0413) Abuse of Information Repositories for Data Collection | 3 | 8 | 1 |  |  |  | 27 |  | 50 |
 | T1213.001 Confluence | [DET0358](https://attack.mitre.org/detectionstrategies/DET0358) Programmatic and Excessive Access to Confluence Documentation |  |  |  |  |  |  | **0** |  | **0** |
@@ -55,7 +55,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1213.006 Databases | [DET0242](https://attack.mitre.org/detectionstrategies/DET0242) Suspicious Database Access and Dump Activity Across Environments (T1213.006) | **0** | **0** | **0** |  |  | 2 | **0** |  | 2 |
 | T1530 Data from Cloud Storage | [DET0484](https://attack.mitre.org/detectionstrategies/DET0484) Multi-Platform Cloud Storage Exfiltration Behavior Chain |  |  |  |  |  | 56 | 9 | 6 | 79 |
 | T1557 Adversary-in-the-Middle | [DET0296](https://attack.mitre.org/detectionstrategies/DET0296) Detect Adversary-in-the-Middle via Network and Configuration Anomalies | 24 | 5 | 6 |  | 9 |  |  |  | 37 |
-| T1557.001 Name Resolution Poisoning and SMB Relay | [DET0462](https://attack.mitre.org/detectionstrategies/DET0462) Detect LLMNR/NBT-NS Poisoning and SMB Relay on Windows | 24 |  |  |  |  |  |  |  | 24 |
+| T1557.001 Name Resolution Poisoning and SMB Relay | [DET0462](https://attack.mitre.org/detectionstrategies/DET0462) Detect LLMNR/NBT-NS Poisoning and SMB Relay on Windows | 24 |  |  |  |  |  |  |  | 25 |
 | T1557.002 ARP Cache Poisoning | [DET0387](https://attack.mitre.org/detectionstrategies/DET0387) Detect ARP Cache Poisoning Across Linux, Windows, and macOS | 3 | 3 | 3 |  |  |  |  |  | 3 |
 | T1557.003 DHCP Spoofing | [DET0468](https://attack.mitre.org/detectionstrategies/DET0468) Detect DHCP Spoofing Across Linux, Windows, and macOS | 2 | 1 | 1 |  |  |  |  |  | 2 |
 | T1557.004 Evil Twin | [DET0379](https://attack.mitre.org/detectionstrategies/DET0379) Detect Evil Twin Wi-Fi Access Points on Network Devices |  |  |  |  | **0** |  |  |  | **0** |
@@ -102,9 +102,9 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 | Mapping basis | Rules |
 |---|---|
 | platform+data component | 275 |
-| platform | 93 |
-| data component | 31 |
-| technique only | 94 |
+| platform | 96 |
+| data component | 32 |
+| technique only | 98 |
 | no strategy | 2 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

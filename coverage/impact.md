@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Impact.csv` and MITRE ATT&CK Enterpri
 
 - Detection strategies with at least one rule: **28 of 33**
 - Analytics (strategy x platform) with at least one rule: **68 of 130**
-- Rules that map to a Impact strategy: 469 of 531
+- Rules that map to a Impact strategy: 470 of 532
 
 ## Per platform
 
@@ -47,7 +47,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1499.001 OS Exhaustion Flood | [DET0356](https://attack.mitre.org/detectionstrategies/DET0356) Endpoint DoS via OS Exhaustion Flood Detection Strategy | 1 | **0** | **0** |  |  |  |  |  |  | 1 |
 | T1499.002 Service Exhaustion Flood | [DET0173](https://attack.mitre.org/detectionstrategies/DET0173) Detection Strategy for Endpoint DoS via Service Exhaustion Flood | 1 | 1 | 1 |  |  |  | 1 |  |  | 2 |
 | T1499.003 Application Exhaustion Flood | [DET0415](https://attack.mitre.org/detectionstrategies/DET0415) Application Exhaustion Flood Detection Across Platforms | **0** | **0** | **0** |  |  |  | **0** |  |  | 2 |
-| T1499.004 Application or System Exploitation | [DET0304](https://attack.mitre.org/detectionstrategies/DET0304) Detection Strategy for Endpoint DoS via Application or System Exploitation | 5 | 4 | 4 |  |  |  | 4 |  |  | 7 |
+| T1499.004 Application or System Exploitation | [DET0304](https://attack.mitre.org/detectionstrategies/DET0304) Detection Strategy for Endpoint DoS via Application or System Exploitation | 5 | 4 | 4 |  |  |  | 4 |  |  | 8 |
 | T1529 System Shutdown/Reboot | [DET0559](https://attack.mitre.org/detectionstrategies/DET0559) Multi-Platform Shutdown or Reboot Detection via Execution and Host Status Events | 11 | 11 | 8 | **0** | 1 |  |  |  |  | 23 |
 | T1531 Account Access Removal | [DET0120](https://attack.mitre.org/detectionstrategies/DET0120) Account Access Removal via Multi-Platform Audit Correlation | 13 | 12 | 8 | **0** |  |  |  | 14 | **0** | 56 |
 | T1561 Disk Wipe | [DET0137](https://attack.mitre.org/detectionstrategies/DET0137) Detection Strategy for Disk Wipe via Direct Disk Access and Destructive Commands | **0** | **0** | **0** |  | **0** |  |  |  |  | **0** |
@@ -103,7 +103,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 | platform+data component | 209 |
 | platform | 148 |
 | data component | 26 |
-| technique only | 100 |
+| technique only | 101 |
 | no strategy | 48 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

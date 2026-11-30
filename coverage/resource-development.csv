@@ -26,18 +26,18 @@ T1586.001,Social Media Accounts,DET0870,Detection of Social Media Accounts,AN200
 T1586.002,Email Accounts,DET0861,Detection of Email Accounts,AN1993,PRE,,0,0,,Gap
 T1586.003,Cloud Accounts,DET0879,Detection of Cloud Accounts,AN2011,PRE,,0,40,,Gap (strategy covered)
 T1587,Develop Capabilities,DET0853,Detection of Develop Capabilities,AN1985,PRE,"Malware Content, Malware Metadata, Response Content",0,5,,Gap (strategy covered)
-T1587.001,Malware,DET0872,Detection of Malware,AN2004,PRE,"Malware Content, Malware Metadata",0,9,,Gap (strategy covered)
+T1587.001,Malware,DET0872,Detection of Malware,AN2004,PRE,"Malware Content, Malware Metadata",0,16,,Gap (strategy covered)
 T1587.002,Code Signing Certificates,DET0833,Detection of Code Signing Certificates,AN1965,PRE,Malware Metadata,0,1,,Gap (strategy covered)
-T1587.003,Digital Certificates,DET0844,Detection of Digital Certificates,AN1976,PRE,Response Content,0,1,,Gap (strategy covered)
-T1587.004,Exploits,DET0894,Detection of Exploits,AN2026,PRE,,0,0,,Gap
+T1587.003,Digital Certificates,DET0844,Detection of Digital Certificates,AN1976,PRE,Response Content,0,2,,Gap (strategy covered)
+T1587.004,Exploits,DET0894,Detection of Exploits,AN2026,PRE,,0,1,,Gap (strategy covered)
 T1588,Obtain Capabilities,DET0850,Detection of Obtain Capabilities,AN1982,PRE,"Certificate Registration, Malware Metadata, Response Content, Malware Content",0,4,,Gap (strategy covered)
 T1588.001,Malware,DET0845,Detection of Malware,AN1977,PRE,"Malware Metadata, Malware Content",0,2,,Gap (strategy covered)
-T1588.002,Tool,DET0852,Detection of Tool,AN1984,PRE,Malware Metadata,0,13,,Gap (strategy covered)
+T1588.002,Tool,DET0852,Detection of Tool,AN1984,PRE,Malware Metadata,0,101,,Gap (strategy covered)
 T1588.003,Code Signing Certificates,DET0875,Detection of Code Signing Certificates,AN2007,PRE,Malware Metadata,0,0,,Gap
 T1588.004,Digital Certificates,DET0848,Detection of Digital Certificates,AN1980,PRE,"Certificate Registration, Response Content",0,1,,Gap (strategy covered)
-T1588.005,Exploits,DET0827,Detection of Exploits,AN1959,PRE,,0,0,,Gap
+T1588.005,Exploits,DET0827,Detection of Exploits,AN1959,PRE,,0,2,,Gap (strategy covered)
 T1588.006,Vulnerabilities,DET0808,Detection of Vulnerabilities,AN1940,PRE,,0,0,,Gap
-T1588.007,Artificial Intelligence,DET0842,Detection of Artificial Intelligence,AN1974,PRE,,0,0,,Gap
+T1588.007,Artificial Intelligence,DET0842,Detection of Artificial Intelligence,AN1974,PRE,,0,11,,Gap (strategy covered)
 T1608,Stage Capabilities,DET0839,Detection of Stage Capabilities,AN1971,PRE,Response Content,0,14,,Gap (strategy covered)
 T1608.001,Upload Malware,DET0824,Detection of Upload Malware,AN1956,PRE,Response Content,0,3,,Gap (strategy covered)
 T1608.002,Upload Tool,DET0834,Detection of Upload Tool,AN1966,PRE,Response Content,0,1,,Gap (strategy covered)

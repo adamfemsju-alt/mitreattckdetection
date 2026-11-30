@@ -89,6 +89,13 @@ matched no rule. See [deployed/README.md](deployed/README.md). The workflow runs
 | Elastic Detection Rules | [elastic/detection-rules](https://github.com/elastic/detection-rules) | `rules/**/*.toml` (incl. `_deprecated`) |
 | Panther Rules | [panther-labs/panther-analysis](https://github.com/panther-labs/panther-analysis) | `rules/**/*.yml` |
 | Anvilogic Forge | [anvilogic-forge/armory](https://github.com/anvilogic-forge/armory) | `detections/**/*.yml` |
+| ThreatDefence Agentic | [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) | Sigma rules under `frameworks/*/sigma`, `general/sigma`, `behaviors/sigma` |
+
+ThreatDefence Agentic covers agentic AI offensive frameworks (ARTEX, HexStrike, Decepticon and
+about 80 more). The repository is new (November 2026), maintained mainly by one vendor, every
+rule is `experimental` and many rules match tool names, user agents or file paths. It is
+therefore kept as its own source: filter on `Source` in the sheet/dashboard, and leave it out of
+the e-mail report with `scripts/change_email.py --exclude-source "ThreatDefence Agentic"`.
 
 Technique names and the technique-to-tactic mapping come from MITRE's
 [attack-stix-data](https://github.com/mitre-attack/attack-stix-data) (Enterprise ATT&CK).

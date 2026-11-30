@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Discovery.csv` and MITRE ATT&CK Enter
 
 - Detection strategies with at least one rule: **45 of 49**
 - Analytics (strategy x platform) with at least one rule: **128 of 175**
-- Rules that map to a Discovery strategy: 943 of 988
+- Rules that map to a Discovery strategy: 964 of 1009
 
 ## Per platform
 
@@ -33,17 +33,17 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1016 System Network Configuration Discovery | [DET0195](https://attack.mitre.org/detectionstrategies/DET0195) Behavioral Detection of System Network Configuration Discovery | 38 | 20 | 18 | **0** | 1 |  |  |  |  |  | 62 |
 | T1016.001 Internet Connection Discovery | [DET0357](https://attack.mitre.org/detectionstrategies/DET0357) Behavioral Detection of Internet Connection Discovery | 4 | 1 | 3 | **0** |  |  |  |  |  |  | 6 |
 | T1016.002 Wi-Fi Discovery | [DET0464](https://attack.mitre.org/detectionstrategies/DET0464) Behavioral Detection of Wi-Fi Discovery Activity | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
-| T1018 Remote System Discovery | [DET0574](https://attack.mitre.org/detectionstrategies/DET0574) Detection Strategy for Remote System Enumeration Behavior | 64 | 31 | 21 | 1 | 2 |  |  |  |  |  | 89 |
+| T1018 Remote System Discovery | [DET0574](https://attack.mitre.org/detectionstrategies/DET0574) Detection Strategy for Remote System Enumeration Behavior | 65 | 31 | 21 | 1 | 2 |  |  |  |  |  | 90 |
 | T1033 System Owner/User Discovery | [DET0093](https://attack.mitre.org/detectionstrategies/DET0093) Behavioral Detection of User Discovery via Local and Remote Enumeration | 55 | 34 | 20 |  | 1 |  |  |  |  |  | 86 |
 | T1040 Network Sniffing | [DET0314](https://attack.mitre.org/detectionstrategies/DET0314) Detection Strategy for Network Sniffing Across Platforms | 7 | 7 | 4 |  | 3 |  | 4 |  |  |  | 23 |
-| T1046 Network Service Discovery | [DET0376](https://attack.mitre.org/detectionstrategies/DET0376) Behavioral Detection Strategy for Network Service Discovery Across Platforms | 55 | 39 | 23 |  |  | 28 |  |  |  |  | 91 |
+| T1046 Network Service Discovery | [DET0376](https://attack.mitre.org/detectionstrategies/DET0376) Behavioral Detection Strategy for Network Service Discovery Across Platforms | 55 | 43 | 24 |  |  | 28 |  |  |  |  | 99 |
 | T1049 System Network Connections Discovery | [DET0320](https://attack.mitre.org/detectionstrategies/DET0320) Detection of System Network Connections Discovery Across Platforms | 23 | 14 | 9 | **0** | 1 |  | 4 |  |  |  | 41 |
-| T1057 Process Discovery | [DET0034](https://attack.mitre.org/detectionstrategies/DET0034) Detection of Adversarial Process Discovery Behavior | 14 | 13 | 1 | **0** | 1 |  |  |  |  |  | 33 |
+| T1057 Process Discovery | [DET0034](https://attack.mitre.org/detectionstrategies/DET0034) Detection of Adversarial Process Discovery Behavior | 15 | 13 | 1 | **0** | 1 |  |  |  |  |  | 35 |
 | T1069 Permission Groups Discovery | [DET0179](https://attack.mitre.org/detectionstrategies/DET0179) Behavioral Detection of Permission Groups Discovery | 22 | 9 | 6 |  |  |  |  |  |  |  | 49 |
 | T1069.001 Local Groups | [DET0114](https://attack.mitre.org/detectionstrategies/DET0114) Behavioral Detection of Local Group Enumeration Across OS Platforms | 32 | 17 | 16 |  |  |  |  |  |  |  | 38 |
 | T1069.002 Domain Groups | [DET0360](https://attack.mitre.org/detectionstrategies/DET0360) Behavioral Detection of Domain Group Discovery | 55 | 21 | 22 |  |  |  |  |  |  |  | 64 |
 | T1069.003 Cloud Groups | [DET0251](https://attack.mitre.org/detectionstrategies/DET0251) Behavioral Detection of Cloud Group Enumeration via API and CLI Access |  |  |  |  |  |  | 15 | 2 | **0** |  | 20 |
-| T1082 System Information Discovery | [DET0525](https://attack.mitre.org/detectionstrategies/DET0525) System Discovery via Native and Remote Utilities | 65 | 56 | 28 | **0** | 1 |  | 16 |  |  |  | 145 |
+| T1082 System Information Discovery | [DET0525](https://attack.mitre.org/detectionstrategies/DET0525) System Discovery via Native and Remote Utilities | 65 | 57 | 28 | **0** | 1 |  | 16 |  |  |  | 147 |
 | T1083 File and Directory Discovery | [DET0370](https://attack.mitre.org/detectionstrategies/DET0370) Recursive Enumeration of Files and Directories Across Privilege Contexts | 17 | 35 | 8 | **0** | 1 |  |  |  |  |  | 71 |
 | T1087 Account Discovery | [DET0587](https://attack.mitre.org/detectionstrategies/DET0587) Enumeration of User or Account Information Across Platforms | 41 | 8 | 5 | **0** |  |  | 23 | 7 | 3 | 13 | 91 |
 | T1087.001 Local Account | [DET0303](https://attack.mitre.org/detectionstrategies/DET0303) Local Account Enumeration Across Host Platforms | 34 | 18 | 16 | **0** |  |  |  |  |  |  | 46 |
@@ -61,11 +61,11 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1497.002 User Activity Based Checks | [DET0420](https://attack.mitre.org/detectionstrategies/DET0420) Detect User Activity Based Sandbox Evasion via Input & Artifact Probing | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1497.003 Time Based Checks | [DET0141](https://attack.mitre.org/detectionstrategies/DET0141) Detect Time-Based Evasion via Sleep, Timer Loops, and Delayed Execution | 4 | 3 | 3 |  |  |  |  |  |  |  | 4 |
 | T1518 Software Discovery | [DET0392](https://attack.mitre.org/detectionstrategies/DET0392) Multi-Platform Software Discovery Behavior Chain | 9 | 10 | 2 | **0** |  |  | 2 |  |  |  | 22 |
-| T1518.001 Security Software Discovery | [DET0016](https://attack.mitre.org/detectionstrategies/DET0016) Security Software Discovery Across Platforms | 10 | 2 | 4 |  |  |  |  |  |  |  | 20 |
+| T1518.001 Security Software Discovery | [DET0016](https://attack.mitre.org/detectionstrategies/DET0016) Security Software Discovery Across Platforms | 11 | 2 | 4 |  |  |  |  |  |  |  | 22 |
 | T1518.002 Backup Software Discovery | [DET0088](https://attack.mitre.org/detectionstrategies/DET0088) Backup Software Discovery via CLI, Registry, and Process Inspection (T1518.002) | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1526 Cloud Service Discovery | [DET0402](https://attack.mitre.org/detectionstrategies/DET0402) Detection Strategy for Cloud Service Discovery |  |  |  |  |  |  | 31 | 6 | 1 | 13 | 57 |
 | T1538 Cloud Service Dashboard | [DET0291](https://attack.mitre.org/detectionstrategies/DET0291) Detection of Cloud Service Dashboard Usage via GUI-Based Cloud Access |  |  |  |  |  |  | 2 | **0** | **0** | **0** | 3 |
-| T1580 Cloud Infrastructure Discovery | [DET0169](https://attack.mitre.org/detectionstrategies/DET0169) Detection Strategy for Cloud Infrastructure Discovery |  |  |  |  |  |  | 39 |  |  |  | 45 |
+| T1580 Cloud Infrastructure Discovery | [DET0169](https://attack.mitre.org/detectionstrategies/DET0169) Detection Strategy for Cloud Infrastructure Discovery |  |  |  |  |  |  | 43 |  |  |  | 53 |
 | T1613 Container and Resource Discovery | [DET0490](https://attack.mitre.org/detectionstrategies/DET0490) Detection Strategy for Container and Resource Discovery |  |  |  |  |  | 58 |  |  |  |  | 65 |
 | T1614 System Location Discovery | [DET0043](https://attack.mitre.org/detectionstrategies/DET0043) Detection Strategy for System Location Discovery | **0** | **0** | **0** |  |  |  | 2 |  |  |  | 2 |
 | T1614.001 System Language Discovery | [DET0565](https://attack.mitre.org/detectionstrategies/DET0565) Detection Strategy for System Language Discovery | 4 | **0** | **0** |  |  |  |  |  |  |  | 6 |
@@ -118,10 +118,10 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 630 |
-| platform | 150 |
-| data component | 37 |
-| technique only | 149 |
+| platform+data component | 637 |
+| platform | 154 |
+| data component | 38 |
+| technique only | 158 |
 | no strategy | 22 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.
