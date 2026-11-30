@@ -46,11 +46,13 @@ Run it locally with `python scripts/dashboard_data.py`.
 `data/priority_techniques.csv` lists the 20 most used ATT&CK techniques according to the
 latest public threat reports (ENISA Threat Landscape, Verizon DBIR, Red Canary Threat
 Detection Report, Picus Red Report, Mandiant M-Trends, CrowdStrike Global Threat Report),
-with rank, focus sub-techniques and which reports support each one. Edit the file to change
-the list. It drives:
+followed by techniques that agentic AI offensive frameworks rely on and that are not in the
+top 20 (from MITRE campaign C0062, Elastic Security Labs, CSA, Google GTIG and Tenable). The
+`group` column tells the two apart. Each row has a rank, focus sub-techniques and the
+sources that support it. Edit the file to change the list. It drives:
 
 - `dashboard/priority.csv`, rebuilt every day, for the "Prioriterade" sheet tab,
-- the "Prioriterade tekniker (topp 20)" section at the top of the daily e-mail report:
+- the "Prioriterade tekniker" section at the top of the daily e-mail report:
   rules before and after per technique, new/changed/removed rules, and focus sub-techniques
   without any rule.
 
