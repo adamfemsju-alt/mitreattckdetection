@@ -2,15 +2,15 @@
 
 Built from `MITRE ATT&CK Detection Rules - Reconnaissance.csv` and MITRE ATT&CK Enterprise v20.1 by `scripts/coverage.py`. Refreshed together with the rules CSV.
 
-- Detection strategies with at least one rule: **19 of 46**
-- Analytics (strategy x platform) with at least one rule: **5 of 46**
-- Rules that map to a Reconnaissance strategy: 81 of 87
+- Detection strategies with at least one rule: **22 of 46**
+- Analytics (strategy x platform) with at least one rule: **6 of 46**
+- Rules that map to a Reconnaissance strategy: 178 of 184
 
 ## Per platform
 
 | Platform | Analytics with rules | Gaps |
 |---|---|---|
-| PRE | 5 of 46 | 41 |
+| PRE | 6 of 46 | 40 |
 
 ## Matrix
 
@@ -24,7 +24,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1589.003 Employee Names | [DET0857](https://attack.mitre.org/detectionstrategies/DET0857) Detection of Employee Names | **0** | **0** |
 | T1590 Gather Victim Network Information | [DET0869](https://attack.mitre.org/detectionstrategies/DET0869) Detection of Gather Victim Network Information | **0** | 6 |
 | T1590.001 Domain Properties | [DET0847](https://attack.mitre.org/detectionstrategies/DET0847) Detection of Domain Properties | **0** | 2 |
-| T1590.002 DNS | [DET0843](https://attack.mitre.org/detectionstrategies/DET0843) Detection of DNS | **0** | 2 |
+| T1590.002 DNS | [DET0843](https://attack.mitre.org/detectionstrategies/DET0843) Detection of DNS | **0** | 3 |
 | T1590.003 Network Trust Dependencies | [DET0828](https://attack.mitre.org/detectionstrategies/DET0828) Detection of Network Trust Dependencies | **0** | **0** |
 | T1590.004 Network Topology | [DET0819](https://attack.mitre.org/detectionstrategies/DET0819) Detection of Network Topology | **0** | **0** |
 | T1590.005 IP Addresses | [DET0815](https://attack.mitre.org/detectionstrategies/DET0815) Detection of IP Addresses | **0** | 4 |
@@ -41,17 +41,17 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1592.004 Client Configurations | [DET0820](https://attack.mitre.org/detectionstrategies/DET0820) Detection of Client Configurations | **0** | 4 |
 | T1593 Search Open Websites/Domains | [DET0856](https://attack.mitre.org/detectionstrategies/DET0856) Detection of Search Open Websites/Domains | **0** | **0** |
 | T1593.001 Social Media | [DET0812](https://attack.mitre.org/detectionstrategies/DET0812) Detection of Social Media | **0** | **0** |
-| T1593.002 Search Engines | [DET0811](https://attack.mitre.org/detectionstrategies/DET0811) Detection of Search Engines | **0** | **0** |
+| T1593.002 Search Engines | [DET0811](https://attack.mitre.org/detectionstrategies/DET0811) Detection of Search Engines | **0** | 2 |
 | T1593.003 Code Repositories | [DET0805](https://attack.mitre.org/detectionstrategies/DET0805) Detection of Code Repositories | **0** | 2 |
-| T1594 Search Victim-Owned Websites | [DET0810](https://attack.mitre.org/detectionstrategies/DET0810) Detection of Search Victim-Owned Websites | **0** | **0** |
-| T1595 Active Scanning | [DET0830](https://attack.mitre.org/detectionstrategies/DET0830) Detection of Active Scanning | 24 | 37 |
+| T1594 Search Victim-Owned Websites | [DET0810](https://attack.mitre.org/detectionstrategies/DET0810) Detection of Search Victim-Owned Websites | 7 | 11 |
+| T1595 Active Scanning | [DET0830](https://attack.mitre.org/detectionstrategies/DET0830) Detection of Active Scanning | 25 | 38 |
 | T1595.001 Scanning IP Blocks | [DET0817](https://attack.mitre.org/detectionstrategies/DET0817) Detection of Scanning IP Blocks | 10 | 10 |
-| T1595.002 Vulnerability Scanning | [DET0867](https://attack.mitre.org/detectionstrategies/DET0867) Detection of Vulnerability Scanning | 13 | 16 |
-| T1595.003 Wordlist Scanning | [DET0868](https://attack.mitre.org/detectionstrategies/DET0868) Detection of Wordlist Scanning | 6 | 10 |
+| T1595.002 Vulnerability Scanning | [DET0867](https://attack.mitre.org/detectionstrategies/DET0867) Detection of Vulnerability Scanning | 67 | 99 |
+| T1595.003 Wordlist Scanning | [DET0868](https://attack.mitre.org/detectionstrategies/DET0868) Detection of Wordlist Scanning | 11 | 20 |
 | T1596 Search Open Technical Databases | [DET0860](https://attack.mitre.org/detectionstrategies/DET0860) Detection of Search Open Technical Databases | **0** | **0** |
 | T1596.001 DNS/Passive DNS | [DET0877](https://attack.mitre.org/detectionstrategies/DET0877) Detection of DNS/Passive DNS | **0** | **0** |
 | T1596.002 WHOIS | [DET0832](https://attack.mitre.org/detectionstrategies/DET0832) Detection of WHOIS | **0** | **0** |
-| T1596.003 Digital Certificates | [DET0831](https://attack.mitre.org/detectionstrategies/DET0831) Detection of Digital Certificates | **0** | **0** |
+| T1596.003 Digital Certificates | [DET0831](https://attack.mitre.org/detectionstrategies/DET0831) Detection of Digital Certificates | **0** | 2 |
 | T1596.004 CDNs | [DET0809](https://attack.mitre.org/detectionstrategies/DET0809) Detection of CDNs | **0** | **0** |
 | T1596.005 Scan Databases | [DET0858](https://attack.mitre.org/detectionstrategies/DET0858) Detection of Scan Databases | **0** | **0** |
 | T1597 Search Closed Sources | [DET0822](https://attack.mitre.org/detectionstrategies/DET0822) Detection of Search Closed Sources | **0** | **0** |
@@ -80,12 +80,9 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 - [DET0818](https://attack.mitre.org/detectionstrategies/DET0818) Detection of Firmware (T1592.003)
 - [DET0856](https://attack.mitre.org/detectionstrategies/DET0856) Detection of Search Open Websites/Domains (T1593)
 - [DET0812](https://attack.mitre.org/detectionstrategies/DET0812) Detection of Social Media (T1593.001)
-- [DET0811](https://attack.mitre.org/detectionstrategies/DET0811) Detection of Search Engines (T1593.002)
-- [DET0810](https://attack.mitre.org/detectionstrategies/DET0810) Detection of Search Victim-Owned Websites (T1594)
 - [DET0860](https://attack.mitre.org/detectionstrategies/DET0860) Detection of Search Open Technical Databases (T1596)
 - [DET0877](https://attack.mitre.org/detectionstrategies/DET0877) Detection of DNS/Passive DNS (T1596.001)
 - [DET0832](https://attack.mitre.org/detectionstrategies/DET0832) Detection of WHOIS (T1596.002)
-- [DET0831](https://attack.mitre.org/detectionstrategies/DET0831) Detection of Digital Certificates (T1596.003)
 - [DET0809](https://attack.mitre.org/detectionstrategies/DET0809) Detection of CDNs (T1596.004)
 - [DET0858](https://attack.mitre.org/detectionstrategies/DET0858) Detection of Scan Databases (T1596.005)
 - [DET0822](https://attack.mitre.org/detectionstrategies/DET0822) Detection of Search Closed Sources (T1597)
@@ -111,7 +108,9 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 - [DET0887](https://attack.mitre.org/detectionstrategies/DET0887) T1592.001: PRE (AN2019)
 - [DET0888](https://attack.mitre.org/detectionstrategies/DET0888) T1592.002: PRE (AN2020)
 - [DET0820](https://attack.mitre.org/detectionstrategies/DET0820) T1592.004: PRE (AN1952)
+- [DET0811](https://attack.mitre.org/detectionstrategies/DET0811) T1593.002: PRE (AN1943)
 - [DET0805](https://attack.mitre.org/detectionstrategies/DET0805) T1593.003: PRE (AN1937)
+- [DET0831](https://attack.mitre.org/detectionstrategies/DET0831) T1596.003: PRE (AN1963)
 - [DET0865](https://attack.mitre.org/detectionstrategies/DET0865) T1598.002: PRE (AN1997)
 
 ## How rules were mapped
@@ -120,10 +119,10 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 16 |
+| platform+data component | 21 |
 | platform | 5 |
-| data component | 33 |
-| technique only | 27 |
+| data component | 95 |
+| technique only | 57 |
 | no strategy | 6 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Stealth.csv` and MITRE ATT&CK Enterpr
 
 - Detection strategies with at least one rule: **110 of 151**
 - Analytics (strategy x platform) with at least one rule: **202 of 346**
-- Rules that map to a Stealth strategy: 2562 of 3154
+- Rules that map to a Stealth strategy: 2569 of 3161
 
 ## Per platform
 
@@ -31,7 +31,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1014 Rootkit | [DET0377](https://attack.mitre.org/detectionstrategies/DET0377) Detection of Kernel/User-Level Rootkit Behavior Across Platforms | 5 | 30 | 5 |  |  |  |  |  |  |  | 30 |
 | T1027 Obfuscated Files or Information | [DET0378](https://attack.mitre.org/detectionstrategies/DET0378) Behavioral Detection of Obfuscated Files or Information | 150 | 26 | 15 | **0** | 3 |  |  |  |  |  | 187 |
 | T1027.001 Binary Padding | [DET0553](https://attack.mitre.org/detectionstrategies/DET0553) Detection Strategy for Obfuscated Files or Information: Binary Padding | 4 | 1 | 1 |  |  |  |  |  |  |  | 8 |
-| T1027.002 Software Packing | [DET0023](https://attack.mitre.org/detectionstrategies/DET0023) Obfuscated Binary Unpacking Detection via Behavioral Patterns | 1 | 1 | **0** |  |  |  |  |  |  |  | 4 |
+| T1027.002 Software Packing | [DET0023](https://attack.mitre.org/detectionstrategies/DET0023) Obfuscated Binary Unpacking Detection via Behavioral Patterns | 1 | 2 | **0** |  |  |  |  |  |  |  | 5 |
 | T1027.003 Steganography | [DET0119](https://attack.mitre.org/detectionstrategies/DET0119) Detection Strategy for Steganographic Abuse in File & Script Execution | 1 | 4 | **0** |  |  |  |  |  |  |  | 5 |
 | T1027.004 Compile After Delivery | [DET0501](https://attack.mitre.org/detectionstrategies/DET0501) Detection Strategy for Compile After Delivery - Source Code to Executable Transformation | 14 | 4 | 4 |  |  |  |  |  |  |  | 17 |
 | T1027.005 Indicator Removal from Tools | [DET0189](https://attack.mitre.org/detectionstrategies/DET0189) Detection Strategy for Indicator Removal from Tools - Post-AV Evasion Modification | 6 | 2 | **0** |  |  |  |  |  |  |  | 6 |
@@ -53,7 +53,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1036.002 Right-to-Left Override | [DET0527](https://attack.mitre.org/detectionstrategies/DET0527) Right-to-Left Override Masquerading Detection via Filename and Execution Context | 6 | 2 | 2 |  |  |  |  |  |  |  | 6 |
 | T1036.003 Rename Legitimate Utilities | [DET0005](https://attack.mitre.org/detectionstrategies/DET0005) Renamed Legitimate Utility Execution with Metadata Mismatch and Suspicious Path | 47 | 15 | 12 |  |  |  |  |  |  |  | 55 |
 | T1036.004 Masquerade Task or Service | [DET0117](https://attack.mitre.org/detectionstrategies/DET0117) Detection of Masqueraded Tasks or Services with Suspicious Naming and Execution | 12 | 3 | 1 |  |  |  |  |  |  |  | 22 |
-| T1036.005 Match Legitimate Resource Name or Location | [DET0347](https://attack.mitre.org/detectionstrategies/DET0347) Detection Strategy for Masquerading via Legitimate Resource Name or Location | 41 | 15 | 1 | **0** |  | 2 |  |  |  |  | 55 |
+| T1036.005 Match Legitimate Resource Name or Location | [DET0347](https://attack.mitre.org/detectionstrategies/DET0347) Detection Strategy for Masquerading via Legitimate Resource Name or Location | 43 | 15 | 1 | **0** |  | 2 |  |  |  |  | 57 |
 | T1036.006 Space after Filename | [DET0292](https://attack.mitre.org/detectionstrategies/DET0292) Masquerading via Space After Filename - Behavioral Detection Strategy |  | 2 | 3 |  |  |  |  |  |  |  | 3 |
 | T1036.007 Double File Extension | [DET0366](https://attack.mitre.org/detectionstrategies/DET0366) Detection Strategy for Double File Extension Masquerading | 6 |  |  |  |  |  |  |  |  |  | 8 |
 | T1036.008 Masquerade File Type | [DET0226](https://attack.mitre.org/detectionstrategies/DET0226) Detection Strategy for Masquerading via File Type Modification | 2 | 3 | 2 |  |  |  |  |  |  |  | 4 |
@@ -87,7 +87,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1078.001 Default Accounts | [DET0465](https://attack.mitre.org/detectionstrategies/DET0465) Detection of Default Account Abuse Across Platforms | 5 | 2 |  | **0** | **0** |  |  |  |  | **0** | 21 |
 | T1078.002 Domain Accounts | [DET0210](https://attack.mitre.org/detectionstrategies/DET0210) Abuse of Domain Accounts | 24 | **0** | **0** | **0** |  |  |  |  |  |  | 28 |
 | T1078.003 Local Accounts | [DET0407](https://attack.mitre.org/detectionstrategies/DET0407) Detection of Local Account Abuse for Initial Access and Persistence | 9 | 7 | 13 |  |  |  |  |  |  |  | 28 |
-| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 199 | 36 | 11 | 138 | 260 |
+| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 201 | 36 | 11 | 140 | 263 |
 | T1127 Trusted Developer Utilities Proxy Execution | [DET0172](https://attack.mitre.org/detectionstrategies/DET0172) Behavior-chain, platform-aware detection strategy for T1127 Trusted Developer Utilities Proxy Execution (Windows) | 45 |  |  |  |  |  |  |  |  |  | 55 |
 | T1127.001 MSBuild | [DET0556](https://attack.mitre.org/detectionstrategies/DET0556) Behavior-chain detection strategy for T1127.001 Trusted Developer Utilities Proxy Execution: MSBuild (Windows) | 19 |  |  |  |  |  |  |  |  |  | 21 |
 | T1127.002 ClickOnce | [DET0191](https://attack.mitre.org/detectionstrategies/DET0191) Behavior-chain detection strategy for T1127.002 Trusted Developer Utilities Proxy Execution: ClickOnce (Windows) | **0** |  |  |  |  |  |  |  |  |  | **0** |
@@ -155,7 +155,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1564.013 Bind Mounts | [DET0428](https://attack.mitre.org/detectionstrategies/DET0428) Detection Strategy for Bind Mounts on Linux |  | **0** |  |  |  |  |  |  |  |  | **0** |
 | T1564.014 Extended Attributes | [DET0406](https://attack.mitre.org/detectionstrategies/DET0406) Detection Strategy for Extended Attributes Abuse |  | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1574 Hijack Execution Flow | [DET0218](https://attack.mitre.org/detectionstrategies/DET0218) Detection Strategy for Hijack Execution Flow across OS platforms. | 37 | 56 | 11 |  |  |  |  |  |  |  | 90 |
-| T1574.001 DLL | [DET0201](https://attack.mitre.org/detectionstrategies/DET0201) Detection Strategy for Hijack Execution Flow for DLLs | 109 |  |  |  |  |  |  |  |  |  | 110 |
+| T1574.001 DLL | [DET0201](https://attack.mitre.org/detectionstrategies/DET0201) Detection Strategy for Hijack Execution Flow for DLLs | 111 |  |  |  |  |  |  |  |  |  | 112 |
 | T1574.004 Dylib Hijacking | [DET0152](https://attack.mitre.org/detectionstrategies/DET0152) Detection Strategy for Hijack Execution Flow: Dylib Hijacking |  |  | **0** |  |  |  |  |  |  |  | **0** |
 | T1574.005 Executable Installer File Permissions Weakness | [DET0038](https://attack.mitre.org/detectionstrategies/DET0038) Detection Strategy for Hijack Execution Flow using Executable Installer File Permissions Weakness | 2 |  |  |  |  |  |  |  |  |  | 2 |
 | T1574.006 Dynamic Linker Hijacking | [DET0435](https://attack.mitre.org/detectionstrategies/DET0435) Detection Strategy for Hijack Execution Flow: Dynamic Linker Hijacking |  | 25 | 7 |  |  |  |  |  |  |  | 28 |
@@ -266,7 +266,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 2133 |
+| platform+data component | 2140 |
 | platform | 269 |
 | data component | 23 |
 | technique only | 446 |

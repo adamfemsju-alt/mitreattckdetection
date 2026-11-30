@@ -25,7 +25,8 @@ python3 scripts/change_email.py \
   --out utskick/2026-12-03
 ```
 
-En gammal CSV som saknas räknas som tom. Täckningen per detection strategy visas för
+En gammal CSV som saknas räknas som tom. Regler från en viss källa kan utelämnas med
+`--exclude-source "ThreatDefence Agentic"` (kan anges flera gånger). Täckningen per detection strategy visas för
 taktikerna i CSV-namnen (eller de som anges med `--coverage-tactic`).
 
 Ger `utskick/2026-11-29.html`, `.txt` och `.eml`. `.eml` öppnas som utkast i Outlook/Apple Mail

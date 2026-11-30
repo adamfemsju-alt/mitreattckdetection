@@ -1,5 +1,5 @@
 tactic,platform,analytics,covered
-Reconnaissance,PRE,46,5
+Reconnaissance,PRE,46,6
 Resource Development,PRE,51,0
 Initial Access,Windows,21,15
 Initial Access,Linux,20,13
@@ -98,9 +98,9 @@ Collection,IaaS,4,4
 Collection,SaaS,8,3
 Collection,Office Suite,5,4
 Command and Control,Windows,45,29
-Command and Control,Linux,45,31
-Command and Control,macOS,45,28
-Command and Control,ESXi,31,18
+Command and Control,Linux,45,32
+Command and Control,macOS,45,29
+Command and Control,ESXi,31,19
 Command and Control,Network Devices,18,13
 Exfiltration,Windows,18,14
 Exfiltration,Linux,18,11

@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Exfiltration.csv` and MITRE ATT&CK En
 
 - Detection strategies with at least one rule: **18 of 20**
 - Analytics (strategy x platform) with at least one rule: **52 of 73**
-- Rules that map to a Exfiltration strategy: 333 of 362
+- Rules that map to a Exfiltration strategy: 335 of 364
 
 ## Per platform
 
@@ -39,7 +39,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1052 Exfiltration Over Physical Medium | [DET0123](https://attack.mitre.org/detectionstrategies/DET0123) Detection of Data Exfiltration via Removable Media | 2 | **0** | 1 |  |  |  |  |  | 4 |
 | T1052.001 Exfiltration over USB | [DET0220](https://attack.mitre.org/detectionstrategies/DET0220) Detection of USB-Based Data Exfiltration | 2 | **0** | 1 |  |  |  |  |  | 4 |
 | T1537 Transfer Data to Cloud Account | [DET0573](https://attack.mitre.org/detectionstrategies/DET0573) Cross-Platform Detection of Data Transfer to Cloud Account |  |  |  |  |  | 30 | 8 | 3 | 45 |
-| T1567 Exfiltration Over Web Service | [DET0548](https://attack.mitre.org/detectionstrategies/DET0548) Detection Strategy for Exfiltration Over Web Service | 31 | 16 | 14 | 6 |  |  | 31 |  | 98 |
+| T1567 Exfiltration Over Web Service | [DET0548](https://attack.mitre.org/detectionstrategies/DET0548) Detection Strategy for Exfiltration Over Web Service | 31 | 16 | 15 | 6 |  |  | 32 |  | 100 |
 | T1567.001 Exfiltration to Code Repository | [DET0318](https://attack.mitre.org/detectionstrategies/DET0318) Detection Strategy for Exfiltration to Code Repository | 3 | 1 | **0** | **0** |  |  |  |  | 12 |
 | T1567.002 Exfiltration to Cloud Storage | [DET0570](https://attack.mitre.org/detectionstrategies/DET0570) Detection Strategy for Exfiltration to Cloud Storage | 28 | 11 | 11 | 4 |  |  |  |  | 46 |
 | T1567.003 Exfiltration to Text Storage Sites | [DET0284](https://attack.mitre.org/detectionstrategies/DET0284) Detection Strategy for Exfiltration to Text Storage Sites | 1 | 1 | 1 | **0** |  |  |  |  | 3 |
@@ -72,8 +72,8 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 |---|---|
 | platform+data component | 169 |
 | platform | 65 |
-| data component | 46 |
-| technique only | 72 |
+| data component | 47 |
+| technique only | 73 |
 | no strategy | 10 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

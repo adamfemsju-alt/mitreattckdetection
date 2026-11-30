@@ -5,7 +5,7 @@ T1589.002,Email Addresses,DET0814,Detection of Email Addresses,AN1946,PRE,Networ
 T1589.003,Employee Names,DET0857,Detection of Employee Names,AN1989,PRE,,0,0,,Gap
 T1590,Gather Victim Network Information,DET0869,Detection of Gather Victim Network Information,AN2001,PRE,,0,6,,Gap (strategy covered)
 T1590.001,Domain Properties,DET0847,Detection of Domain Properties,AN1979,PRE,,0,2,,Gap (strategy covered)
-T1590.002,DNS,DET0843,Detection of DNS,AN1975,PRE,,0,2,,Gap (strategy covered)
+T1590.002,DNS,DET0843,Detection of DNS,AN1975,PRE,,0,3,,Gap (strategy covered)
 T1590.003,Network Trust Dependencies,DET0828,Detection of Network Trust Dependencies,AN1960,PRE,,0,0,,Gap
 T1590.004,Network Topology,DET0819,Detection of Network Topology,AN1951,PRE,,0,0,,Gap
 T1590.005,IP Addresses,DET0815,Detection of IP Addresses,AN1947,PRE,,0,4,,Gap (strategy covered)
@@ -22,17 +22,17 @@ T1592.003,Firmware,DET0818,Detection of Firmware,AN1950,PRE,,0,0,,Gap
 T1592.004,Client Configurations,DET0820,Detection of Client Configurations,AN1952,PRE,Response Content,0,4,,Gap (strategy covered)
 T1593,Search Open Websites/Domains,DET0856,Detection of Search Open Websites/Domains,AN1988,PRE,,0,0,,Gap
 T1593.001,Social Media,DET0812,Detection of Social Media,AN1944,PRE,,0,0,,Gap
-T1593.002,Search Engines,DET0811,Detection of Search Engines,AN1943,PRE,,0,0,,Gap
+T1593.002,Search Engines,DET0811,Detection of Search Engines,AN1943,PRE,,0,2,,Gap (strategy covered)
 T1593.003,Code Repositories,DET0805,Detection of Code Repositories,AN1937,PRE,,0,2,,Gap (strategy covered)
-T1594,Search Victim-Owned Websites,DET0810,Detection of Search Victim-Owned Websites,AN1942,PRE,Application Log Content,0,0,,Gap
-T1595,Active Scanning,DET0830,Detection of Active Scanning,AN1962,PRE,"Network Traffic Flow, Network Traffic Content",24,37,Elastic Detection Rules: 17; Panther Rules: 2; Sigma Rules: 1; Splunk Security Content: 4,Covered
+T1594,Search Victim-Owned Websites,DET0810,Detection of Search Victim-Owned Websites,AN1942,PRE,Application Log Content,7,11,ThreatDefence Agentic: 7,Covered
+T1595,Active Scanning,DET0830,Detection of Active Scanning,AN1962,PRE,"Network Traffic Flow, Network Traffic Content",25,38,Elastic Detection Rules: 17; Panther Rules: 2; Sigma Rules: 1; Splunk Security Content: 4; ThreatDefence Agentic: 1,Covered
 T1595.001,Scanning IP Blocks,DET0817,Detection of Scanning IP Blocks,AN1949,PRE,"Network Traffic Content, Network Traffic Flow",10,10,Elastic Detection Rules: 6; Panther Rules: 3; Splunk Security Content: 1,Covered
-T1595.002,Vulnerability Scanning,DET0867,Detection of Vulnerability Scanning,AN1999,PRE,"Network Traffic Content, Network Traffic Flow",13,16,Elastic Detection Rules: 7; Sigma Rules: 1; Splunk Security Content: 5,Covered
-T1595.003,Wordlist Scanning,DET0868,Detection of Wordlist Scanning,AN2000,PRE,Network Traffic Content,6,10,Elastic Detection Rules: 6,Covered
+T1595.002,Vulnerability Scanning,DET0867,Detection of Vulnerability Scanning,AN1999,PRE,"Network Traffic Content, Network Traffic Flow",67,99,Elastic Detection Rules: 7; Sigma Rules: 1; Splunk Security Content: 5; ThreatDefence Agentic: 54,Covered
+T1595.003,Wordlist Scanning,DET0868,Detection of Wordlist Scanning,AN2000,PRE,Network Traffic Content,11,20,Elastic Detection Rules: 6; ThreatDefence Agentic: 5,Covered
 T1596,Search Open Technical Databases,DET0860,Detection of Search Open Technical Databases,AN1992,PRE,,0,0,,Gap
 T1596.001,DNS/Passive DNS,DET0877,Detection of DNS/Passive DNS,AN2009,PRE,,0,0,,Gap
 T1596.002,WHOIS,DET0832,Detection of WHOIS,AN1964,PRE,,0,0,,Gap
-T1596.003,Digital Certificates,DET0831,Detection of Digital Certificates,AN1963,PRE,,0,0,,Gap
+T1596.003,Digital Certificates,DET0831,Detection of Digital Certificates,AN1963,PRE,,0,2,,Gap (strategy covered)
 T1596.004,CDNs,DET0809,Detection of CDNs,AN1941,PRE,,0,0,,Gap
 T1596.005,Scan Databases,DET0858,Detection of Scan Databases,AN1990,PRE,,0,0,,Gap
 T1597,Search Closed Sources,DET0822,Detection of Search Closed Sources,AN1954,PRE,,0,0,,Gap

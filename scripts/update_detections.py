@@ -219,8 +219,21 @@ class Source:
         return f"https://github.com/{self.repo}/blob/{self.branch}/{rel}"
 
 
+def sigma_files(root: Path, src: Source) -> list[Path]:
+    """Sigma rule files: everything under rules/ for SigmaHQ, or every */sigma/
+    folder below the source's paths (ThreatDefence keeps one per framework)."""
+    if src.repo == "SigmaHQ/sigma":
+        return sorted((root / "rules").rglob("*.yml"))
+    files: set[Path] = set()
+    for top in src.paths:
+        for path in (root / top).rglob("*.yml"):
+            if "sigma" in path.relative_to(root).parts:
+                files.add(path)
+    return sorted(files)
+
+
 def collect_sigma(root: Path, src: Source) -> Iterator[Rule]:
-    for path in sorted((root / "rules").rglob("*.yml")):
+    for path in sigma_files(root, src):
         doc = load_yaml(path)
         if not isinstance(doc, dict) or "id" not in doc or "title" not in doc:
             continue
@@ -373,6 +386,11 @@ SOURCES = [
     Source("Elastic Detection Rules", "elastic/detection-rules", "main", ["rules"], collect_elastic),
     Source("Panther Rules", "panther-labs/panther-analysis", "develop", ["rules"], collect_panther),
     Source("Anvilogic Forge", "anvilogic-forge/armory", "main", ["detections"], collect_anvilogic),
+    # Sigma rules for agentic AI offensive frameworks (ARTEX, HexStrike, ...). Young,
+    # vendor-maintained and mostly indicator based, so it is kept as its own source
+    # that can be filtered out (e.g. change_email.py --exclude-source).
+    Source("ThreatDefence Agentic", "ThreatDefence/agentic-attack-detections", "main",
+           ["frameworks", "general", "behaviors"], collect_sigma),
 ]
 
 

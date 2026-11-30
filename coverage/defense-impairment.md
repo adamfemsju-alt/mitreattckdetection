@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Defense Impairment.csv` and MITRE ATT
 
 - Detection strategies with at least one rule: **49 of 57**
 - Analytics (strategy x platform) with at least one rule: **75 of 111**
-- Rules that map to a Defense Impairment strategy: 1054 of 1079
+- Rules that map to a Defense Impairment strategy: 1056 of 1082
 
 ## Per platform
 
@@ -27,7 +27,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 
 | Technique | Detection strategy | Windows | Linux | macOS | ESXi | Network Devices | Containers | IaaS | SaaS | Office Suite | Identity Provider | Strategy |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T1112 Modify Registry | [DET0280](https://attack.mitre.org/detectionstrategies/DET0280) Behavior-Based Registry Modification Detection on Windows | 229 |  |  |  |  |  |  |  |  |  | 246 |
+| T1112 Modify Registry | [DET0280](https://attack.mitre.org/detectionstrategies/DET0280) Behavior-Based Registry Modification Detection on Windows | 230 |  |  |  |  |  |  |  |  |  | 247 |
 | T1207 Rogue Domain Controller | [DET0276](https://attack.mitre.org/detectionstrategies/DET0276) Detection Strategy for Rogue Domain Controller (DCShadow) Registration and Replication Abuse | 8 |  |  |  |  |  |  |  |  |  | 8 |
 | T1222 File and Directory Permissions Modification | [DET0299](https://attack.mitre.org/detectionstrategies/DET0299) Multi-Platform File and Directory Permissions Modification Detection Strategy | 14 | 17 | 7 | **0** |  |  |  |  |  |  | 34 |
 | T1222.001 Windows Permissions | [DET0418](https://attack.mitre.org/detectionstrategies/DET0418) Windows DACL Manipulation Behavioral Chain Detection Strategy | 33 |  |  |  |  |  |  |  |  |  | 40 |
@@ -68,7 +68,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1601.002 Downgrade System Image | [DET0569](https://attack.mitre.org/detectionstrategies/DET0569) Detection Strategy for Downgrade System Image on Network Devices |  |  |  |  | **0** |  |  |  |  |  | **0** |
 | T1647 Plist File Modification | [DET0109](https://attack.mitre.org/detectionstrategies/DET0109) Detection Strategy for Plist File Modification (T1647) |  |  | 9 |  |  |  |  |  |  |  | 9 |
 | T1666 Modify Cloud Resource Hierarchy | [DET0155](https://attack.mitre.org/detectionstrategies/DET0155) Detection Strategy for Modify Cloud Resource Hierarchy |  |  |  |  |  |  | 1 |  |  |  | 1 |
-| T1685 Disable or Modify Tools | [DET0497](https://attack.mitre.org/detectionstrategies/DET0497) Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms. | 135 | 108 | 103 | **0** | 2 | **0** | 7 |  |  |  | 283 |
+| T1685 Disable or Modify Tools | [DET0497](https://attack.mitre.org/detectionstrategies/DET0497) Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms. | 136 | 108 | 103 | **0** | 2 | **0** | 7 |  |  |  | 284 |
 | T1685.001 Disable or Modify Windows Event Log | [DET0187](https://attack.mitre.org/detectionstrategies/DET0187) Detect Disabled Windows Event Log | 38 |  |  |  |  |  |  |  |  |  | 39 |
 | T1685.002 Disable or Modify Cloud Log | [DET0289](https://attack.mitre.org/detectionstrategies/DET0289) Detection Strategy for Disable or Modify Cloud Log |  |  |  |  |  |  | 3 | **0** | **0** | 1 | 22 |
 | T1685.003 Modify or Spoof Tool UI | [DET0311](https://attack.mitre.org/detectionstrategies/DET0311) Detection for Spoofing Tool UI across OS Platforms | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
@@ -123,10 +123,10 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 707 |
+| platform+data component | 709 |
 | platform | 192 |
 | data component | 19 |
-| technique only | 136 |
+| technique only | 137 |
 | no strategy | 25 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

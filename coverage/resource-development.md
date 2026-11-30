@@ -2,9 +2,9 @@
 
 Built from `MITRE ATT&CK Detection Rules - Resource Development.csv` and MITRE ATT&CK Enterprise v20.1 by `scripts/coverage.py`. Refreshed together with the rules CSV.
 
-- Detection strategies with at least one rule: **21 of 51**
+- Detection strategies with at least one rule: **24 of 51**
 - Analytics (strategy x platform) with at least one rule: **0 of 51**
-- Rules that map to a Resource Development strategy: 105 of 108
+- Rules that map to a Resource Development strategy: 209 of 212
 
 ## Per platform
 
@@ -45,18 +45,18 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1586.002 Email Accounts | [DET0861](https://attack.mitre.org/detectionstrategies/DET0861) Detection of Email Accounts | **0** | **0** |
 | T1586.003 Cloud Accounts | [DET0879](https://attack.mitre.org/detectionstrategies/DET0879) Detection of Cloud Accounts | **0** | 40 |
 | T1587 Develop Capabilities | [DET0853](https://attack.mitre.org/detectionstrategies/DET0853) Detection of Develop Capabilities | **0** | 5 |
-| T1587.001 Malware | [DET0872](https://attack.mitre.org/detectionstrategies/DET0872) Detection of Malware | **0** | 9 |
+| T1587.001 Malware | [DET0872](https://attack.mitre.org/detectionstrategies/DET0872) Detection of Malware | **0** | 16 |
 | T1587.002 Code Signing Certificates | [DET0833](https://attack.mitre.org/detectionstrategies/DET0833) Detection of Code Signing Certificates | **0** | 1 |
-| T1587.003 Digital Certificates | [DET0844](https://attack.mitre.org/detectionstrategies/DET0844) Detection of Digital Certificates | **0** | 1 |
-| T1587.004 Exploits | [DET0894](https://attack.mitre.org/detectionstrategies/DET0894) Detection of Exploits | **0** | **0** |
+| T1587.003 Digital Certificates | [DET0844](https://attack.mitre.org/detectionstrategies/DET0844) Detection of Digital Certificates | **0** | 2 |
+| T1587.004 Exploits | [DET0894](https://attack.mitre.org/detectionstrategies/DET0894) Detection of Exploits | **0** | 1 |
 | T1588 Obtain Capabilities | [DET0850](https://attack.mitre.org/detectionstrategies/DET0850) Detection of Obtain Capabilities | **0** | 4 |
 | T1588.001 Malware | [DET0845](https://attack.mitre.org/detectionstrategies/DET0845) Detection of Malware | **0** | 2 |
-| T1588.002 Tool | [DET0852](https://attack.mitre.org/detectionstrategies/DET0852) Detection of Tool | **0** | 13 |
+| T1588.002 Tool | [DET0852](https://attack.mitre.org/detectionstrategies/DET0852) Detection of Tool | **0** | 101 |
 | T1588.003 Code Signing Certificates | [DET0875](https://attack.mitre.org/detectionstrategies/DET0875) Detection of Code Signing Certificates | **0** | **0** |
 | T1588.004 Digital Certificates | [DET0848](https://attack.mitre.org/detectionstrategies/DET0848) Detection of Digital Certificates | **0** | 1 |
-| T1588.005 Exploits | [DET0827](https://attack.mitre.org/detectionstrategies/DET0827) Detection of Exploits | **0** | **0** |
+| T1588.005 Exploits | [DET0827](https://attack.mitre.org/detectionstrategies/DET0827) Detection of Exploits | **0** | 2 |
 | T1588.006 Vulnerabilities | [DET0808](https://attack.mitre.org/detectionstrategies/DET0808) Detection of Vulnerabilities | **0** | **0** |
-| T1588.007 Artificial Intelligence | [DET0842](https://attack.mitre.org/detectionstrategies/DET0842) Detection of Artificial Intelligence | **0** | **0** |
+| T1588.007 Artificial Intelligence | [DET0842](https://attack.mitre.org/detectionstrategies/DET0842) Detection of Artificial Intelligence | **0** | 11 |
 | T1608 Stage Capabilities | [DET0839](https://attack.mitre.org/detectionstrategies/DET0839) Detection of Stage Capabilities | **0** | 14 |
 | T1608.001 Upload Malware | [DET0824](https://attack.mitre.org/detectionstrategies/DET0824) Detection of Upload Malware | **0** | 3 |
 | T1608.002 Upload Tool | [DET0834](https://attack.mitre.org/detectionstrategies/DET0834) Detection of Upload Tool | **0** | 1 |
@@ -91,11 +91,8 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 - [DET0835](https://attack.mitre.org/detectionstrategies/DET0835) Detection of Email Accounts (T1585.002)
 - [DET0846](https://attack.mitre.org/detectionstrategies/DET0846) Detection of Cloud Accounts (T1585.003)
 - [DET0861](https://attack.mitre.org/detectionstrategies/DET0861) Detection of Email Accounts (T1586.002)
-- [DET0894](https://attack.mitre.org/detectionstrategies/DET0894) Detection of Exploits (T1587.004)
 - [DET0875](https://attack.mitre.org/detectionstrategies/DET0875) Detection of Code Signing Certificates (T1588.003)
-- [DET0827](https://attack.mitre.org/detectionstrategies/DET0827) Detection of Exploits (T1588.005)
 - [DET0808](https://attack.mitre.org/detectionstrategies/DET0808) Detection of Vulnerabilities (T1588.006)
-- [DET0842](https://attack.mitre.org/detectionstrategies/DET0842) Detection of Artificial Intelligence (T1588.007)
 - [DET0825](https://attack.mitre.org/detectionstrategies/DET0825) Detection of Drive-by Target (T1608.004)
 - [DET0893](https://attack.mitre.org/detectionstrategies/DET0893) Detection of Link Target (T1608.005)
 - [DET0881](https://attack.mitre.org/detectionstrategies/DET0881) Detection of SEO Poisoning (T1608.006)
@@ -120,10 +117,13 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 - [DET0872](https://attack.mitre.org/detectionstrategies/DET0872) T1587.001: PRE (AN2004)
 - [DET0833](https://attack.mitre.org/detectionstrategies/DET0833) T1587.002: PRE (AN1965)
 - [DET0844](https://attack.mitre.org/detectionstrategies/DET0844) T1587.003: PRE (AN1976)
+- [DET0894](https://attack.mitre.org/detectionstrategies/DET0894) T1587.004: PRE (AN2026)
 - [DET0850](https://attack.mitre.org/detectionstrategies/DET0850) T1588: PRE (AN1982)
 - [DET0845](https://attack.mitre.org/detectionstrategies/DET0845) T1588.001: PRE (AN1977)
 - [DET0852](https://attack.mitre.org/detectionstrategies/DET0852) T1588.002: PRE (AN1984)
 - [DET0848](https://attack.mitre.org/detectionstrategies/DET0848) T1588.004: PRE (AN1980)
+- [DET0827](https://attack.mitre.org/detectionstrategies/DET0827) T1588.005: PRE (AN1959)
+- [DET0842](https://attack.mitre.org/detectionstrategies/DET0842) T1588.007: PRE (AN1974)
 - [DET0839](https://attack.mitre.org/detectionstrategies/DET0839) T1608: PRE (AN1971)
 - [DET0824](https://attack.mitre.org/detectionstrategies/DET0824) T1608.001: PRE (AN1956)
 - [DET0834](https://attack.mitre.org/detectionstrategies/DET0834) T1608.002: PRE (AN1966)
@@ -135,10 +135,10 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 36 |
-| platform | 8 |
-| data component | 4 |
-| technique only | 59 |
+| platform+data component | 42 |
+| platform | 10 |
+| data component | 22 |
+| technique only | 137 |
 | no strategy | 1 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.
