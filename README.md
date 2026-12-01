@@ -20,7 +20,7 @@ One CSV per ATT&CK tactic lists the public detection rules that cover it:
 | Reconnaissance (TA0043) | `MITRE ATT&CK Detection Rules - Reconnaissance.csv` | [coverage/reconnaissance.md](coverage/reconnaissance.md) |
 | Resource Development (TA0042) | `MITRE ATT&CK Detection Rules - Resource Development.csv` | [coverage/resource-development.md](coverage/resource-development.md) |
 
-They are refreshed automatically four times a day, at 06:00, 12:00, 18:00 and 23:59 Swedish time, by a
+They are refreshed automatically once a day at 06:30 Swedish time (late GitHub starts up to three hours are still run; see `scripts/schedule_gate.py`) by a
 GitHub Action. To add a tactic, add a `<tactic>|<CSV file>` line to `TACTICS` in
 `.github/workflows/update-detections.yml` (and, if new log sources show up in its
 coverage view, extend `LOG_SOURCE_RULES` in `scripts/attack_mapping.py`).
