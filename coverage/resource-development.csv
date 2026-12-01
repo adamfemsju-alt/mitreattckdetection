@@ -32,7 +32,7 @@ T1587.003,Digital Certificates,DET0844,Detection of Digital Certificates,AN1976,
 T1587.004,Exploits,DET0894,Detection of Exploits,AN2026,PRE,,0,1,,Gap (strategy covered)
 T1588,Obtain Capabilities,DET0850,Detection of Obtain Capabilities,AN1982,PRE,"Certificate Registration, Malware Metadata, Response Content, Malware Content",0,4,,Gap (strategy covered)
 T1588.001,Malware,DET0845,Detection of Malware,AN1977,PRE,"Malware Metadata, Malware Content",0,2,,Gap (strategy covered)
-T1588.002,Tool,DET0852,Detection of Tool,AN1984,PRE,Malware Metadata,0,100,,Gap (strategy covered)
+T1588.002,Tool,DET0852,Detection of Tool,AN1984,PRE,Malware Metadata,0,98,,Gap (strategy covered)
 T1588.003,Code Signing Certificates,DET0875,Detection of Code Signing Certificates,AN2007,PRE,Malware Metadata,0,0,,Gap
 T1588.004,Digital Certificates,DET0848,Detection of Digital Certificates,AN1980,PRE,"Certificate Registration, Response Content",0,1,,Gap (strategy covered)
 T1588.005,Exploits,DET0827,Detection of Exploits,AN1959,PRE,,0,2,,Gap (strategy covered)

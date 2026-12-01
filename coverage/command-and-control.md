@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Command and Control.csv` and MITRE AT
 
 - Detection strategies with at least one rule: **32 of 45**
 - Analytics (strategy x platform) with at least one rule: **122 of 184**
-- Rules that map to a Command and Control strategy: 869 of 908
+- Rules that map to a Command and Control strategy: 870 of 909
 
 ## Per platform
 
@@ -27,11 +27,11 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1001.002 Steganography | [DET0235](https://attack.mitre.org/detectionstrategies/DET0235) Detecting Steganographic Command and Control via File + Network Correlation | **0** | **0** | **0** | **0** |  | **0** |
 | T1001.003 Protocol or Service Impersonation | [DET0470](https://attack.mitre.org/detectionstrategies/DET0470) Detecting Protocol or Service Impersonation via Anomalous TLS, HTTP Header, and Port Mismatch Correlation | 3 | 1 | 1 | 1 |  | 3 |
 | T1008 Fallback Channels | [DET0499](https://attack.mitre.org/detectionstrategies/DET0499) Behavioral Detection of Fallback or Alternate C2 Channels | 5 | 1 | 1 | **0** |  | 5 |
-| T1071 Application Layer Protocol | [DET0444](https://attack.mitre.org/detectionstrategies/DET0444) Detection of Command and Control Over Application Layer Protocols | 65 | 87 | 51 |  | 30 | 129 |
+| T1071 Application Layer Protocol | [DET0444](https://attack.mitre.org/detectionstrategies/DET0444) Detection of Command and Control Over Application Layer Protocols | 65 | 87 | 52 |  | 30 | 130 |
 | T1071.001 Web Protocols | [DET0027](https://attack.mitre.org/detectionstrategies/DET0027) Detection of Web Protocol-Based C2 Over HTTP, HTTPS, or WebSockets | 108 | 96 | 87 | 77 | 77 | 132 |
 | T1071.002 File Transfer Protocols | [DET0416](https://attack.mitre.org/detectionstrategies/DET0416) Detection of File Transfer Protocol-Based C2 (FTP, FTPS, SMB, TFTP) | 7 | 1 | 1 | 1 | 1 | 10 |
 | T1071.003 Mail Protocols | [DET0135](https://attack.mitre.org/detectionstrategies/DET0135) Detection of Mail Protocol-Based C2 Activity (SMTP, IMAP, POP3) | 4 | 4 | 4 |  | 1 | 4 |
-| T1071.004 DNS | [DET0400](https://attack.mitre.org/detectionstrategies/DET0400) Behavioral Detection of DNS Tunneling and Application Layer Abuse | 47 | 34 | 10 | 24 | 24 | 48 |
+| T1071.004 DNS | [DET0400](https://attack.mitre.org/detectionstrategies/DET0400) Behavioral Detection of DNS Tunneling and Application Layer Abuse | 47 | 34 | 11 | 24 | 24 | 49 |
 | T1071.005 Publish/Subscribe Protocols | [DET0002](https://attack.mitre.org/detectionstrategies/DET0002) Behavioral Detection of Publish/Subscribe Protocol Misuse for C2 | 1 | 2 | 1 |  | 1 | 2 |
 | T1090 Proxy | [DET0445](https://attack.mitre.org/detectionstrategies/DET0445) Detection of Proxy Infrastructure Setup and Traffic Bridging | 34 | 31 | 16 | 4 | 3 | 59 |
 | T1090.001 Internal Proxy | [DET0075](https://attack.mitre.org/detectionstrategies/DET0075) Internal Proxy Behavior via Lateral Host-to-Host C2 Relay | 9 | 3 | 2 | **0** | **0** | 11 |
@@ -61,7 +61,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1568.002 Domain Generation Algorithms | [DET0419](https://attack.mitre.org/detectionstrategies/DET0419) Detection Strategy for Dynamic Resolution using Domain Generation Algorithms. | 10 | 10 | 8 | 8 |  | 12 |
 | T1568.003 DNS Calculation | [DET0262](https://attack.mitre.org/detectionstrategies/DET0262) Detection Strategy for Dynamic Resolution through DNS Calculation | **0** | **0** | **0** | **0** |  | **0** |
 | T1571 Non-Standard Port | [DET0227](https://attack.mitre.org/detectionstrategies/DET0227) Detection Strategy for Non-Standard Ports | 12 | 15 | 13 | 6 |  | 20 |
-| T1572 Protocol Tunneling | [DET0538](https://attack.mitre.org/detectionstrategies/DET0538) Detection Strategy for Protocol Tunneling accross OS platforms. | 65 | 40 | 22 | 8 |  | 98 |
+| T1572 Protocol Tunneling | [DET0538](https://attack.mitre.org/detectionstrategies/DET0538) Detection Strategy for Protocol Tunneling accross OS platforms. | 65 | 40 | 23 | 8 |  | 99 |
 | T1573 Encrypted Channel | [DET0273](https://attack.mitre.org/detectionstrategies/DET0273) Detection Strategy for Encrypted Channel across OS Platforms | 8 | 8 | 7 | 6 | 6 | 13 |
 | T1573.001 Symmetric Cryptography | [DET0143](https://attack.mitre.org/detectionstrategies/DET0143) Detection Strategy for Encrypted Channel via Symmetric Cryptography across OS Platforms | **0** | 2 | 1 | **0** | **0** | 2 |
 | T1573.002 Asymmetric Cryptography | [DET0543](https://attack.mitre.org/detectionstrategies/DET0543) Detection Strategy for Encrypted Channel via Asymmetric Cryptography across OS Platforms | 6 | 2 | 7 | 6 | 6 | 10 |
@@ -101,7 +101,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 539 |
+| platform+data component | 540 |
 | platform | 88 |
 | data component | 165 |
 | technique only | 97 |

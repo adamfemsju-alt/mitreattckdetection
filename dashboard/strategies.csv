@@ -27,7 +27,7 @@ Reconnaissance,T1593.003,Code Repositories,DET0805,Detection of Code Repositorie
 Reconnaissance,T1594,Search Victim-Owned Websites,DET0810,Detection of Search Victim-Owned Websites,11,1,1,,Full
 Reconnaissance,T1595,Active Scanning,DET0830,Detection of Active Scanning,38,1,1,,Full
 Reconnaissance,T1595.001,Scanning IP Blocks,DET0817,Detection of Scanning IP Blocks,10,1,1,,Full
-Reconnaissance,T1595.002,Vulnerability Scanning,DET0867,Detection of Vulnerability Scanning,99,1,1,,Full
+Reconnaissance,T1595.002,Vulnerability Scanning,DET0867,Detection of Vulnerability Scanning,98,1,1,,Full
 Reconnaissance,T1595.003,Wordlist Scanning,DET0868,Detection of Wordlist Scanning,20,1,1,,Full
 Reconnaissance,T1596,Search Open Technical Databases,DET0860,Detection of Search Open Technical Databases,0,1,0,PRE,No rule
 Reconnaissance,T1596.001,DNS/Passive DNS,DET0877,Detection of DNS/Passive DNS,0,1,0,PRE,No rule
@@ -78,7 +78,7 @@ Resource Development,T1587.003,Digital Certificates,DET0844,Detection of Digital
 Resource Development,T1587.004,Exploits,DET0894,Detection of Exploits,1,1,0,PRE,Partial
 Resource Development,T1588,Obtain Capabilities,DET0850,Detection of Obtain Capabilities,4,1,0,PRE,Partial
 Resource Development,T1588.001,Malware,DET0845,Detection of Malware,2,1,0,PRE,Partial
-Resource Development,T1588.002,Tool,DET0852,Detection of Tool,100,1,0,PRE,Partial
+Resource Development,T1588.002,Tool,DET0852,Detection of Tool,98,1,0,PRE,Partial
 Resource Development,T1588.003,Code Signing Certificates,DET0875,Detection of Code Signing Certificates,0,1,0,PRE,No rule
 Resource Development,T1588.004,Digital Certificates,DET0848,Detection of Digital Certificates,1,1,0,PRE,Partial
 Resource Development,T1588.005,Exploits,DET0827,Detection of Exploits,2,1,0,PRE,Partial
@@ -131,7 +131,7 @@ Execution,T1059.002,AppleScript,DET0414,Detection of AppleScript-Based Execution
 Execution,T1059.003,Windows Command Shell,DET0202,Behavioral Detection of Windows Command Shell Execution,160,1,1,,Full
 Execution,T1059.004,Unix Shell,DET0384,Behavioral Detection of Unix Shell Execution,269,4,3,ESXi,Partial
 Execution,T1059.005,Visual Basic,DET0076,Behavioral Detection of Visual Basic Execution (VBS/VBA/VBScript),64,3,3,,Full
-Execution,T1059.006,Python,DET0063,Cross-Platform Behavioral Detection of Python Execution,96,4,3,ESXi,Partial
+Execution,T1059.006,Python,DET0063,Cross-Platform Behavioral Detection of Python Execution,94,4,3,ESXi,Partial
 Execution,T1059.007,JavaScript,DET0264,Cross-Platform Detection of JavaScript Execution Abuse,78,3,3,,Full
 Execution,T1059.008,Network Device CLI,DET0142,Behavioral Detection of CLI Abuse on Network Devices,2,1,1,,Full
 Execution,T1059.009,Cloud API,DET0078,Behavioral Detection of Malicious Cloud API Scripting,7,1,1,,Full
@@ -678,7 +678,7 @@ Discovery,T1016.002,Wi-Fi Discovery,DET0464,Behavioral Detection of Wi-Fi Discov
 Discovery,T1018,Remote System Discovery,DET0574,Detection Strategy for Remote System Enumeration Behavior,90,5,5,,Full
 Discovery,T1033,System Owner/User Discovery,DET0093,Behavioral Detection of User Discovery via Local and Remote Enumeration,86,4,4,,Full
 Discovery,T1040,Network Sniffing,DET0314,Detection Strategy for Network Sniffing Across Platforms,23,5,5,,Full
-Discovery,T1046,Network Service Discovery,DET0376,Behavioral Detection Strategy for Network Service Discovery Across Platforms,99,4,4,,Full
+Discovery,T1046,Network Service Discovery,DET0376,Behavioral Detection Strategy for Network Service Discovery Across Platforms,97,4,4,,Full
 Discovery,T1049,System Network Connections Discovery,DET0320,Detection of System Network Connections Discovery Across Platforms,41,6,5,ESXi,Partial
 Discovery,T1057,Process Discovery,DET0034,Detection of Adversarial Process Discovery Behavior,35,5,4,ESXi,Partial
 Discovery,T1069,Permission Groups Discovery,DET0179,Behavioral Detection of Permission Groups Discovery,49,3,3,,Full
@@ -787,11 +787,11 @@ Command and Control,T1001.001,Junk Data,DET0011,Detecting Junk Data in C2 Channe
 Command and Control,T1001.002,Steganography,DET0235,Detecting Steganographic Command and Control via File + Network Correlation,0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Command and Control,T1001.003,Protocol or Service Impersonation,DET0470,"Detecting Protocol or Service Impersonation via Anomalous TLS, HTTP Header, and Port Mismatch Correlation",3,4,4,,Full
 Command and Control,T1008,Fallback Channels,DET0499,Behavioral Detection of Fallback or Alternate C2 Channels,5,4,3,ESXi,Partial
-Command and Control,T1071,Application Layer Protocol,DET0444,Detection of Command and Control Over Application Layer Protocols,129,4,4,,Full
+Command and Control,T1071,Application Layer Protocol,DET0444,Detection of Command and Control Over Application Layer Protocols,130,4,4,,Full
 Command and Control,T1071.001,Web Protocols,DET0027,"Detection of Web Protocol-Based C2 Over HTTP, HTTPS, or WebSockets",132,5,5,,Full
 Command and Control,T1071.002,File Transfer Protocols,DET0416,"Detection of File Transfer Protocol-Based C2 (FTP, FTPS, SMB, TFTP)",10,5,5,,Full
 Command and Control,T1071.003,Mail Protocols,DET0135,"Detection of Mail Protocol-Based C2 Activity (SMTP, IMAP, POP3)",4,4,4,,Full
-Command and Control,T1071.004,DNS,DET0400,Behavioral Detection of DNS Tunneling and Application Layer Abuse,48,5,5,,Full
+Command and Control,T1071.004,DNS,DET0400,Behavioral Detection of DNS Tunneling and Application Layer Abuse,49,5,5,,Full
 Command and Control,T1071.005,Publish/Subscribe Protocols,DET0002,Behavioral Detection of Publish/Subscribe Protocol Misuse for C2,2,4,4,,Full
 Command and Control,T1090,Proxy,DET0445,Detection of Proxy Infrastructure Setup and Traffic Bridging,59,5,5,,Full
 Command and Control,T1090.001,Internal Proxy,DET0075,Internal Proxy Behavior via Lateral Host-to-Host C2 Relay,11,5,3,"ESXi, Network Devices",Partial
@@ -821,7 +821,7 @@ Command and Control,T1568.001,Fast Flux DNS,DET0485,Detection Strategy for Dynam
 Command and Control,T1568.002,Domain Generation Algorithms,DET0419,Detection Strategy for Dynamic Resolution using Domain Generation Algorithms.,12,4,4,,Full
 Command and Control,T1568.003,DNS Calculation,DET0262,Detection Strategy for Dynamic Resolution through DNS Calculation,0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Command and Control,T1571,Non-Standard Port,DET0227,Detection Strategy for Non-Standard Ports,20,4,4,,Full
-Command and Control,T1572,Protocol Tunneling,DET0538,Detection Strategy for Protocol Tunneling accross OS platforms.,98,4,4,,Full
+Command and Control,T1572,Protocol Tunneling,DET0538,Detection Strategy for Protocol Tunneling accross OS platforms.,99,4,4,,Full
 Command and Control,T1573,Encrypted Channel,DET0273,Detection Strategy for Encrypted Channel across OS Platforms,13,5,5,,Full
 Command and Control,T1573.001,Symmetric Cryptography,DET0143,Detection Strategy for Encrypted Channel via Symmetric Cryptography across OS Platforms,2,5,2,"Windows, ESXi, Network Devices",Partial
 Command and Control,T1573.002,Asymmetric Cryptography,DET0543,Detection Strategy for Encrypted Channel via Asymmetric Cryptography across OS Platforms,10,5,5,,Full

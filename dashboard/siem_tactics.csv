@@ -122,7 +122,7 @@ Securonix,12,Collection,41,0,115,0,0
 Splunk Enterprise Security,13,Command and Control,45,28,184,107,542
 Microsoft Sentinel,13,Command and Control,45,23,184,60,250
 Google SecOps,13,Command and Control,45,23,184,60,250
-Elastic Security,13,Command and Control,45,30,184,99,509
+Elastic Security,13,Command and Control,45,30,184,99,510
 IBM QRadar,13,Command and Control,45,23,184,60,250
 CrowdStrike Falcon Next-Gen SIEM,13,Command and Control,45,23,184,60,250
 Palo Alto Cortex XSIAM,13,Command and Control,45,23,184,60,250

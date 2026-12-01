@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Execution.csv` and MITRE ATT&CK Enter
 
 - Detection strategies with at least one rule: **57 of 66**
 - Analytics (strategy x platform) with at least one rule: **101 of 127**
-- Rules that map to a Execution strategy: 2196 of 2370
+- Rules that map to a Execution strategy: 2194 of 2368
 
 ## Per platform
 
@@ -39,7 +39,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1059.003 Windows Command Shell | [DET0202](https://attack.mitre.org/detectionstrategies/DET0202) Behavioral Detection of Windows Command Shell Execution | 132 |  |  |  |  |  |  |  |  | 160 |
 | T1059.004 Unix Shell | [DET0384](https://attack.mitre.org/detectionstrategies/DET0384) Behavioral Detection of Unix Shell Execution |  | 197 | 41 | **0** | 3 |  |  |  |  | 269 |
 | T1059.005 Visual Basic | [DET0076](https://attack.mitre.org/detectionstrategies/DET0076) Behavioral Detection of Visual Basic Execution (VBS/VBA/VBScript) | 57 | 8 | 9 |  |  |  |  |  |  | 64 |
-| T1059.006 Python | [DET0063](https://attack.mitre.org/detectionstrategies/DET0063) Cross-Platform Behavioral Detection of Python Execution | 17 | 46 | 27 | **0** |  |  |  |  |  | 96 |
+| T1059.006 Python | [DET0063](https://attack.mitre.org/detectionstrategies/DET0063) Cross-Platform Behavioral Detection of Python Execution | 17 | 46 | 27 | **0** |  |  |  |  |  | 94 |
 | T1059.007 JavaScript | [DET0264](https://attack.mitre.org/detectionstrategies/DET0264) Cross-Platform Detection of JavaScript Execution Abuse | 55 | 18 | 26 |  |  |  |  |  |  | 78 |
 | T1059.008 Network Device CLI | [DET0142](https://attack.mitre.org/detectionstrategies/DET0142) Behavioral Detection of CLI Abuse on Network Devices |  |  |  |  | 2 |  |  |  |  | 2 |
 | T1059.009 Cloud API | [DET0078](https://attack.mitre.org/detectionstrategies/DET0078) Behavioral Detection of Malicious Cloud API Scripting |  |  |  |  |  |  | 5 |  |  | 7 |
@@ -134,7 +134,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 | platform+data component | 1691 |
 | platform | 218 |
 | data component | 77 |
-| technique only | 294 |
+| technique only | 292 |
 | no strategy | 90 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

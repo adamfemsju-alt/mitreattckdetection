@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Resource Development.csv` and MITRE A
 
 - Detection strategies with at least one rule: **24 of 51**
 - Analytics (strategy x platform) with at least one rule: **0 of 51**
-- Rules that map to a Resource Development strategy: 208 of 211
+- Rules that map to a Resource Development strategy: 206 of 209
 
 ## Per platform
 
@@ -51,7 +51,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1587.004 Exploits | [DET0894](https://attack.mitre.org/detectionstrategies/DET0894) Detection of Exploits | **0** | 1 |
 | T1588 Obtain Capabilities | [DET0850](https://attack.mitre.org/detectionstrategies/DET0850) Detection of Obtain Capabilities | **0** | 4 |
 | T1588.001 Malware | [DET0845](https://attack.mitre.org/detectionstrategies/DET0845) Detection of Malware | **0** | 2 |
-| T1588.002 Tool | [DET0852](https://attack.mitre.org/detectionstrategies/DET0852) Detection of Tool | **0** | 100 |
+| T1588.002 Tool | [DET0852](https://attack.mitre.org/detectionstrategies/DET0852) Detection of Tool | **0** | 98 |
 | T1588.003 Code Signing Certificates | [DET0875](https://attack.mitre.org/detectionstrategies/DET0875) Detection of Code Signing Certificates | **0** | **0** |
 | T1588.004 Digital Certificates | [DET0848](https://attack.mitre.org/detectionstrategies/DET0848) Detection of Digital Certificates | **0** | 1 |
 | T1588.005 Exploits | [DET0827](https://attack.mitre.org/detectionstrategies/DET0827) Detection of Exploits | **0** | 2 |
@@ -135,10 +135,10 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 42 |
+| platform+data component | 41 |
 | platform | 10 |
 | data component | 22 |
-| technique only | 136 |
+| technique only | 135 |
 | no strategy | 1 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

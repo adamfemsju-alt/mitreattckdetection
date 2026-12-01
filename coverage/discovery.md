@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Discovery.csv` and MITRE ATT&CK Enter
 
 - Detection strategies with at least one rule: **45 of 49**
 - Analytics (strategy x platform) with at least one rule: **128 of 175**
-- Rules that map to a Discovery strategy: 965 of 1010
+- Rules that map to a Discovery strategy: 963 of 1008
 
 ## Per platform
 
@@ -36,7 +36,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1018 Remote System Discovery | [DET0574](https://attack.mitre.org/detectionstrategies/DET0574) Detection Strategy for Remote System Enumeration Behavior | 65 | 31 | 21 | 1 | 2 |  |  |  |  |  | 90 |
 | T1033 System Owner/User Discovery | [DET0093](https://attack.mitre.org/detectionstrategies/DET0093) Behavioral Detection of User Discovery via Local and Remote Enumeration | 55 | 34 | 20 |  | 1 |  |  |  |  |  | 86 |
 | T1040 Network Sniffing | [DET0314](https://attack.mitre.org/detectionstrategies/DET0314) Detection Strategy for Network Sniffing Across Platforms | 7 | 7 | 4 |  | 3 |  | 4 |  |  |  | 23 |
-| T1046 Network Service Discovery | [DET0376](https://attack.mitre.org/detectionstrategies/DET0376) Behavioral Detection Strategy for Network Service Discovery Across Platforms | 55 | 43 | 24 |  |  | 28 |  |  |  |  | 99 |
+| T1046 Network Service Discovery | [DET0376](https://attack.mitre.org/detectionstrategies/DET0376) Behavioral Detection Strategy for Network Service Discovery Across Platforms | 55 | 41 | 24 |  |  | 28 |  |  |  |  | 97 |
 | T1049 System Network Connections Discovery | [DET0320](https://attack.mitre.org/detectionstrategies/DET0320) Detection of System Network Connections Discovery Across Platforms | 23 | 14 | 9 | **0** | 1 |  | 4 |  |  |  | 41 |
 | T1057 Process Discovery | [DET0034](https://attack.mitre.org/detectionstrategies/DET0034) Detection of Adversarial Process Discovery Behavior | 15 | 13 | 1 | **0** | 1 |  |  |  |  |  | 35 |
 | T1069 Permission Groups Discovery | [DET0179](https://attack.mitre.org/detectionstrategies/DET0179) Behavioral Detection of Permission Groups Discovery | 22 | 9 | 6 |  |  |  |  |  |  |  | 49 |
@@ -118,7 +118,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 638 |
+| platform+data component | 636 |
 | platform | 154 |
 | data component | 38 |
 | technique only | 158 |
