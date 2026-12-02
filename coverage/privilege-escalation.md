@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Privilege Escalation.csv` and MITRE A
 
 - Detection strategies with at least one rule: **90 of 96**
 - Analytics (strategy x platform) with at least one rule: **150 of 177**
-- Rules that map to a Privilege Escalation strategy: 2399 of 2576
+- Rules that map to a Privilege Escalation strategy: 2402 of 2579
 
 ## Per platform
 
@@ -53,19 +53,19 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1055.014 VDSO Hijacking | [DET0448](https://attack.mitre.org/detectionstrategies/DET0448) Detection Strategy for VDSO Hijacking on Linux |  | **0** |  |  |  |  |  |  |  |  | **0** |
 | T1055.015 ListPlanting | [DET0331](https://attack.mitre.org/detectionstrategies/DET0331) Detection Strategy for ListPlanting Injection on Windows | **0** |  |  |  |  |  |  |  |  |  | **0** |
 | T1068 Exploitation for Privilege Escalation | [DET0514](https://attack.mitre.org/detectionstrategies/DET0514) Detection Strategy for Exploitation for Privilege Escalation | 94 | 92 | 56 |  |  | 1 |  |  |  |  | 156 |
-| T1078 Valid Accounts | [DET0560](https://attack.mitre.org/detectionstrategies/DET0560) Detection of Valid Account Abuse Across Platforms | 59 | 32 | 28 |  |  | 14 |  |  |  | 150 | 472 |
-| T1078.001 Default Accounts | [DET0465](https://attack.mitre.org/detectionstrategies/DET0465) Detection of Default Account Abuse Across Platforms | 5 | 2 |  | **0** | **0** |  |  |  |  | **0** | 21 |
+| T1078 Valid Accounts | [DET0560](https://attack.mitre.org/detectionstrategies/DET0560) Detection of Valid Account Abuse Across Platforms | 59 | 32 | 29 |  |  | 14 |  |  |  | 150 | 474 |
+| T1078.001 Default Accounts | [DET0465](https://attack.mitre.org/detectionstrategies/DET0465) Detection of Default Account Abuse Across Platforms | 5 | 2 |  | **0** | **0** |  |  |  |  | **0** | 22 |
 | T1078.002 Domain Accounts | [DET0210](https://attack.mitre.org/detectionstrategies/DET0210) Abuse of Domain Accounts | 24 | **0** | **0** | **0** |  |  |  |  |  |  | 28 |
 | T1078.003 Local Accounts | [DET0407](https://attack.mitre.org/detectionstrategies/DET0407) Detection of Local Account Abuse for Initial Access and Persistence | 9 | 7 | 13 |  |  |  |  |  |  |  | 28 |
-| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 201 | 36 | 11 | 140 | 263 |
-| T1098 Account Manipulation | [DET0096](https://attack.mitre.org/detectionstrategies/DET0096) Account Manipulation Behavior Chain Detection | 59 | 17 | 4 | **0** |  |  |  | 67 |  | 76 | 402 |
+| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 202 | 36 | 11 | 140 | 264 |
+| T1098 Account Manipulation | [DET0096](https://attack.mitre.org/detectionstrategies/DET0096) Account Manipulation Behavior Chain Detection | 59 | 17 | 5 | **0** |  |  |  | 67 |  | 76 | 403 |
 | T1098.001 Additional Cloud Credentials | [DET0531](https://attack.mitre.org/detectionstrategies/DET0531) Detection Strategy for Additional Cloud Credentials in IaaS/IdP/SaaS |  |  |  |  |  |  | 33 | 13 |  | 18 | 49 |
 | T1098.002 Additional Email Delegate Permissions | [DET0373](https://attack.mitre.org/detectionstrategies/DET0373) Detection Strategy for Addition of Email Delegate Permissions | 1 |  |  |  |  |  |  |  | 1 |  | 8 |
 | T1098.003 Additional Cloud Roles | [DET0277](https://attack.mitre.org/detectionstrategies/DET0277) Detection Strategy for Role Addition to Cloud Accounts |  |  |  |  |  |  | 46 |  | 2 | 36 | 80 |
 | T1098.004 SSH Authorized Keys | [DET0126](https://attack.mitre.org/detectionstrategies/DET0126) Detection Strategy for SSH Key Injection in Authorized Keys |  | 13 | 6 | **0** | **0** |  | 1 |  |  |  | 20 |
 | T1098.005 Device Registration | [DET0036](https://attack.mitre.org/detectionstrategies/DET0036) Suspicious Device Registration via Entra ID or MFA Platform | **0** |  |  |  |  |  |  |  |  | 22 | 36 |
 | T1098.006 Additional Container Cluster Roles | [DET0572](https://attack.mitre.org/detectionstrategies/DET0572) Suspicious RoleBinding or ClusterRoleBinding Assignment in Kubernetes |  |  |  |  |  | 33 |  |  |  |  | 33 |
-| T1098.007 Additional Local or Domain Groups | [DET0310](https://attack.mitre.org/detectionstrategies/DET0310) Suspicious Addition to Local or Domain Groups | 3 | 3 | 2 |  |  |  |  |  |  |  | 9 |
+| T1098.007 Additional Local or Domain Groups | [DET0310](https://attack.mitre.org/detectionstrategies/DET0310) Suspicious Addition to Local or Domain Groups | 3 | 3 | 3 |  |  |  |  |  |  |  | 10 |
 | T1134 Access Token Manipulation | [DET0283](https://attack.mitre.org/detectionstrategies/DET0283) Behavior-chain detection for T1134 Access Token Manipulation on Windows | 22 |  |  |  |  |  |  |  |  |  | 31 |
 | T1134.001 Token Impersonation/Theft | [DET0482](https://attack.mitre.org/detectionstrategies/DET0482) Behavior-chain detection for T1134.001 Access Token Manipulation: Token Impersonation/Theft on Windows | 19 |  |  |  |  |  |  |  |  |  | 21 |
 | T1134.002 Create Process with Token | [DET0456](https://attack.mitre.org/detectionstrategies/DET0456) Behavior-chain detection for T1134.002 Create Process with Token (Windows) | 13 |  |  |  |  |  |  |  |  |  | 13 |
@@ -158,7 +158,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1704 |
+| platform+data component | 1707 |
 | platform | 373 |
 | data component | 20 |
 | technique only | 441 |

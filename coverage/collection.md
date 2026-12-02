@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Collection.csv` and MITRE ATT&CK Ente
 
 - Detection strategies with at least one rule: **34 of 41**
 - Analytics (strategy x platform) with at least one rule: **79 of 115**
-- Rules that map to a Collection strategy: 495 of 504
+- Rules that map to a Collection strategy: 496 of 505
 
 ## Per platform
 
@@ -54,9 +54,9 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1213.005 Messaging Applications | [DET0567](https://attack.mitre.org/detectionstrategies/DET0567) Detecting Unauthorized Collection from Messaging Applications in SaaS and Office Environments |  |  |  |  |  |  | **0** | **0** | **0** |
 | T1213.006 Databases | [DET0242](https://attack.mitre.org/detectionstrategies/DET0242) Suspicious Database Access and Dump Activity Across Environments (T1213.006) | **0** | **0** | **0** |  |  | 2 | **0** |  | 2 |
 | T1530 Data from Cloud Storage | [DET0484](https://attack.mitre.org/detectionstrategies/DET0484) Multi-Platform Cloud Storage Exfiltration Behavior Chain |  |  |  |  |  | 56 | 9 | 6 | 79 |
-| T1557 Adversary-in-the-Middle | [DET0296](https://attack.mitre.org/detectionstrategies/DET0296) Detect Adversary-in-the-Middle via Network and Configuration Anomalies | 24 | 5 | 6 |  | 9 |  |  |  | 37 |
+| T1557 Adversary-in-the-Middle | [DET0296](https://attack.mitre.org/detectionstrategies/DET0296) Detect Adversary-in-the-Middle via Network and Configuration Anomalies | 25 | 6 | 7 |  | 10 |  |  |  | 38 |
 | T1557.001 Name Resolution Poisoning and SMB Relay | [DET0462](https://attack.mitre.org/detectionstrategies/DET0462) Detect LLMNR/NBT-NS Poisoning and SMB Relay on Windows | 24 |  |  |  |  |  |  |  | 25 |
-| T1557.002 ARP Cache Poisoning | [DET0387](https://attack.mitre.org/detectionstrategies/DET0387) Detect ARP Cache Poisoning Across Linux, Windows, and macOS | 3 | 3 | 3 |  |  |  |  |  | 3 |
+| T1557.002 ARP Cache Poisoning | [DET0387](https://attack.mitre.org/detectionstrategies/DET0387) Detect ARP Cache Poisoning Across Linux, Windows, and macOS | 4 | 4 | 4 |  |  |  |  |  | 4 |
 | T1557.003 DHCP Spoofing | [DET0468](https://attack.mitre.org/detectionstrategies/DET0468) Detect DHCP Spoofing Across Linux, Windows, and macOS | 2 | 1 | 1 |  |  |  |  |  | 2 |
 | T1557.004 Evil Twin | [DET0379](https://attack.mitre.org/detectionstrategies/DET0379) Detect Evil Twin Wi-Fi Access Points on Network Devices |  |  |  |  | **0** |  |  |  | **0** |
 | T1560 Archive Collected Data | [DET0526](https://attack.mitre.org/detectionstrategies/DET0526) Detect Archiving and Encryption of Collected Data (T1560) | 10 | 8 | 5 |  |  |  |  |  | 17 |
@@ -103,7 +103,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 |---|---|
 | platform+data component | 276 |
 | platform | 96 |
-| data component | 32 |
+| data component | 33 |
 | technique only | 98 |
 | no strategy | 2 |
 

@@ -68,13 +68,13 @@ T1601.001,Patch System Image,DET0469,Detection Strategy for Patch System Image o
 T1601.002,Downgrade System Image,DET0569,Detection Strategy for Downgrade System Image on Network Devices,AN1570,Network Devices,"Command Execution, File Modification, File Metadata",0,0,,Gap
 T1647,Plist File Modification,DET0109,Detection Strategy for Plist File Modification (T1647),AN0306,macOS,"File Modification, Process Creation, Command Execution",9,9,Elastic Detection Rules: 8; Splunk Security Content: 1,Covered
 T1666,Modify Cloud Resource Hierarchy,DET0155,Detection Strategy for Modify Cloud Resource Hierarchy,AN0442,IaaS,Cloud Service Modification,1,1,Panther Rules: 1,Covered
-T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1369,Windows,"Service Creation, Process Termination, Windows Registry Key Modification",136,284,Sigma Rules: 135; ThreatDefence Agentic: 1,Covered
-T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1370,Linux,"Process Creation, Service Metadata",108,284,Sigma Rules: 6; Splunk Security Content: 102,Covered
-T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1371,macOS,"Process Creation, Service Metadata",103,284,Sigma Rules: 1; Splunk Security Content: 102,Covered
-T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN2044,ESXi,"Command Execution, Service Modification",0,284,,Gap (strategy covered)
-T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1374,Network Devices,"Service Metadata, Host Status",2,284,Sigma Rules: 2,Covered
-T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1373,Containers,Service Metadata,0,284,,Gap (strategy covered)
-T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1372,IaaS,Cloud Service Modification,7,284,Sigma Rules: 7,Covered
+T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1369,Windows,"Service Creation, Process Termination, Windows Registry Key Modification",136,285,Sigma Rules: 135; ThreatDefence Agentic: 1,Covered
+T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1370,Linux,"Process Creation, Service Metadata",108,285,Sigma Rules: 6; Splunk Security Content: 102,Covered
+T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1371,macOS,"Process Creation, Service Metadata",103,285,Sigma Rules: 1; Splunk Security Content: 102,Covered
+T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN2044,ESXi,"Command Execution, Service Modification",0,285,,Gap (strategy covered)
+T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1374,Network Devices,"Service Metadata, Host Status",2,285,Sigma Rules: 2,Covered
+T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1373,Containers,Service Metadata,0,285,,Gap (strategy covered)
+T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,AN1372,IaaS,Cloud Service Modification,7,285,Sigma Rules: 7,Covered
 T1685.001,Disable or Modify Windows Event Log,DET0187,Detect Disabled Windows Event Log,AN0535,Windows,"Service Metadata, Application Log Content, Windows Registry Key Modification, Process Creation",38,39,Sigma Rules: 26; Splunk Security Content: 12,Covered
 T1685.002,Disable or Modify Cloud Log,DET0289,Detection Strategy for Disable or Modify Cloud Log,AN0801,IaaS,"Cloud Service Disable, Cloud Service Modification",3,22,Sigma Rules: 3,Covered
 T1685.002,Disable or Modify Cloud Log,DET0289,Detection Strategy for Disable or Modify Cloud Log,AN0804,SaaS,Cloud Service Disable,0,22,,Gap (strategy covered)
@@ -84,7 +84,7 @@ T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across 
 T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across OS Platforms,AN0869,Linux,"Process Creation, Host Status",0,0,,Gap
 T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across OS Platforms,AN0870,macOS,"Process Creation, Host Status",0,0,,Gap
 T1685.004,Disable or Modify Linux Audit System Log,DET0062,Detection Strategy for Disable or Modify Linux Audit System Log,AN0171,Linux,"Command Execution, Process Modification, File Modification, Service Metadata",4,4,Sigma Rules: 1; Splunk Security Content: 3,Covered
-T1685.005,Clear Windows Event Logs,DET0532,Detection of Event Log Clearing on Windows via Behavioral Chain,AN1472,Windows,"Application Log Content, Process Creation, File Deletion",12,12,Sigma Rules: 7; Splunk Security Content: 5,Covered
+T1685.005,Clear Windows Event Logs,DET0532,Detection of Event Log Clearing on Windows via Behavioral Chain,AN1472,Windows,"Application Log Content, Process Creation, File Deletion",12,13,Sigma Rules: 7; Splunk Security Content: 5,Covered
 T1685.006,Clear Linux or Mac System Logs,DET0520,Behavioral Detection of Log File Clearing on Linux and macOS,AN1438,Linux,"Process Creation, File Deletion",3,4,Sigma Rules: 3,Covered
 T1685.006,Clear Linux or Mac System Logs,DET0520,Behavioral Detection of Log File Clearing on Linux and macOS,AN1439,macOS,"Process Creation, File Modification",1,4,Sigma Rules: 1,Covered
 T1685.007,Impair Autonomous Defenses,DET0943,Adversarial Content Inducing Autonomous Defense Impairment,AN2294,SaaS,,0,0,,Gap
@@ -102,9 +102,9 @@ T1687,Exploitation for Defense Impairment,DET0900,Detection of Defense Impairmen
 T1687,Exploitation for Defense Impairment,DET0900,Detection of Defense Impairment,AN2041,IaaS,"Cloud Service Disable, Instance Modification, Firewall Rule Modification",0,0,,Gap
 T1687,Exploitation for Defense Impairment,DET0900,Detection of Defense Impairment,AN2042,SaaS,Application Log Content,0,0,,Gap
 T1688,Safe Mode Boot,DET0116,Detection Strategy for Safe Mode Boot Abuse,AN0323,Windows,"Process Creation, Windows Registry Key Modification, Windows Registry Key Creation",1,1,Splunk Security Content: 1,Covered
-T1689,Downgrade Attack,DET0350,Detecting Downgrade Attacks,AN0995,Windows,"Process Creation, Windows Registry Key Modification",3,3,Sigma Rules: 1; Splunk Security Content: 2,Covered
-T1689,Downgrade Attack,DET0350,Detecting Downgrade Attacks,AN0996,Linux,"Command Execution, Process Metadata",2,3,Splunk Security Content: 2,Covered
-T1689,Downgrade Attack,DET0350,Detecting Downgrade Attacks,AN0997,macOS,"Process Creation, Process Metadata",2,3,Splunk Security Content: 2,Covered
+T1689,Downgrade Attack,DET0350,Detecting Downgrade Attacks,AN0995,Windows,"Process Creation, Windows Registry Key Modification",5,5,Sigma Rules: 1; Splunk Security Content: 4,Covered
+T1689,Downgrade Attack,DET0350,Detecting Downgrade Attacks,AN0996,Linux,"Command Execution, Process Metadata",4,5,Splunk Security Content: 4,Covered
+T1689,Downgrade Attack,DET0350,Detecting Downgrade Attacks,AN0997,macOS,"Process Creation, Process Metadata",4,5,Splunk Security Content: 4,Covered
 T1690,Prevent Command History Logging,DET0563,Detection Strategy for Defense Impairment via Prevent Command History Logging across OS platforms.,AN1557,Windows,"Command Execution, Process Creation",2,3,Splunk Security Content: 2,Covered
 T1690,Prevent Command History Logging,DET0563,Detection Strategy for Defense Impairment via Prevent Command History Logging across OS platforms.,AN1555,Linux,"Command Execution, Process Creation",3,3,Sigma Rules: 1; Splunk Security Content: 2,Covered
 T1690,Prevent Command History Logging,DET0563,Detection Strategy for Defense Impairment via Prevent Command History Logging across OS platforms.,AN1556,macOS,Command Execution,2,3,Splunk Security Content: 2,Covered

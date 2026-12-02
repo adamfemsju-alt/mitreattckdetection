@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Exfiltration.csv` and MITRE ATT&CK En
 
 - Detection strategies with at least one rule: **18 of 20**
 - Analytics (strategy x platform) with at least one rule: **52 of 73**
-- Rules that map to a Exfiltration strategy: 338 of 367
+- Rules that map to a Exfiltration strategy: 342 of 371
 
 ## Per platform
 
@@ -31,15 +31,15 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1020.001 Traffic Duplication | [DET0403](https://attack.mitre.org/detectionstrategies/DET0403) Detection Strategy for Traffic Duplication via Mirroring in IaaS and Network Devices |  |  |  |  | 1 | 1 |  |  | 1 |
 | T1029 Scheduled Transfer | [DET0399](https://attack.mitre.org/detectionstrategies/DET0399) Detection Strategy for Scheduled Transfer and Recurrent Exfiltration Patterns | 1 | **0** | **0** |  |  |  |  |  | 1 |
 | T1030 Data Transfer Size Limits | [DET0213](https://attack.mitre.org/detectionstrategies/DET0213) Detection Strategy for Data Transfer Size Limits and Chunked Exfiltration | 8 | 9 | 6 |  |  |  |  |  | 18 |
-| T1041 Exfiltration Over C2 Channel | [DET0348](https://attack.mitre.org/detectionstrategies/DET0348) Detection Strategy for Exfiltration Over C2 Channel | 28 | 25 | 21 | 18 |  |  |  |  | 40 |
-| T1048 Exfiltration Over Alternative Protocol | [DET0131](https://attack.mitre.org/detectionstrategies/DET0131) Behavioral Detection Strategy for Exfiltration Over Alternative Protocol | 41 | 26 | 18 | 8 |  | 11 |  |  | 62 |
+| T1041 Exfiltration Over C2 Channel | [DET0348](https://attack.mitre.org/detectionstrategies/DET0348) Detection Strategy for Exfiltration Over C2 Channel | 30 | 27 | 23 | 20 |  |  |  |  | 42 |
+| T1048 Exfiltration Over Alternative Protocol | [DET0131](https://attack.mitre.org/detectionstrategies/DET0131) Behavioral Detection Strategy for Exfiltration Over Alternative Protocol | 43 | 28 | 20 | 8 |  | 11 |  |  | 64 |
 | T1048.001 Exfiltration Over Symmetric Encrypted Non-C2 Protocol | [DET0503](https://attack.mitre.org/detectionstrategies/DET0503) Behavioral Detection Strategy for Exfiltration Over Symmetric Encrypted Non-C2 Protocol | 2 | 2 | 1 | **0** |  |  |  |  | 5 |
 | T1048.002 Exfiltration Over Asymmetric Encrypted Non-C2 Protocol | [DET0512](https://attack.mitre.org/detectionstrategies/DET0512) Detection of Exfiltration Over Asymmetric Encrypted Non-C2 Protocol | **0** | **0** | **0** | **0** |  |  |  |  | **0** |
-| T1048.003 Exfiltration Over Unencrypted Non-C2 Protocol | [DET0149](https://attack.mitre.org/detectionstrategies/DET0149) Detection of Exfiltration Over Unencrypted Non-C2 Protocol | 30 | 21 | 16 | 11 | 12 |  |  |  | 42 |
+| T1048.003 Exfiltration Over Unencrypted Non-C2 Protocol | [DET0149](https://attack.mitre.org/detectionstrategies/DET0149) Detection of Exfiltration Over Unencrypted Non-C2 Protocol | 31 | 22 | 17 | 11 | 12 |  |  |  | 43 |
 | T1052 Exfiltration Over Physical Medium | [DET0123](https://attack.mitre.org/detectionstrategies/DET0123) Detection of Data Exfiltration via Removable Media | 2 | **0** | 1 |  |  |  |  |  | 4 |
 | T1052.001 Exfiltration over USB | [DET0220](https://attack.mitre.org/detectionstrategies/DET0220) Detection of USB-Based Data Exfiltration | 2 | **0** | 1 |  |  |  |  |  | 4 |
 | T1537 Transfer Data to Cloud Account | [DET0573](https://attack.mitre.org/detectionstrategies/DET0573) Cross-Platform Detection of Data Transfer to Cloud Account |  |  |  |  |  | 30 | 8 | 3 | 45 |
-| T1567 Exfiltration Over Web Service | [DET0548](https://attack.mitre.org/detectionstrategies/DET0548) Detection Strategy for Exfiltration Over Web Service | 31 | 16 | 15 | 6 |  |  | 32 |  | 100 |
+| T1567 Exfiltration Over Web Service | [DET0548](https://attack.mitre.org/detectionstrategies/DET0548) Detection Strategy for Exfiltration Over Web Service | 32 | 17 | 16 | 6 |  |  | 32 |  | 101 |
 | T1567.001 Exfiltration to Code Repository | [DET0318](https://attack.mitre.org/detectionstrategies/DET0318) Detection Strategy for Exfiltration to Code Repository | 3 | 1 | **0** | **0** |  |  |  |  | 12 |
 | T1567.002 Exfiltration to Cloud Storage | [DET0570](https://attack.mitre.org/detectionstrategies/DET0570) Detection Strategy for Exfiltration to Cloud Storage | 28 | 11 | 11 | 4 |  |  |  |  | 46 |
 | T1567.003 Exfiltration to Text Storage Sites | [DET0284](https://attack.mitre.org/detectionstrategies/DET0284) Detection Strategy for Exfiltration to Text Storage Sites | 1 | 1 | 1 | **0** |  |  |  |  | 3 |
@@ -70,9 +70,9 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 172 |
+| platform+data component | 174 |
 | platform | 65 |
-| data component | 47 |
+| data component | 49 |
 | technique only | 73 |
 | no strategy | 10 |
 

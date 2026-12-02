@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Reconnaissance.csv` and MITRE ATT&CK 
 
 - Detection strategies with at least one rule: **22 of 46**
 - Analytics (strategy x platform) with at least one rule: **6 of 46**
-- Rules that map to a Reconnaissance strategy: 177 of 183
+- Rules that map to a Reconnaissance strategy: 179 of 185
 
 ## Per platform
 
@@ -43,7 +43,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1593.001 Social Media | [DET0812](https://attack.mitre.org/detectionstrategies/DET0812) Detection of Social Media | **0** | **0** |
 | T1593.002 Search Engines | [DET0811](https://attack.mitre.org/detectionstrategies/DET0811) Detection of Search Engines | **0** | 2 |
 | T1593.003 Code Repositories | [DET0805](https://attack.mitre.org/detectionstrategies/DET0805) Detection of Code Repositories | **0** | 2 |
-| T1594 Search Victim-Owned Websites | [DET0810](https://attack.mitre.org/detectionstrategies/DET0810) Detection of Search Victim-Owned Websites | 7 | 11 |
+| T1594 Search Victim-Owned Websites | [DET0810](https://attack.mitre.org/detectionstrategies/DET0810) Detection of Search Victim-Owned Websites | 8 | 13 |
 | T1595 Active Scanning | [DET0830](https://attack.mitre.org/detectionstrategies/DET0830) Detection of Active Scanning | 25 | 38 |
 | T1595.001 Scanning IP Blocks | [DET0817](https://attack.mitre.org/detectionstrategies/DET0817) Detection of Scanning IP Blocks | 10 | 10 |
 | T1595.002 Vulnerability Scanning | [DET0867](https://attack.mitre.org/detectionstrategies/DET0867) Detection of Vulnerability Scanning | 67 | 98 |
@@ -121,8 +121,8 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 |---|---|
 | platform+data component | 20 |
 | platform | 5 |
-| data component | 95 |
-| technique only | 57 |
+| data component | 96 |
+| technique only | 58 |
 | no strategy | 6 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

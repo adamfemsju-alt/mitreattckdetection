@@ -99,7 +99,7 @@ Collection,SaaS,8,3
 Collection,Office Suite,5,4
 Command and Control,Windows,45,29
 Command and Control,Linux,45,32
-Command and Control,macOS,45,29
+Command and Control,macOS,45,30
 Command and Control,ESXi,31,19
 Command and Control,Network Devices,18,13
 Exfiltration,Windows,18,14

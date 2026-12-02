@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Discovery.csv` and MITRE ATT&CK Enter
 
 - Detection strategies with at least one rule: **45 of 49**
 - Analytics (strategy x platform) with at least one rule: **128 of 175**
-- Rules that map to a Discovery strategy: 963 of 1008
+- Rules that map to a Discovery strategy: 964 of 1009
 
 ## Per platform
 
@@ -49,7 +49,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1087.001 Local Account | [DET0303](https://attack.mitre.org/detectionstrategies/DET0303) Local Account Enumeration Across Host Platforms | 34 | 18 | 16 | **0** |  |  |  |  |  |  | 46 |
 | T1087.002 Domain Account | [DET0129](https://attack.mitre.org/detectionstrategies/DET0129) Domain Account Enumeration Across Platforms | 72 | 28 | 29 |  |  |  |  |  |  |  | 80 |
 | T1087.003 Email Account | [DET0229](https://attack.mitre.org/detectionstrategies/DET0229) Enumeration of Global Address Lists via Email Account Discovery | 1 |  |  |  |  |  |  |  | **0** |  | 1 |
-| T1087.004 Cloud Account | [DET0386](https://attack.mitre.org/detectionstrategies/DET0386) Cloud Account Enumeration via API, CLI, and Scripting Interfaces |  |  |  |  |  |  | 23 | 2 | **0** | 17 | 29 |
+| T1087.004 Cloud Account | [DET0386](https://attack.mitre.org/detectionstrategies/DET0386) Cloud Account Enumeration via API, CLI, and Scripting Interfaces |  |  |  |  |  |  | 23 | 2 | **0** | 17 | 30 |
 | T1120 Peripheral Device Discovery | [DET0491](https://attack.mitre.org/detectionstrategies/DET0491) Peripheral Device Enumeration via System Utilities and API Calls | 5 | **0** | **0** |  |  |  |  |  |  |  | 6 |
 | T1124 System Time Discovery | [DET0151](https://attack.mitre.org/detectionstrategies/DET0151) Behavior-chain, platform-aware detection strategy for T1124 System Time Discovery | 4 | 1 | 1 | **0** | 1 |  |  |  |  |  | 6 |
 | T1135 Network Share Discovery | [DET0182](https://attack.mitre.org/detectionstrategies/DET0182) Behavior-chain detection for T1135 Network Share Discovery across Windows, Linux, and macOS | 20 | 9 | 8 |  |  |  |  |  |  |  | 26 |
@@ -121,7 +121,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 | platform+data component | 636 |
 | platform | 154 |
 | data component | 38 |
-| technique only | 158 |
+| technique only | 159 |
 | no strategy | 22 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Defense Impairment.csv` and MITRE ATT
 
 - Detection strategies with at least one rule: **49 of 57**
 - Analytics (strategy x platform) with at least one rule: **75 of 111**
-- Rules that map to a Defense Impairment strategy: 1057 of 1083
+- Rules that map to a Defense Impairment strategy: 1061 of 1087
 
 ## Per platform
 
@@ -68,12 +68,12 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1601.002 Downgrade System Image | [DET0569](https://attack.mitre.org/detectionstrategies/DET0569) Detection Strategy for Downgrade System Image on Network Devices |  |  |  |  | **0** |  |  |  |  |  | **0** |
 | T1647 Plist File Modification | [DET0109](https://attack.mitre.org/detectionstrategies/DET0109) Detection Strategy for Plist File Modification (T1647) |  |  | 9 |  |  |  |  |  |  |  | 9 |
 | T1666 Modify Cloud Resource Hierarchy | [DET0155](https://attack.mitre.org/detectionstrategies/DET0155) Detection Strategy for Modify Cloud Resource Hierarchy |  |  |  |  |  |  | 1 |  |  |  | 1 |
-| T1685 Disable or Modify Tools | [DET0497](https://attack.mitre.org/detectionstrategies/DET0497) Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms. | 136 | 108 | 103 | **0** | 2 | **0** | 7 |  |  |  | 284 |
+| T1685 Disable or Modify Tools | [DET0497](https://attack.mitre.org/detectionstrategies/DET0497) Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms. | 136 | 108 | 103 | **0** | 2 | **0** | 7 |  |  |  | 285 |
 | T1685.001 Disable or Modify Windows Event Log | [DET0187](https://attack.mitre.org/detectionstrategies/DET0187) Detect Disabled Windows Event Log | 38 |  |  |  |  |  |  |  |  |  | 39 |
 | T1685.002 Disable or Modify Cloud Log | [DET0289](https://attack.mitre.org/detectionstrategies/DET0289) Detection Strategy for Disable or Modify Cloud Log |  |  |  |  |  |  | 3 | **0** | **0** | 1 | 22 |
 | T1685.003 Modify or Spoof Tool UI | [DET0311](https://attack.mitre.org/detectionstrategies/DET0311) Detection for Spoofing Tool UI across OS Platforms | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1685.004 Disable or Modify Linux Audit System Log | [DET0062](https://attack.mitre.org/detectionstrategies/DET0062) Detection Strategy for Disable or Modify Linux Audit System Log |  | 4 |  |  |  |  |  |  |  |  | 4 |
-| T1685.005 Clear Windows Event Logs | [DET0532](https://attack.mitre.org/detectionstrategies/DET0532) Detection of Event Log Clearing on Windows via Behavioral Chain | 12 |  |  |  |  |  |  |  |  |  | 12 |
+| T1685.005 Clear Windows Event Logs | [DET0532](https://attack.mitre.org/detectionstrategies/DET0532) Detection of Event Log Clearing on Windows via Behavioral Chain | 12 |  |  |  |  |  |  |  |  |  | 13 |
 | T1685.006 Clear Linux or Mac System Logs | [DET0520](https://attack.mitre.org/detectionstrategies/DET0520) Behavioral Detection of Log File Clearing on Linux and macOS |  | 3 | 1 |  |  |  |  |  |  |  | 4 |
 | T1685.007 Impair Autonomous Defenses | [DET0943](https://attack.mitre.org/detectionstrategies/DET0943) Adversarial Content Inducing Autonomous Defense Impairment |  |  |  |  |  |  |  | **0** |  |  | **0** |
 | T1686 Disable or Modify System Firewall | [DET0145](https://attack.mitre.org/detectionstrategies/DET0145) Detection of Disabled or Modified System Firewalls across OS Platforms. | 10 | 17 | 10 | **0** | **0** |  |  |  |  |  | 18 |
@@ -82,7 +82,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1686.003 Windows Host Firewall | [DET0901](https://attack.mitre.org/detectionstrategies/DET0901) Detect Windows Firewall | 19 |  |  |  |  |  |  |  |  |  | 19 |
 | T1687 Exploitation for Defense Impairment | [DET0900](https://attack.mitre.org/detectionstrategies/DET0900) Detection of Defense Impairment | **0** | **0** | **0** |  |  |  | **0** | **0** |  |  | **0** |
 | T1688 Safe Mode Boot | [DET0116](https://attack.mitre.org/detectionstrategies/DET0116) Detection Strategy for Safe Mode Boot Abuse | 1 |  |  |  |  |  |  |  |  |  | 1 |
-| T1689 Downgrade Attack | [DET0350](https://attack.mitre.org/detectionstrategies/DET0350) Detecting Downgrade Attacks | 3 | 2 | 2 |  |  |  |  |  |  |  | 3 |
+| T1689 Downgrade Attack | [DET0350](https://attack.mitre.org/detectionstrategies/DET0350) Detecting Downgrade Attacks | 5 | 4 | 4 |  |  |  |  |  |  |  | 5 |
 | T1690 Prevent Command History Logging | [DET0563](https://attack.mitre.org/detectionstrategies/DET0563) Detection Strategy for Defense Impairment via Prevent Command History Logging across OS platforms. | 2 | 3 | 2 | **0** | **0** |  |  |  |  |  | 3 |
 
 ## Gaps
@@ -123,10 +123,10 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 710 |
+| platform+data component | 712 |
 | platform | 192 |
-| data component | 19 |
-| technique only | 137 |
+| data component | 20 |
+| technique only | 138 |
 | no strategy | 25 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Credential Access.csv` and MITRE ATT&
 
 - Detection strategies with at least one rule: **61 of 68**
 - Analytics (strategy x platform) with at least one rule: **148 of 201**
-- Rules that map to a Credential Access strategy: 1311 of 1358
+- Rules that map to a Credential Access strategy: 1316 of 1363
 
 ## Per platform
 
@@ -49,14 +49,14 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1111 Multi-Factor Authentication Interception | [DET0246](https://attack.mitre.org/detectionstrategies/DET0246) Detection Strategy for MFA Interception via Input Capture and Smart Card Proxying | **0** | **0** | **0** |  |  |  |  |  |  | 2 |
 | T1187 Forced Authentication | [DET0022](https://attack.mitre.org/detectionstrategies/DET0022) Detect Forced SMB/WebDAV Authentication via lure files and outbound NTLM | 23 |  |  |  |  |  |  |  |  | 25 |
 | T1212 Exploitation for Credential Access | [DET0174](https://attack.mitre.org/detectionstrategies/DET0174) Detection Strategy for Exploitation for Credential Access | 5 | 5 | 1 |  |  |  |  |  | 1 | 12 |
-| T1528 Steal Application Access Token | [DET0515](https://attack.mitre.org/detectionstrategies/DET0515) Detection Strategy for T1528 - Steal Application Access Token |  |  |  |  | 3 | 49 | 15 | **0** | 45 | 79 |
+| T1528 Steal Application Access Token | [DET0515](https://attack.mitre.org/detectionstrategies/DET0515) Detection Strategy for T1528 - Steal Application Access Token |  |  |  |  | 3 | 50 | 15 | **0** | 45 | 80 |
 | T1539 Steal Web Session Cookie | [DET0509](https://attack.mitre.org/detectionstrategies/DET0509) Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts | 6 | **0** | 4 |  |  |  | 3 | 1 |  | 27 |
-| T1552 Unsecured Credentials | [DET0412](https://attack.mitre.org/detectionstrategies/DET0412) Detect Access or Search for Unsecured Credentials Across Platforms | 31 | 42 | 20 | 6 | 48 |  | 11 |  | 16 | 156 |
+| T1552 Unsecured Credentials | [DET0412](https://attack.mitre.org/detectionstrategies/DET0412) Detect Access or Search for Unsecured Credentials Across Platforms | 31 | 42 | 20 | 6 | 48 |  | 11 |  | 16 | 159 |
 | T1552.001 Credentials In Files | [DET0307](https://attack.mitre.org/detectionstrategies/DET0307) Detect Access to Unsecured Credential Files Across Platforms | 36 | 34 | 17 |  | 15 | 15 |  |  |  | 92 |
 | T1552.002 Credentials in Registry | [DET0250](https://attack.mitre.org/detectionstrategies/DET0250) Detect Credential Discovery via Windows Registry Enumeration | 11 |  |  |  |  |  |  |  |  | 13 |
 | T1552.003 Shell History | [DET0385](https://attack.mitre.org/detectionstrategies/DET0385) Detect Access and Parsing of .bash_history Files for Credential Harvesting |  | 2 | 1 |  |  |  |  |  |  | 4 |
 | T1552.004 Private Keys | [DET0549](https://attack.mitre.org/detectionstrategies/DET0549) Detect Suspicious Access to Private Key Files and Export Attempts Across Platforms | 16 | 11 | 7 | 1 |  |  |  |  |  | 26 |
-| T1552.005 Cloud Instance Metadata API | [DET0001](https://attack.mitre.org/detectionstrategies/DET0001) Detect Access to Cloud Instance Metadata API (IaaS) |  |  |  |  |  | 24 |  |  |  | 35 |
+| T1552.005 Cloud Instance Metadata API | [DET0001](https://attack.mitre.org/detectionstrategies/DET0001) Detect Access to Cloud Instance Metadata API (IaaS) |  |  |  |  |  | 27 |  |  |  | 38 |
 | T1552.006 Group Policy Preferences | [DET0381](https://attack.mitre.org/detectionstrategies/DET0381) Detect Access and Decryption of Group Policy Preference (GPP) Credentials in SYSVOL | 8 |  |  |  |  |  |  |  |  | 8 |
 | T1552.007 Container API | [DET0198](https://attack.mitre.org/detectionstrategies/DET0198) Detect Abuse of Container APIs for Credential Access |  |  |  |  | 30 |  |  |  |  | 39 |
 | T1552.008 Chat Messages | [DET0111](https://attack.mitre.org/detectionstrategies/DET0111) Detect Unsecured Credentials Shared in Chat Messages |  |  |  |  |  |  | **0** | **0** |  | **0** |
@@ -77,9 +77,9 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1556.007 Hybrid Identity | [DET0293](https://attack.mitre.org/detectionstrategies/DET0293) Detect Hybrid Identity Authentication Process Modification | 1 |  |  |  |  | 2 | 1 | **0** | 2 | 4 |
 | T1556.008 Network Provider DLL | [DET0580](https://attack.mitre.org/detectionstrategies/DET0580) Detect Network Provider DLL Registration and Credential Capture | 1 |  |  |  |  |  |  |  |  | 1 |
 | T1556.009 Conditional Access Policies | [DET0030](https://attack.mitre.org/detectionstrategies/DET0030) Detect Conditional Access Policy Modification in Identity and Cloud Platforms |  |  |  |  |  | 6 |  |  | 5 | 13 |
-| T1557 Adversary-in-the-Middle | [DET0296](https://attack.mitre.org/detectionstrategies/DET0296) Detect Adversary-in-the-Middle via Network and Configuration Anomalies | 24 | 5 | 6 | 9 |  |  |  |  |  | 37 |
+| T1557 Adversary-in-the-Middle | [DET0296](https://attack.mitre.org/detectionstrategies/DET0296) Detect Adversary-in-the-Middle via Network and Configuration Anomalies | 25 | 6 | 7 | 10 |  |  |  |  |  | 38 |
 | T1557.001 Name Resolution Poisoning and SMB Relay | [DET0462](https://attack.mitre.org/detectionstrategies/DET0462) Detect LLMNR/NBT-NS Poisoning and SMB Relay on Windows | 24 |  |  |  |  |  |  |  |  | 25 |
-| T1557.002 ARP Cache Poisoning | [DET0387](https://attack.mitre.org/detectionstrategies/DET0387) Detect ARP Cache Poisoning Across Linux, Windows, and macOS | 3 | 3 | 3 |  |  |  |  |  |  | 3 |
+| T1557.002 ARP Cache Poisoning | [DET0387](https://attack.mitre.org/detectionstrategies/DET0387) Detect ARP Cache Poisoning Across Linux, Windows, and macOS | 4 | 4 | 4 |  |  |  |  |  |  | 4 |
 | T1557.003 DHCP Spoofing | [DET0468](https://attack.mitre.org/detectionstrategies/DET0468) Detect DHCP Spoofing Across Linux, Windows, and macOS | 2 | 1 | 1 |  |  |  |  |  |  | 2 |
 | T1557.004 Evil Twin | [DET0379](https://attack.mitre.org/detectionstrategies/DET0379) Detect Evil Twin Wi-Fi Access Points on Network Devices |  |  |  | **0** |  |  |  |  |  | **0** |
 | T1558 Steal or Forge Kerberos Tickets | [DET0522](https://attack.mitre.org/detectionstrategies/DET0522) Detect Kerberos Ticket Theft or Forgery (T1558) | 28 | 7 | 9 |  |  |  |  |  |  | 35 |
@@ -134,9 +134,9 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 802 |
-| platform | 254 |
-| data component | 39 |
+| platform+data component | 807 |
+| platform | 253 |
+| data component | 40 |
 | technique only | 244 |
 | no strategy | 19 |
 

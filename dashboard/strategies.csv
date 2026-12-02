@@ -24,7 +24,7 @@ Reconnaissance,T1593,Search Open Websites/Domains,DET0856,Detection of Search Op
 Reconnaissance,T1593.001,Social Media,DET0812,Detection of Social Media,0,1,0,PRE,No rule
 Reconnaissance,T1593.002,Search Engines,DET0811,Detection of Search Engines,2,1,0,PRE,Partial
 Reconnaissance,T1593.003,Code Repositories,DET0805,Detection of Code Repositories,2,1,0,PRE,Partial
-Reconnaissance,T1594,Search Victim-Owned Websites,DET0810,Detection of Search Victim-Owned Websites,11,1,1,,Full
+Reconnaissance,T1594,Search Victim-Owned Websites,DET0810,Detection of Search Victim-Owned Websites,13,1,1,,Full
 Reconnaissance,T1595,Active Scanning,DET0830,Detection of Active Scanning,38,1,1,,Full
 Reconnaissance,T1595.001,Scanning IP Blocks,DET0817,Detection of Scanning IP Blocks,10,1,1,,Full
 Reconnaissance,T1595.002,Vulnerability Scanning,DET0867,Detection of Vulnerability Scanning,98,1,1,,Full
@@ -96,18 +96,18 @@ Resource Development,T1650,Acquire Access,DET0884,Detection of Acquire Access,0,
 Resource Development,T1683,Generate Content,DET0916,Detection of Generate Content,0,1,0,PRE,No rule
 Resource Development,T1683.001,Written Content,DET0917,Detection of Written Content,0,1,0,PRE,No rule
 Resource Development,T1683.002,Audio-Visual Content,DET0918,Detection of Audio-Visual Content,0,1,0,PRE,No rule
-Initial Access,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,472,5,5,,Full
-Initial Access,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Partial
+Initial Access,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,474,5,5,,Full
+Initial Access,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,22,5,2,"ESXi, Network Devices, Identity Provider",Partial
 Initial Access,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Partial
 Initial Access,T1078.003,Local Accounts,DET0407,Detection of Local Account Abuse for Initial Access and Persistence,28,3,3,,Full
-Initial Access,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,263,4,4,,Full
+Initial Access,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,264,4,4,,Full
 Initial Access,T1091,Replication Through Removable Media,DET0301,Removable Media Execution Chain Detection via File and Process Activity,9,1,1,,Full
 Initial Access,T1133,External Remote Services,DET0354,"Behavior-chain detection for T1133 External Remote Services across Windows, Linux, macOS, Containers",102,4,4,,Full
 Initial Access,T1189,Drive-by Compromise,DET0176,"Drive-by Compromise — Behavior-based, Multi-platform Detection Strategy (T1189)",14,4,4,,Full
-Initial Access,T1190,Exploit Public-Facing Application,DET0080,Exploit Public-Facing Application – multi-signal correlation (request → error → post-exploit process/egress),359,7,7,,Full
-Initial Access,T1195,Supply Chain Compromise,DET0537,Behavioral detection for Supply Chain Compromise (package/update tamper → install → first-run),60,3,3,,Full
+Initial Access,T1190,Exploit Public-Facing Application,DET0080,Exploit Public-Facing Application – multi-signal correlation (request → error → post-exploit process/egress),361,7,7,,Full
+Initial Access,T1195,Supply Chain Compromise,DET0537,Behavioral detection for Supply Chain Compromise (package/update tamper → install → first-run),61,3,3,,Full
 Initial Access,T1195.001,Compromise Software Dependencies and Development Tools,DET0009,Supply-chain tamper in dependencies/dev-tools (manager→write/install→first-run→egress),12,3,3,,Full
-Initial Access,T1195.002,Compromise Software Supply Chain,DET0309,Compromised software/update chain (installer/write → first-run/child → egress/signature anomaly),40,3,3,,Full
+Initial Access,T1195.002,Compromise Software Supply Chain,DET0309,Compromised software/update chain (installer/write → first-run/child → egress/signature anomaly),41,3,3,,Full
 Initial Access,T1195.003,Compromise Hardware Supply Chain,DET0368,Hardware Supply Chain Compromise Detection via Host Status & Boot Integrity Checks,0,3,0,"Windows, Linux, macOS",No rule
 Initial Access,T1199,Trusted Relationship,DET0488,Detect abuse of Trusted Relationships (third-party and delegated admin access),12,7,4,"Windows, Linux, macOS",Partial
 Initial Access,T1200,Hardware Additions,DET0069,Detect unauthorized or suspicious Hardware Additions (USB/Thunderbolt/Network),13,3,3,,Full
@@ -125,11 +125,11 @@ Execution,T1053.003,Cron,DET0290,Cross-Platform Detection of Cron Job Abuse for 
 Execution,T1053.005,Scheduled Task,DET0441,Detection of Suspicious Scheduled Task Creation and Execution on Windows,102,1,1,,Full
 Execution,T1053.006,Systemd Timers,DET0231,Behavioral Detection of Systemd Timer Abuse for Scheduled Execution,6,1,1,,Full
 Execution,T1053.007,Container Orchestration Job,DET0206,Detection of Malicious Kubernetes CronJob Scheduling,5,1,1,,Full
-Execution,T1059,Command and Scripting Interpreter,DET0516,Behavioral Detection of Command and Scripting Interpreter Abuse,633,5,4,ESXi,Partial
-Execution,T1059.001,PowerShell,DET0455,Abuse of PowerShell for Arbitrary Execution,469,1,1,,Full
+Execution,T1059,Command and Scripting Interpreter,DET0516,Behavioral Detection of Command and Scripting Interpreter Abuse,636,5,4,ESXi,Partial
+Execution,T1059.001,PowerShell,DET0455,Abuse of PowerShell for Arbitrary Execution,470,1,1,,Full
 Execution,T1059.002,AppleScript,DET0414,Detection of AppleScript-Based Execution on macOS,32,1,1,,Full
-Execution,T1059.003,Windows Command Shell,DET0202,Behavioral Detection of Windows Command Shell Execution,160,1,1,,Full
-Execution,T1059.004,Unix Shell,DET0384,Behavioral Detection of Unix Shell Execution,269,4,3,ESXi,Partial
+Execution,T1059.003,Windows Command Shell,DET0202,Behavioral Detection of Windows Command Shell Execution,161,1,1,,Full
+Execution,T1059.004,Unix Shell,DET0384,Behavioral Detection of Unix Shell Execution,271,4,3,ESXi,Partial
 Execution,T1059.005,Visual Basic,DET0076,Behavioral Detection of Visual Basic Execution (VBS/VBA/VBScript),64,3,3,,Full
 Execution,T1059.006,Python,DET0063,Cross-Platform Behavioral Detection of Python Execution,94,4,3,ESXi,Partial
 Execution,T1059.007,JavaScript,DET0264,Cross-Platform Detection of JavaScript Execution Abuse,78,3,3,,Full
@@ -162,8 +162,8 @@ Execution,T1569,System Services,DET0279,Detection Strategy for System Services a
 Execution,T1569.001,Launchctl,DET0265,Detection Strategy for System Services: Launchctl,2,1,1,,Full
 Execution,T1569.002,Service Execution,DET0421,Detection Strategy for System Services Service Execution,83,1,1,,Full
 Execution,T1569.003,Systemctl,DET0073,Detection Strategy for System Services: Systemctl,0,1,0,Linux,No rule
-Execution,T1574,Hijack Execution Flow,DET0218,Detection Strategy for Hijack Execution Flow across OS platforms.,90,3,3,,Full
-Execution,T1574.001,DLL,DET0201,Detection Strategy for Hijack Execution Flow for DLLs,113,1,1,,Full
+Execution,T1574,Hijack Execution Flow,DET0218,Detection Strategy for Hijack Execution Flow across OS platforms.,89,3,3,,Full
+Execution,T1574.001,DLL,DET0201,Detection Strategy for Hijack Execution Flow for DLLs,114,1,1,,Full
 Execution,T1574.004,Dylib Hijacking,DET0152,Detection Strategy for Hijack Execution Flow: Dylib Hijacking,0,1,0,macOS,No rule
 Execution,T1574.005,Executable Installer File Permissions Weakness,DET0038,Detection Strategy for Hijack Execution Flow using Executable Installer File Permissions Weakness,2,1,1,,Full
 Execution,T1574.006,Dynamic Linker Hijacking,DET0435,Detection Strategy for Hijack Execution Flow: Dynamic Linker Hijacking,28,2,2,,Full
@@ -196,23 +196,23 @@ Persistence,T1053.003,Cron,DET0290,Cross-Platform Detection of Cron Job Abuse fo
 Persistence,T1053.005,Scheduled Task,DET0441,Detection of Suspicious Scheduled Task Creation and Execution on Windows,102,1,1,,Full
 Persistence,T1053.006,Systemd Timers,DET0231,Behavioral Detection of Systemd Timer Abuse for Scheduled Execution,6,1,1,,Full
 Persistence,T1053.007,Container Orchestration Job,DET0206,Detection of Malicious Kubernetes CronJob Scheduling,5,1,1,,Full
-Persistence,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,472,5,5,,Full
-Persistence,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Partial
+Persistence,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,474,5,5,,Full
+Persistence,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,22,5,2,"ESXi, Network Devices, Identity Provider",Partial
 Persistence,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Partial
 Persistence,T1078.003,Local Accounts,DET0407,Detection of Local Account Abuse for Initial Access and Persistence,28,3,3,,Full
-Persistence,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,263,4,4,,Full
-Persistence,T1098,Account Manipulation,DET0096,Account Manipulation Behavior Chain Detection,402,6,5,ESXi,Partial
+Persistence,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,264,4,4,,Full
+Persistence,T1098,Account Manipulation,DET0096,Account Manipulation Behavior Chain Detection,403,6,5,ESXi,Partial
 Persistence,T1098.001,Additional Cloud Credentials,DET0531,Detection Strategy for Additional Cloud Credentials in IaaS/IdP/SaaS,49,3,3,,Full
 Persistence,T1098.002,Additional Email Delegate Permissions,DET0373,Detection Strategy for Addition of Email Delegate Permissions,8,2,2,,Full
 Persistence,T1098.003,Additional Cloud Roles,DET0277,Detection Strategy for Role Addition to Cloud Accounts,80,3,3,,Full
 Persistence,T1098.004,SSH Authorized Keys,DET0126,Detection Strategy for SSH Key Injection in Authorized Keys,20,5,3,"ESXi, Network Devices",Partial
 Persistence,T1098.005,Device Registration,DET0036,Suspicious Device Registration via Entra ID or MFA Platform,36,2,1,Windows,Partial
 Persistence,T1098.006,Additional Container Cluster Roles,DET0572,Suspicious RoleBinding or ClusterRoleBinding Assignment in Kubernetes,33,1,1,,Full
-Persistence,T1098.007,Additional Local or Domain Groups,DET0310,Suspicious Addition to Local or Domain Groups,9,3,3,,Full
+Persistence,T1098.007,Additional Local or Domain Groups,DET0310,Suspicious Addition to Local or Domain Groups,10,3,3,,Full
 Persistence,T1112,Modify Registry,DET0280,Behavior-Based Registry Modification Detection on Windows,248,1,1,,Full
 Persistence,T1133,External Remote Services,DET0354,"Behavior-chain detection for T1133 External Remote Services across Windows, Linux, macOS, Containers",102,4,4,,Full
-Persistence,T1136,Create Account,DET0583,Detection Strategy for T1136 - Create Account across platforms,63,5,5,,Full
-Persistence,T1136.001,Local Account,DET0447,T1136.001 Detection Strategy - Local Account Creation Across Platforms,51,6,4,"ESXi, Containers",Partial
+Persistence,T1136,Create Account,DET0583,Detection Strategy for T1136 - Create Account across platforms,64,5,5,,Full
+Persistence,T1136.001,Local Account,DET0447,T1136.001 Detection Strategy - Local Account Creation Across Platforms,52,6,4,"ESXi, Containers",Partial
 Persistence,T1136.002,Domain Account,DET0003,T1136.002 Detection Strategy - Domain Account Creation Across Platforms,22,3,3,,Full
 Persistence,T1136.003,Cloud Account,DET0319,"Detection Strategy for T1136.003 - Cloud Account Creation across IaaS, IdP, SaaS, Office",48,4,4,,Full
 Persistence,T1137,Office Application Startup,DET0398,"Detect Office Startup-Based Persistence via Macros, Forms, and Registry Hooks",18,2,2,,Full
@@ -229,10 +229,10 @@ Persistence,T1197,BITS Jobs,DET0098,"Detect abuse of Windows BITS Jobs for downl
 Persistence,T1205,Traffic Signaling,DET0524,Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205,2,4,1,"Windows, macOS, Network Devices",Partial
 Persistence,T1205.001,Port Knocking,DET0302,Port-knock → rule/daemon change → first successful connect (T1205.001),2,4,1,"Windows, macOS, Network Devices",Partial
 Persistence,T1205.002,Socket Filters,DET0162,Socket-filter trigger → on-host raw-socket activity → reverse connection (T1205.002),0,3,0,"Windows, Linux, macOS",No rule
-Persistence,T1505,Server Software Component,DET0547,Detection Strategy for T1505 - Server Software Component,40,4,4,,Full
+Persistence,T1505,Server Software Component,DET0547,Detection Strategy for T1505 - Server Software Component,41,4,4,,Full
 Persistence,T1505.001,SQL Stored Procedures,DET0181,Detection Strategy for SQL Stored Procedures Abuse via T1505.001,17,2,2,,Full
 Persistence,T1505.002,Transport Agent,DET0166,Detection Strategy for T1505.002 - Transport Agent Abuse (Windows/Linux),3,2,1,Linux,Partial
-Persistence,T1505.003,Web Shell,DET0394,Web Shell Detection via Server Behavior and File Execution Chains,89,3,3,,Full
+Persistence,T1505.003,Web Shell,DET0394,Web Shell Detection via Server Behavior and File Execution Chains,90,3,3,,Full
 Persistence,T1505.004,IIS Components,DET0068,Detection Strategy for T1505.004 - Malicious IIS Components,21,1,1,,Full
 Persistence,T1505.005,Terminal Services DLL,DET0212,Detection Strategy for T1505.005 – Terminal Services DLL Modification (Windows),1,1,1,,Full
 Persistence,T1505.006,vSphere Installation Bundles,DET0535,Detect Abuse of vSphere Installation Bundles (VIBs) for Persistent Access,1,1,0,ESXi,Partial
@@ -323,19 +323,19 @@ Privilege Escalation,T1055.013,Process Doppelgänging,DET0544,Detection Strategy
 Privilege Escalation,T1055.014,VDSO Hijacking,DET0448,Detection Strategy for VDSO Hijacking on Linux,0,1,0,Linux,No rule
 Privilege Escalation,T1055.015,ListPlanting,DET0331,Detection Strategy for ListPlanting Injection on Windows,0,1,0,Windows,No rule
 Privilege Escalation,T1068,Exploitation for Privilege Escalation,DET0514,Detection Strategy for Exploitation for Privilege Escalation,156,4,4,,Full
-Privilege Escalation,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,472,5,5,,Full
-Privilege Escalation,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Partial
+Privilege Escalation,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,474,5,5,,Full
+Privilege Escalation,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,22,5,2,"ESXi, Network Devices, Identity Provider",Partial
 Privilege Escalation,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Partial
 Privilege Escalation,T1078.003,Local Accounts,DET0407,Detection of Local Account Abuse for Initial Access and Persistence,28,3,3,,Full
-Privilege Escalation,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,263,4,4,,Full
-Privilege Escalation,T1098,Account Manipulation,DET0096,Account Manipulation Behavior Chain Detection,402,6,5,ESXi,Partial
+Privilege Escalation,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,264,4,4,,Full
+Privilege Escalation,T1098,Account Manipulation,DET0096,Account Manipulation Behavior Chain Detection,403,6,5,ESXi,Partial
 Privilege Escalation,T1098.001,Additional Cloud Credentials,DET0531,Detection Strategy for Additional Cloud Credentials in IaaS/IdP/SaaS,49,3,3,,Full
 Privilege Escalation,T1098.002,Additional Email Delegate Permissions,DET0373,Detection Strategy for Addition of Email Delegate Permissions,8,2,2,,Full
 Privilege Escalation,T1098.003,Additional Cloud Roles,DET0277,Detection Strategy for Role Addition to Cloud Accounts,80,3,3,,Full
 Privilege Escalation,T1098.004,SSH Authorized Keys,DET0126,Detection Strategy for SSH Key Injection in Authorized Keys,20,5,3,"ESXi, Network Devices",Partial
 Privilege Escalation,T1098.005,Device Registration,DET0036,Suspicious Device Registration via Entra ID or MFA Platform,36,2,1,Windows,Partial
 Privilege Escalation,T1098.006,Additional Container Cluster Roles,DET0572,Suspicious RoleBinding or ClusterRoleBinding Assignment in Kubernetes,33,1,1,,Full
-Privilege Escalation,T1098.007,Additional Local or Domain Groups,DET0310,Suspicious Addition to Local or Domain Groups,9,3,3,,Full
+Privilege Escalation,T1098.007,Additional Local or Domain Groups,DET0310,Suspicious Addition to Local or Domain Groups,10,3,3,,Full
 Privilege Escalation,T1134,Access Token Manipulation,DET0283,Behavior-chain detection for T1134 Access Token Manipulation on Windows,31,1,1,,Full
 Privilege Escalation,T1134.001,Token Impersonation/Theft,DET0482,Behavior-chain detection for T1134.001 Access Token Manipulation: Token Impersonation/Theft on Windows,21,1,1,,Full
 Privilege Escalation,T1134.002,Create Process with Token,DET0456,Behavior-chain detection for T1134.002 Create Process with Token (Windows),13,1,1,,Full
@@ -440,7 +440,7 @@ Stealth,T1055.012,Process Hollowing,DET0382,Detection Strategy for Process Hollo
 Stealth,T1055.013,Process Doppelgänging,DET0544,Detection Strategy for Process Doppelgänging on Windows,1,1,1,,Full
 Stealth,T1055.014,VDSO Hijacking,DET0448,Detection Strategy for VDSO Hijacking on Linux,0,1,0,Linux,No rule
 Stealth,T1055.015,ListPlanting,DET0331,Detection Strategy for ListPlanting Injection on Windows,0,1,0,Windows,No rule
-Stealth,T1070,Indicator Removal,DET0184,Behavioral Detection of Indicator Removal Across Platforms,91,6,5,ESXi,Partial
+Stealth,T1070,Indicator Removal,DET0184,Behavioral Detection of Indicator Removal Across Platforms,90,6,5,ESXi,Partial
 Stealth,T1070.003,Clear Command History,DET0165,Behavioral Detection of Command History Clearing,24,5,4,ESXi,Partial
 Stealth,T1070.004,File Deletion,DET0140,Behavioral Detection of Malicious File Deletion,51,4,3,ESXi,Partial
 Stealth,T1070.005,Network Share Connection Removal,DET0103,Behavioral Detection of Network Share Connection Removal via CLI and SMB Disconnects,7,1,1,,Full
@@ -449,11 +449,11 @@ Stealth,T1070.007,Clear Network Connection History and Configurations,DET0049,Be
 Stealth,T1070.008,Clear Mailbox Data,DET0266,Behavioral Detection of Mailbox Data and Log Deletion for Anti-Forensics,8,4,1,"Windows, Linux, macOS",Partial
 Stealth,T1070.009,Clear Persistence,DET0040,Detection of Persistence Artifact Removal Across Host Platforms,2,4,0,"Windows, Linux, macOS, ESXi",Partial
 Stealth,T1070.010,Relocate Malware,DET0439,Detection of Malware Relocation via Suspicious File Movement,0,4,0,"Windows, Linux, macOS, Network Devices",No rule
-Stealth,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,472,5,5,,Full
-Stealth,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,21,5,2,"ESXi, Network Devices, Identity Provider",Partial
+Stealth,T1078,Valid Accounts,DET0560,Detection of Valid Account Abuse Across Platforms,474,5,5,,Full
+Stealth,T1078.001,Default Accounts,DET0465,Detection of Default Account Abuse Across Platforms,22,5,2,"ESXi, Network Devices, Identity Provider",Partial
 Stealth,T1078.002,Domain Accounts,DET0210,Abuse of Domain Accounts,28,4,1,"Linux, macOS, ESXi",Partial
 Stealth,T1078.003,Local Accounts,DET0407,Detection of Local Account Abuse for Initial Access and Persistence,28,3,3,,Full
-Stealth,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,263,4,4,,Full
+Stealth,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,264,4,4,,Full
 Stealth,T1127,Trusted Developer Utilities Proxy Execution,DET0172,"Behavior-chain, platform-aware detection strategy for T1127 Trusted Developer Utilities Proxy Execution (Windows)",55,1,1,,Full
 Stealth,T1127.001,MSBuild,DET0556,Behavior-chain detection strategy for T1127.001 Trusted Developer Utilities Proxy Execution: MSBuild (Windows),21,1,1,,Full
 Stealth,T1127.002,ClickOnce,DET0191,Behavior-chain detection strategy for T1127.002 Trusted Developer Utilities Proxy Execution: ClickOnce (Windows),0,1,0,Windows,No rule
@@ -520,8 +520,8 @@ Stealth,T1564.011,Ignore Process Interrupts,DET0067,Detection Strategy for Ignor
 Stealth,T1564.012,File/Path Exclusions,DET0051,Detection Strategy for File/Path Exclusions,0,3,0,"Windows, Linux, macOS",No rule
 Stealth,T1564.013,Bind Mounts,DET0428,Detection Strategy for Bind Mounts on Linux,0,1,0,Linux,No rule
 Stealth,T1564.014,Extended Attributes,DET0406,Detection Strategy for Extended Attributes Abuse,0,2,0,"Linux, macOS",No rule
-Stealth,T1574,Hijack Execution Flow,DET0218,Detection Strategy for Hijack Execution Flow across OS platforms.,90,3,3,,Full
-Stealth,T1574.001,DLL,DET0201,Detection Strategy for Hijack Execution Flow for DLLs,113,1,1,,Full
+Stealth,T1574,Hijack Execution Flow,DET0218,Detection Strategy for Hijack Execution Flow across OS platforms.,89,3,3,,Full
+Stealth,T1574.001,DLL,DET0201,Detection Strategy for Hijack Execution Flow for DLLs,114,1,1,,Full
 Stealth,T1574.004,Dylib Hijacking,DET0152,Detection Strategy for Hijack Execution Flow: Dylib Hijacking,0,1,0,macOS,No rule
 Stealth,T1574.005,Executable Installer File Permissions Weakness,DET0038,Detection Strategy for Hijack Execution Flow using Executable Installer File Permissions Weakness,2,1,1,,Full
 Stealth,T1574.006,Dynamic Linker Hijacking,DET0435,Detection Strategy for Hijack Execution Flow: Dynamic Linker Hijacking,28,2,2,,Full
@@ -585,12 +585,12 @@ Defense Impairment,T1601.001,Patch System Image,DET0469,Detection Strategy for P
 Defense Impairment,T1601.002,Downgrade System Image,DET0569,Detection Strategy for Downgrade System Image on Network Devices,0,1,0,Network Devices,No rule
 Defense Impairment,T1647,Plist File Modification,DET0109,Detection Strategy for Plist File Modification (T1647),9,1,1,,Full
 Defense Impairment,T1666,Modify Cloud Resource Hierarchy,DET0155,Detection Strategy for Modify Cloud Resource Hierarchy,1,1,1,,Full
-Defense Impairment,T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,284,7,5,"ESXi, Containers",Partial
+Defense Impairment,T1685,Disable or Modify Tools,DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,285,7,5,"ESXi, Containers",Partial
 Defense Impairment,T1685.001,Disable or Modify Windows Event Log,DET0187,Detect Disabled Windows Event Log,39,1,1,,Full
 Defense Impairment,T1685.002,Disable or Modify Cloud Log,DET0289,Detection Strategy for Disable or Modify Cloud Log,22,4,2,"SaaS, Office Suite",Partial
 Defense Impairment,T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across OS Platforms,0,3,0,"Windows, Linux, macOS",No rule
 Defense Impairment,T1685.004,Disable or Modify Linux Audit System Log,DET0062,Detection Strategy for Disable or Modify Linux Audit System Log,4,1,1,,Full
-Defense Impairment,T1685.005,Clear Windows Event Logs,DET0532,Detection of Event Log Clearing on Windows via Behavioral Chain,12,1,1,,Full
+Defense Impairment,T1685.005,Clear Windows Event Logs,DET0532,Detection of Event Log Clearing on Windows via Behavioral Chain,13,1,1,,Full
 Defense Impairment,T1685.006,Clear Linux or Mac System Logs,DET0520,Behavioral Detection of Log File Clearing on Linux and macOS,4,2,2,,Full
 Defense Impairment,T1685.007,Impair Autonomous Defenses,DET0943,Adversarial Content Inducing Autonomous Defense Impairment,0,1,0,SaaS,No rule
 Defense Impairment,T1686,Disable or Modify System Firewall,DET0145,Detection of Disabled or Modified System Firewalls across OS Platforms.,18,5,3,"ESXi, Network Devices",Partial
@@ -599,7 +599,7 @@ Defense Impairment,T1686.002,Network Device Firewall,DET0306,Detection of Unauth
 Defense Impairment,T1686.003,Windows Host Firewall,DET0901,Detect Windows Firewall,19,1,1,,Full
 Defense Impairment,T1687,Exploitation for Defense Impairment,DET0900,Detection of Defense Impairment,0,5,0,"Windows, Linux, macOS, IaaS, SaaS",No rule
 Defense Impairment,T1688,Safe Mode Boot,DET0116,Detection Strategy for Safe Mode Boot Abuse,1,1,1,,Full
-Defense Impairment,T1689,Downgrade Attack,DET0350,Detecting Downgrade Attacks,3,3,3,,Full
+Defense Impairment,T1689,Downgrade Attack,DET0350,Detecting Downgrade Attacks,5,3,3,,Full
 Defense Impairment,T1690,Prevent Command History Logging,DET0563,Detection Strategy for Defense Impairment via Prevent Command History Logging across OS platforms.,3,5,3,"ESXi, Network Devices",Partial
 Credential Access,T1003,OS Credential Dumping,DET0234,Credential Dumping via Sensitive Memory and Registry Access Correlation,141,3,3,,Full
 Credential Access,T1003.001,LSASS Memory,DET0363,Detection of Credential Dumping from LSASS Memory via Access and Dump Sequence,129,1,1,,Full
@@ -624,14 +624,14 @@ Credential Access,T1110.004,Credential Stuffing,DET0460,Credential Stuffing Dete
 Credential Access,T1111,Multi-Factor Authentication Interception,DET0246,Detection Strategy for MFA Interception via Input Capture and Smart Card Proxying,2,3,0,"Windows, Linux, macOS",Partial
 Credential Access,T1187,Forced Authentication,DET0022,Detect Forced SMB/WebDAV Authentication via lure files and outbound NTLM,25,1,1,,Full
 Credential Access,T1212,Exploitation for Credential Access,DET0174,Detection Strategy for Exploitation for Credential Access,12,4,4,,Full
-Credential Access,T1528,Steal Application Access Token,DET0515,Detection Strategy for T1528 - Steal Application Access Token,79,5,4,Office Suite,Partial
+Credential Access,T1528,Steal Application Access Token,DET0515,Detection Strategy for T1528 - Steal Application Access Token,80,5,4,Office Suite,Partial
 Credential Access,T1539,Steal Web Session Cookie,DET0509,"Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts",27,5,4,Linux,Partial
-Credential Access,T1552,Unsecured Credentials,DET0412,Detect Access or Search for Unsecured Credentials Across Platforms,156,7,7,,Full
+Credential Access,T1552,Unsecured Credentials,DET0412,Detect Access or Search for Unsecured Credentials Across Platforms,159,7,7,,Full
 Credential Access,T1552.001,Credentials In Files,DET0307,Detect Access to Unsecured Credential Files Across Platforms,92,5,5,,Full
 Credential Access,T1552.002,Credentials in Registry,DET0250,Detect Credential Discovery via Windows Registry Enumeration,13,1,1,,Full
 Credential Access,T1552.003,Shell History,DET0385,Detect Access and Parsing of .bash_history Files for Credential Harvesting,4,2,2,,Full
 Credential Access,T1552.004,Private Keys,DET0549,Detect Suspicious Access to Private Key Files and Export Attempts Across Platforms,26,4,4,,Full
-Credential Access,T1552.005,Cloud Instance Metadata API,DET0001,Detect Access to Cloud Instance Metadata API (IaaS),35,1,1,,Full
+Credential Access,T1552.005,Cloud Instance Metadata API,DET0001,Detect Access to Cloud Instance Metadata API (IaaS),38,1,1,,Full
 Credential Access,T1552.006,Group Policy Preferences,DET0381,Detect Access and Decryption of Group Policy Preference (GPP) Credentials in SYSVOL,8,1,1,,Full
 Credential Access,T1552.007,Container API,DET0198,Detect Abuse of Container APIs for Credential Access,39,1,1,,Full
 Credential Access,T1552.008,Chat Messages,DET0111,Detect Unsecured Credentials Shared in Chat Messages,0,2,0,"SaaS, Office Suite",No rule
@@ -652,9 +652,9 @@ Credential Access,T1556.006,Multi-Factor Authentication,DET0190,Detect MFA Modif
 Credential Access,T1556.007,Hybrid Identity,DET0293,Detect Hybrid Identity Authentication Process Modification,4,5,4,Office Suite,Partial
 Credential Access,T1556.008,Network Provider DLL,DET0580,Detect Network Provider DLL Registration and Credential Capture,1,1,1,,Full
 Credential Access,T1556.009,Conditional Access Policies,DET0030,Detect Conditional Access Policy Modification in Identity and Cloud Platforms,13,2,2,,Full
-Credential Access,T1557,Adversary-in-the-Middle,DET0296,Detect Adversary-in-the-Middle via Network and Configuration Anomalies,37,4,4,,Full
+Credential Access,T1557,Adversary-in-the-Middle,DET0296,Detect Adversary-in-the-Middle via Network and Configuration Anomalies,38,4,4,,Full
 Credential Access,T1557.001,Name Resolution Poisoning and SMB Relay,DET0462,Detect LLMNR/NBT-NS Poisoning and SMB Relay on Windows,25,1,1,,Full
-Credential Access,T1557.002,ARP Cache Poisoning,DET0387,"Detect ARP Cache Poisoning Across Linux, Windows, and macOS",3,3,3,,Full
+Credential Access,T1557.002,ARP Cache Poisoning,DET0387,"Detect ARP Cache Poisoning Across Linux, Windows, and macOS",4,3,3,,Full
 Credential Access,T1557.003,DHCP Spoofing,DET0468,"Detect DHCP Spoofing Across Linux, Windows, and macOS",2,3,3,,Full
 Credential Access,T1557.004,Evil Twin,DET0379,Detect Evil Twin Wi-Fi Access Points on Network Devices,0,1,0,Network Devices,No rule
 Credential Access,T1558,Steal or Forge Kerberos Tickets,DET0522,Detect Kerberos Ticket Theft or Forgery (T1558),35,3,3,,Full
@@ -691,7 +691,7 @@ Discovery,T1087,Account Discovery,DET0587,Enumeration of User or Account Informa
 Discovery,T1087.001,Local Account,DET0303,Local Account Enumeration Across Host Platforms,46,4,3,ESXi,Partial
 Discovery,T1087.002,Domain Account,DET0129,Domain Account Enumeration Across Platforms,80,3,3,,Full
 Discovery,T1087.003,Email Account,DET0229,Enumeration of Global Address Lists via Email Account Discovery,1,2,1,Office Suite,Partial
-Discovery,T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",29,4,3,Office Suite,Partial
+Discovery,T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",30,4,3,Office Suite,Partial
 Discovery,T1120,Peripheral Device Discovery,DET0491,Peripheral Device Enumeration via System Utilities and API Calls,6,3,1,"Linux, macOS",Partial
 Discovery,T1124,System Time Discovery,DET0151,"Behavior-chain, platform-aware detection strategy for T1124 System Time Discovery",6,5,4,ESXi,Partial
 Discovery,T1135,Network Share Discovery,DET0182,"Behavior-chain detection for T1135 Network Share Discovery across Windows, Linux, and macOS",26,3,3,,Full
@@ -718,14 +718,14 @@ Discovery,T1652,Device Driver Discovery,DET0579,Detection Strategy for Device Dr
 Discovery,T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,3,5,3,"ESXi, IaaS",Partial
 Discovery,T1673,Virtual Machine Discovery,DET0199,Detection Strategy for Virtual Machine Discovery,4,4,3,ESXi,Partial
 Discovery,T1680,Local Storage Discovery,DET0188,Local Storage Discovery via Drive Enumeration and Filesystem Probing,0,4,0,"Windows, Linux, macOS, ESXi",No rule
-Lateral Movement,T1021,Remote Services,DET0269,Behavioral Detection Strategy for Remote Service Logins and Post-Access Activity,127,5,5,,Full
+Lateral Movement,T1021,Remote Services,DET0269,Behavioral Detection Strategy for Remote Service Logins and Post-Access Activity,128,5,5,,Full
 Lateral Movement,T1021.001,Remote Desktop Protocol,DET0327,Multi-event Detection Strategy for RDP-Based Remote Logins and Post-Access Activity,69,1,1,,Full
 Lateral Movement,T1021.002,SMB/Windows Admin Shares,DET0530,Multi-Event Detection for SMB Admin Share Lateral Movement,94,1,1,,Full
 Lateral Movement,T1021.003,Distributed Component Object Model,DET0285,Multi-Event Behavioral Detection for DCOM-Based Remote Code Execution,36,1,1,,Full
 Lateral Movement,T1021.004,SSH,DET0596,Behavioral Detection of Remote SSH Logins Followed by Post-Login Execution,53,3,3,,Full
 Lateral Movement,T1021.005,VNC,DET0178,Behavioral Detection of Unauthorized VNC Remote Control Sessions,3,3,3,,Full
 Lateral Movement,T1021.006,Windows Remote Management,DET0477,Behavioral Detection of WinRM-Based Remote Access,27,1,1,,Full
-Lateral Movement,T1021.007,Cloud Services,DET0008,Behavioral Detection of Remote Cloud Logins via Valid Accounts,17,4,3,Identity Provider,Partial
+Lateral Movement,T1021.007,Cloud Services,DET0008,Behavioral Detection of Remote Cloud Logins via Valid Accounts,18,4,3,Identity Provider,Partial
 Lateral Movement,T1021.008,Direct Cloud VM Connections,DET0211,Detection of Direct VM Console Access via Cloud-Native Methods,2,1,1,,Full
 Lateral Movement,T1072,Software Deployment Tools,DET0223,Detection of Adversary Abuse of Software Deployment Tools,24,5,4,Network Devices,Partial
 Lateral Movement,T1080,Taint Shared Content,DET0471,Detection of Tainted Content Written to Shared Storage,4,5,2,"Linux, macOS, Office Suite",Partial
@@ -770,9 +770,9 @@ Collection,T1213.004,Customer Relationship Management Software,DET0550,Detecting
 Collection,T1213.005,Messaging Applications,DET0567,Detecting Unauthorized Collection from Messaging Applications in SaaS and Office Environments,0,2,0,"SaaS, Office Suite",No rule
 Collection,T1213.006,Databases,DET0242,Suspicious Database Access and Dump Activity Across Environments (T1213.006),2,5,1,"Windows, Linux, macOS, SaaS",Partial
 Collection,T1530,Data from Cloud Storage,DET0484,Multi-Platform Cloud Storage Exfiltration Behavior Chain,79,3,3,,Full
-Collection,T1557,Adversary-in-the-Middle,DET0296,Detect Adversary-in-the-Middle via Network and Configuration Anomalies,37,4,4,,Full
+Collection,T1557,Adversary-in-the-Middle,DET0296,Detect Adversary-in-the-Middle via Network and Configuration Anomalies,38,4,4,,Full
 Collection,T1557.001,Name Resolution Poisoning and SMB Relay,DET0462,Detect LLMNR/NBT-NS Poisoning and SMB Relay on Windows,25,1,1,,Full
-Collection,T1557.002,ARP Cache Poisoning,DET0387,"Detect ARP Cache Poisoning Across Linux, Windows, and macOS",3,3,3,,Full
+Collection,T1557.002,ARP Cache Poisoning,DET0387,"Detect ARP Cache Poisoning Across Linux, Windows, and macOS",4,3,3,,Full
 Collection,T1557.003,DHCP Spoofing,DET0468,"Detect DHCP Spoofing Across Linux, Windows, and macOS",2,3,3,,Full
 Collection,T1557.004,Evil Twin,DET0379,Detect Evil Twin Wi-Fi Access Points on Network Devices,0,1,0,Network Devices,No rule
 Collection,T1560,Archive Collected Data,DET0526,Detect Archiving and Encryption of Collected Data (T1560),17,3,3,,Full
@@ -787,27 +787,27 @@ Command and Control,T1001.001,Junk Data,DET0011,Detecting Junk Data in C2 Channe
 Command and Control,T1001.002,Steganography,DET0235,Detecting Steganographic Command and Control via File + Network Correlation,0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Command and Control,T1001.003,Protocol or Service Impersonation,DET0470,"Detecting Protocol or Service Impersonation via Anomalous TLS, HTTP Header, and Port Mismatch Correlation",3,4,4,,Full
 Command and Control,T1008,Fallback Channels,DET0499,Behavioral Detection of Fallback or Alternate C2 Channels,5,4,3,ESXi,Partial
-Command and Control,T1071,Application Layer Protocol,DET0444,Detection of Command and Control Over Application Layer Protocols,130,4,4,,Full
-Command and Control,T1071.001,Web Protocols,DET0027,"Detection of Web Protocol-Based C2 Over HTTP, HTTPS, or WebSockets",132,5,5,,Full
+Command and Control,T1071,Application Layer Protocol,DET0444,Detection of Command and Control Over Application Layer Protocols,132,4,4,,Full
+Command and Control,T1071.001,Web Protocols,DET0027,"Detection of Web Protocol-Based C2 Over HTTP, HTTPS, or WebSockets",134,5,5,,Full
 Command and Control,T1071.002,File Transfer Protocols,DET0416,"Detection of File Transfer Protocol-Based C2 (FTP, FTPS, SMB, TFTP)",10,5,5,,Full
 Command and Control,T1071.003,Mail Protocols,DET0135,"Detection of Mail Protocol-Based C2 Activity (SMTP, IMAP, POP3)",4,4,4,,Full
-Command and Control,T1071.004,DNS,DET0400,Behavioral Detection of DNS Tunneling and Application Layer Abuse,49,5,5,,Full
+Command and Control,T1071.004,DNS,DET0400,Behavioral Detection of DNS Tunneling and Application Layer Abuse,50,5,5,,Full
 Command and Control,T1071.005,Publish/Subscribe Protocols,DET0002,Behavioral Detection of Publish/Subscribe Protocol Misuse for C2,2,4,4,,Full
-Command and Control,T1090,Proxy,DET0445,Detection of Proxy Infrastructure Setup and Traffic Bridging,59,5,5,,Full
+Command and Control,T1090,Proxy,DET0445,Detection of Proxy Infrastructure Setup and Traffic Bridging,61,5,5,,Full
 Command and Control,T1090.001,Internal Proxy,DET0075,Internal Proxy Behavior via Lateral Host-to-Host C2 Relay,11,5,3,"ESXi, Network Devices",Partial
 Command and Control,T1090.002,External Proxy,DET0325,External Proxy Behavior via Outbound Relay to Intermediate Infrastructure,12,5,5,,Full
-Command and Control,T1090.003,Multi-hop Proxy,DET0359,"Multi-hop Proxy Behavior via Relay Node Chaining, Onion Routing, and Network Tunneling",9,5,5,,Full
+Command and Control,T1090.003,Multi-hop Proxy,DET0359,"Multi-hop Proxy Behavior via Relay Node Chaining, Onion Routing, and Network Tunneling",10,5,5,,Full
 Command and Control,T1090.004,Domain Fronting,DET0196,Domain Fronting Behavior via Mismatched TLS SNI and HTTP Host Headers,0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Command and Control,T1092,Communication Through Removable Media,DET0090,Cross-host C2 via Removable Media Relay,0,3,0,"Windows, Linux, macOS",No rule
 Command and Control,T1095,Non-Application Layer Protocol,DET0457,Detection of Non-Application Layer Protocols for C2,42,5,5,,Full
-Command and Control,T1102,Web Service,DET0425,Suspicious Use of Web Services for C2,39,4,4,,Full
+Command and Control,T1102,Web Service,DET0425,Suspicious Use of Web Services for C2,40,4,4,,Full
 Command and Control,T1102.001,Dead Drop Resolver,DET0058,Detection Strategy for Web Service: Dead Drop Resolver,9,4,4,,Full
-Command and Control,T1102.002,Bidirectional Communication,DET0035,Detect Bidirectional Web Service C2 Channels via Process & Network Correlation,16,3,3,,Full
+Command and Control,T1102.002,Bidirectional Communication,DET0035,Detect Bidirectional Web Service C2 Channels via Process & Network Correlation,17,3,3,,Full
 Command and Control,T1102.003,One-Way Communication,DET0581,Detect One-Way Web Service Command Channels,4,4,4,,Full
 Command and Control,T1104,Multi-Stage Channels,DET0228,Detect Multi-Stage Command and Control Channels,0,4,0,"Windows, Linux, macOS, ESXi",No rule
-Command and Control,T1105,Ingress Tool Transfer,DET0060,Detect Ingress Tool Transfers via Behavioral Chain,307,5,5,,Full
-Command and Control,T1132,Data Encoding,DET0108,Detection Strategy for Data Encoding in C2 Channels,10,4,2,"macOS, ESXi",Partial
-Command and Control,T1132.001,Standard Encoding,DET0124,"Behavior-chain detection for T1132.001 Data Encoding: Standard Encoding (Base64/Hex/MIME) across Windows, Linux, macOS, ESXi",6,4,4,,Full
+Command and Control,T1105,Ingress Tool Transfer,DET0060,Detect Ingress Tool Transfers via Behavioral Chain,306,5,5,,Full
+Command and Control,T1132,Data Encoding,DET0108,Detection Strategy for Data Encoding in C2 Channels,11,4,3,ESXi,Partial
+Command and Control,T1132.001,Standard Encoding,DET0124,"Behavior-chain detection for T1132.001 Data Encoding: Standard Encoding (Base64/Hex/MIME) across Windows, Linux, macOS, ESXi",7,4,4,,Full
 Command and Control,T1132.002,Non-Standard Encoding,DET0326,"Behavior-chain detection for T1132.002 Data Encoding: Non-Standard Encoding across Windows, Linux, macOS, ESXi",0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Command and Control,T1205,Traffic Signaling,DET0524,Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205,2,4,1,"Windows, macOS, Network Devices",Partial
 Command and Control,T1205.001,Port Knocking,DET0302,Port-knock → rule/daemon change → first successful connect (T1205.001),2,4,1,"Windows, macOS, Network Devices",Partial
@@ -821,7 +821,7 @@ Command and Control,T1568.001,Fast Flux DNS,DET0485,Detection Strategy for Dynam
 Command and Control,T1568.002,Domain Generation Algorithms,DET0419,Detection Strategy for Dynamic Resolution using Domain Generation Algorithms.,12,4,4,,Full
 Command and Control,T1568.003,DNS Calculation,DET0262,Detection Strategy for Dynamic Resolution through DNS Calculation,0,4,0,"Windows, Linux, macOS, ESXi",No rule
 Command and Control,T1571,Non-Standard Port,DET0227,Detection Strategy for Non-Standard Ports,20,4,4,,Full
-Command and Control,T1572,Protocol Tunneling,DET0538,Detection Strategy for Protocol Tunneling accross OS platforms.,99,4,4,,Full
+Command and Control,T1572,Protocol Tunneling,DET0538,Detection Strategy for Protocol Tunneling accross OS platforms.,101,4,4,,Full
 Command and Control,T1573,Encrypted Channel,DET0273,Detection Strategy for Encrypted Channel across OS Platforms,13,5,5,,Full
 Command and Control,T1573.001,Symmetric Cryptography,DET0143,Detection Strategy for Encrypted Channel via Symmetric Cryptography across OS Platforms,2,5,2,"Windows, ESXi, Network Devices",Partial
 Command and Control,T1573.002,Asymmetric Cryptography,DET0543,Detection Strategy for Encrypted Channel via Asymmetric Cryptography across OS Platforms,10,5,5,,Full
@@ -833,15 +833,15 @@ Exfiltration,T1020,Automated Exfiltration,DET0397,Automated Exfiltration Detecti
 Exfiltration,T1020.001,Traffic Duplication,DET0403,Detection Strategy for Traffic Duplication via Mirroring in IaaS and Network Devices,1,2,2,,Full
 Exfiltration,T1029,Scheduled Transfer,DET0399,Detection Strategy for Scheduled Transfer and Recurrent Exfiltration Patterns,1,3,1,"Linux, macOS",Partial
 Exfiltration,T1030,Data Transfer Size Limits,DET0213,Detection Strategy for Data Transfer Size Limits and Chunked Exfiltration,18,3,3,,Full
-Exfiltration,T1041,Exfiltration Over C2 Channel,DET0348,Detection Strategy for Exfiltration Over C2 Channel,40,4,4,,Full
-Exfiltration,T1048,Exfiltration Over Alternative Protocol,DET0131,Behavioral Detection Strategy for Exfiltration Over Alternative Protocol,62,5,5,,Full
+Exfiltration,T1041,Exfiltration Over C2 Channel,DET0348,Detection Strategy for Exfiltration Over C2 Channel,42,4,4,,Full
+Exfiltration,T1048,Exfiltration Over Alternative Protocol,DET0131,Behavioral Detection Strategy for Exfiltration Over Alternative Protocol,64,5,5,,Full
 Exfiltration,T1048.001,Exfiltration Over Symmetric Encrypted Non-C2 Protocol,DET0503,Behavioral Detection Strategy for Exfiltration Over Symmetric Encrypted Non-C2 Protocol,5,4,3,ESXi,Partial
 Exfiltration,T1048.002,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,DET0512,Detection of Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,0,4,0,"Windows, Linux, macOS, ESXi",No rule
-Exfiltration,T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,DET0149,Detection of Exfiltration Over Unencrypted Non-C2 Protocol,42,5,5,,Full
+Exfiltration,T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,DET0149,Detection of Exfiltration Over Unencrypted Non-C2 Protocol,43,5,5,,Full
 Exfiltration,T1052,Exfiltration Over Physical Medium,DET0123,Detection of Data Exfiltration via Removable Media,4,3,2,Linux,Partial
 Exfiltration,T1052.001,Exfiltration over USB,DET0220,Detection of USB-Based Data Exfiltration,4,3,2,Linux,Partial
 Exfiltration,T1537,Transfer Data to Cloud Account,DET0573,Cross-Platform Detection of Data Transfer to Cloud Account,45,3,3,,Full
-Exfiltration,T1567,Exfiltration Over Web Service,DET0548,Detection Strategy for Exfiltration Over Web Service,100,5,5,,Full
+Exfiltration,T1567,Exfiltration Over Web Service,DET0548,Detection Strategy for Exfiltration Over Web Service,101,5,5,,Full
 Exfiltration,T1567.001,Exfiltration to Code Repository,DET0318,Detection Strategy for Exfiltration to Code Repository,12,4,2,"macOS, ESXi",Partial
 Exfiltration,T1567.002,Exfiltration to Cloud Storage,DET0570,Detection Strategy for Exfiltration to Cloud Storage,46,4,4,,Full
 Exfiltration,T1567.003,Exfiltration to Text Storage Sites,DET0284,Detection Strategy for Exfiltration to Text Storage Sites,3,4,3,ESXi,Partial

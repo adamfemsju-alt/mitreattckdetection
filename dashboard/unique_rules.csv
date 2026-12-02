@@ -1,7 +1,7 @@
 source,rules
 Sigma Rules,3162
-Elastic Detection Rules,2308
-Splunk Security Content,2205
+Elastic Detection Rules,2325
+Splunk Security Content,2208
 Anvilogic Forge,1893
 Panther Rules,607
-ThreatDefence Agentic,344
+ThreatDefence Agentic,346

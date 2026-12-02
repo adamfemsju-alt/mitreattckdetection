@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Stealth.csv` and MITRE ATT&CK Enterpr
 
 - Detection strategies with at least one rule: **110 of 151**
 - Analytics (strategy x platform) with at least one rule: **202 of 346**
-- Rules that map to a Stealth strategy: 2575 of 3167
+- Rules that map to a Stealth strategy: 2576 of 3166
 
 ## Per platform
 
@@ -74,7 +74,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1055.013 Process Doppelgänging | [DET0544](https://attack.mitre.org/detectionstrategies/DET0544) Detection Strategy for Process Doppelgänging on Windows | 1 |  |  |  |  |  |  |  |  |  | 1 |
 | T1055.014 VDSO Hijacking | [DET0448](https://attack.mitre.org/detectionstrategies/DET0448) Detection Strategy for VDSO Hijacking on Linux |  | **0** |  |  |  |  |  |  |  |  | **0** |
 | T1055.015 ListPlanting | [DET0331](https://attack.mitre.org/detectionstrategies/DET0331) Detection Strategy for ListPlanting Injection on Windows | **0** |  |  |  |  |  |  |  |  |  | **0** |
-| T1070 Indicator Removal | [DET0184](https://attack.mitre.org/detectionstrategies/DET0184) Behavioral Detection of Indicator Removal Across Platforms | 45 | 30 | 13 | **0** |  | 6 |  |  | 2 |  | 91 |
+| T1070 Indicator Removal | [DET0184](https://attack.mitre.org/detectionstrategies/DET0184) Behavioral Detection of Indicator Removal Across Platforms | 45 | 30 | 13 | **0** |  | 6 |  |  | 2 |  | 90 |
 | T1070.003 Clear Command History | [DET0165](https://attack.mitre.org/detectionstrategies/DET0165) Behavioral Detection of Command History Clearing | 10 | 9 | 3 | **0** | 1 |  |  |  |  |  | 24 |
 | T1070.004 File Deletion | [DET0140](https://attack.mitre.org/detectionstrategies/DET0140) Behavioral Detection of Malicious File Deletion | 33 | 27 | 17 | **0** |  |  |  |  |  |  | 51 |
 | T1070.005 Network Share Connection Removal | [DET0103](https://attack.mitre.org/detectionstrategies/DET0103) Behavioral Detection of Network Share Connection Removal via CLI and SMB Disconnects | 6 |  |  |  |  |  |  |  |  |  | 7 |
@@ -83,11 +83,11 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1070.008 Clear Mailbox Data | [DET0266](https://attack.mitre.org/detectionstrategies/DET0266) Behavioral Detection of Mailbox Data and Log Deletion for Anti-Forensics | **0** | **0** | **0** |  |  |  |  |  | 1 |  | 8 |
 | T1070.009 Clear Persistence | [DET0040](https://attack.mitre.org/detectionstrategies/DET0040) Detection of Persistence Artifact Removal Across Host Platforms | **0** | **0** | **0** | **0** |  |  |  |  |  |  | 2 |
 | T1070.010 Relocate Malware | [DET0439](https://attack.mitre.org/detectionstrategies/DET0439) Detection of Malware Relocation via Suspicious File Movement | **0** | **0** | **0** |  | **0** |  |  |  |  |  | **0** |
-| T1078 Valid Accounts | [DET0560](https://attack.mitre.org/detectionstrategies/DET0560) Detection of Valid Account Abuse Across Platforms | 59 | 32 | 28 |  |  | 14 |  |  |  | 150 | 472 |
-| T1078.001 Default Accounts | [DET0465](https://attack.mitre.org/detectionstrategies/DET0465) Detection of Default Account Abuse Across Platforms | 5 | 2 |  | **0** | **0** |  |  |  |  | **0** | 21 |
+| T1078 Valid Accounts | [DET0560](https://attack.mitre.org/detectionstrategies/DET0560) Detection of Valid Account Abuse Across Platforms | 59 | 32 | 29 |  |  | 14 |  |  |  | 150 | 474 |
+| T1078.001 Default Accounts | [DET0465](https://attack.mitre.org/detectionstrategies/DET0465) Detection of Default Account Abuse Across Platforms | 5 | 2 |  | **0** | **0** |  |  |  |  | **0** | 22 |
 | T1078.002 Domain Accounts | [DET0210](https://attack.mitre.org/detectionstrategies/DET0210) Abuse of Domain Accounts | 24 | **0** | **0** | **0** |  |  |  |  |  |  | 28 |
 | T1078.003 Local Accounts | [DET0407](https://attack.mitre.org/detectionstrategies/DET0407) Detection of Local Account Abuse for Initial Access and Persistence | 9 | 7 | 13 |  |  |  |  |  |  |  | 28 |
-| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 201 | 36 | 11 | 140 | 263 |
+| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 202 | 36 | 11 | 140 | 264 |
 | T1127 Trusted Developer Utilities Proxy Execution | [DET0172](https://attack.mitre.org/detectionstrategies/DET0172) Behavior-chain, platform-aware detection strategy for T1127 Trusted Developer Utilities Proxy Execution (Windows) | 45 |  |  |  |  |  |  |  |  |  | 55 |
 | T1127.001 MSBuild | [DET0556](https://attack.mitre.org/detectionstrategies/DET0556) Behavior-chain detection strategy for T1127.001 Trusted Developer Utilities Proxy Execution: MSBuild (Windows) | 19 |  |  |  |  |  |  |  |  |  | 21 |
 | T1127.002 ClickOnce | [DET0191](https://attack.mitre.org/detectionstrategies/DET0191) Behavior-chain detection strategy for T1127.002 Trusted Developer Utilities Proxy Execution: ClickOnce (Windows) | **0** |  |  |  |  |  |  |  |  |  | **0** |
@@ -154,8 +154,8 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1564.012 File/Path Exclusions | [DET0051](https://attack.mitre.org/detectionstrategies/DET0051) Detection Strategy for File/Path Exclusions | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1564.013 Bind Mounts | [DET0428](https://attack.mitre.org/detectionstrategies/DET0428) Detection Strategy for Bind Mounts on Linux |  | **0** |  |  |  |  |  |  |  |  | **0** |
 | T1564.014 Extended Attributes | [DET0406](https://attack.mitre.org/detectionstrategies/DET0406) Detection Strategy for Extended Attributes Abuse |  | **0** | **0** |  |  |  |  |  |  |  | **0** |
-| T1574 Hijack Execution Flow | [DET0218](https://attack.mitre.org/detectionstrategies/DET0218) Detection Strategy for Hijack Execution Flow across OS platforms. | 37 | 56 | 11 |  |  |  |  |  |  |  | 90 |
-| T1574.001 DLL | [DET0201](https://attack.mitre.org/detectionstrategies/DET0201) Detection Strategy for Hijack Execution Flow for DLLs | 112 |  |  |  |  |  |  |  |  |  | 113 |
+| T1574 Hijack Execution Flow | [DET0218](https://attack.mitre.org/detectionstrategies/DET0218) Detection Strategy for Hijack Execution Flow across OS platforms. | 36 | 55 | 10 |  |  |  |  |  |  |  | 89 |
+| T1574.001 DLL | [DET0201](https://attack.mitre.org/detectionstrategies/DET0201) Detection Strategy for Hijack Execution Flow for DLLs | 113 |  |  |  |  |  |  |  |  |  | 114 |
 | T1574.004 Dylib Hijacking | [DET0152](https://attack.mitre.org/detectionstrategies/DET0152) Detection Strategy for Hijack Execution Flow: Dylib Hijacking |  |  | **0** |  |  |  |  |  |  |  | **0** |
 | T1574.005 Executable Installer File Permissions Weakness | [DET0038](https://attack.mitre.org/detectionstrategies/DET0038) Detection Strategy for Hijack Execution Flow using Executable Installer File Permissions Weakness | 2 |  |  |  |  |  |  |  |  |  | 2 |
 | T1574.006 Dynamic Linker Hijacking | [DET0435](https://attack.mitre.org/detectionstrategies/DET0435) Detection Strategy for Hijack Execution Flow: Dynamic Linker Hijacking |  | 25 | 7 |  |  |  |  |  |  |  | 28 |
@@ -266,10 +266,10 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 2146 |
-| platform | 269 |
-| data component | 23 |
-| technique only | 446 |
+| platform+data component | 2148 |
+| platform | 268 |
+| data component | 22 |
+| technique only | 445 |
 | no strategy | 283 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.

@@ -636,9 +636,9 @@ Google SecOps,Credential Access,IaaS,15,7
 Google SecOps,Credential Access,SaaS,15,1
 Google SecOps,Credential Access,Office Suite,10,1
 Google SecOps,Credential Access,Identity Provider,17,6
-Elastic Security,Credential Access,Windows,52,38
-Elastic Security,Credential Access,Linux,38,20
-Elastic Security,Credential Access,macOS,36,20
+Elastic Security,Credential Access,Windows,52,39
+Elastic Security,Credential Access,Linux,38,21
+Elastic Security,Credential Access,macOS,36,21
 Elastic Security,Credential Access,Network Devices,12,6
 Elastic Security,Credential Access,Containers,6,4
 Elastic Security,Credential Access,IaaS,15,14
@@ -923,9 +923,9 @@ Google SecOps,Collection,Network Devices,8,3
 Google SecOps,Collection,IaaS,4,1
 Google SecOps,Collection,SaaS,8,2
 Google SecOps,Collection,Office Suite,5,2
-Elastic Security,Collection,Windows,32,24
-Elastic Security,Collection,Linux,27,16
-Elastic Security,Collection,macOS,27,13
+Elastic Security,Collection,Windows,32,25
+Elastic Security,Collection,Linux,27,17
+Elastic Security,Collection,macOS,27,14
 Elastic Security,Collection,ESXi,4,0
 Elastic Security,Collection,Network Devices,8,5
 Elastic Security,Collection,IaaS,4,4
@@ -994,9 +994,9 @@ Google SecOps,Command and Control,Linux,45,14
 Google SecOps,Command and Control,macOS,45,11
 Google SecOps,Command and Control,ESXi,31,8
 Google SecOps,Command and Control,Network Devices,18,4
-Elastic Security,Command and Control,Windows,45,26
+Elastic Security,Command and Control,Windows,45,27
 Elastic Security,Command and Control,Linux,45,28
-Elastic Security,Command and Control,macOS,45,22
+Elastic Security,Command and Control,macOS,45,25
 Elastic Security,Command and Control,ESXi,31,14
 Elastic Security,Command and Control,Network Devices,18,9
 IBM QRadar,Command and Control,Windows,45,23
