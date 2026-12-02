@@ -34,6 +34,18 @@ med både HTML- och textdel, redo att skickas.
 
 ## Innehåll i mailet
 
+1. **Underlaget kan vara ofullständigt** (röd ruta, bara när det behövs): regelkällor som inte gick att hämta vid
+   senaste körningen, eller som inte hämtats på `--stale-hours` timmar (standard 36). Läses ur
+   `data/source_status.json`, som `scripts/update_detections.py` skriver per källa och taktik. Saknas filen säger
+   rutan det, eftersom ett okänt läge inte är samma sak som ett komplett underlag. Stäng av med `--source-status ""`.
+1. **Viktigast först**: högst `--max-top` punkter (standard 10) i fallande vikt: ofullständigt underlag, tappad
+   täckning, borttagna regler för prioriterade tekniker, regler att agera på i dag, AI-relaterade regler, ny täckning,
+   borttagna regler och hur många förändringar som bara är metadata.
+1. **Vad du behöver göra**: varje förändring får en åtgärd utifrån allvarlighetsgrad och typ av ändring:
+   - *Agera i dag*: nya Critical/High, eller höjd till Critical/High.
+   - *Granska i veckan*: nya Medium eller utan allvarlighetsgrad, ändrad titel, teknik eller allvar, samt borttagna regler.
+   - *Logga*: nya Low/Info.
+   - *Ingen åtgärd*: bara metadata (datum, loggkälla, ID-format, länk).
 1. Länk till dashboard-arket i Google Sheets (ändra med `--sheet-url`, ta bort med `--sheet-url ""`).
 1. Summering per taktik: antal nya, ändrade och borttagna regler.
 1. Prioriterade tekniker (topp 20 plus tekniker som agentiska AI-ramverk använder, från `data/priority_techniques.csv`): regler före → efter per teknik och fokus-subteknik, antal nya/ändrade/borttagna, tekniker utan regler och en lista över nya och borttagna regler för dem. Stäng av med `--priority ""`.
@@ -41,6 +53,17 @@ med både HTML- och textdel, redo att skickas.
 3. Förändrad täckning: tekniker som fått sin första regel, eller tappat sin sista.
 4. Förändrad täckning per detection strategy (ATT&CK DET/AN): antal strategier och analyser med regler före/efter, och vilka strategier eller plattformar som fått sin första regel eller tappat sin sista. Räknas med `scripts/attack_mapping.py` för båda versionerna, så även en gammal CSV utan mappningskolumner fungerar. Taktik väljs med `--coverage-tactic` (standard `command-and-control`).
 5. En sektion per taktik (i ATT&CK-ordning) med nya, ändrade (fält: gammalt → nytt) och borttagna regler, med länk till källregeln.
+   Fler än `--full-list-limit` förändringar (standard 300) listas inte per taktik i mailet, bara i bilagan.
+6. **Bilaga** `<namn>-alla.csv`: alla förändringar med åtgärd, allvar, taktik, tekniker, ATLAS/IoPC, ändrade fält och länk.
+   Skrivs bredvid mailet och bifogas i `.eml`.
+
+## AI-relaterade regler (MITRE ATLAS)
+
+Regler för AI-tjänster och agenter (loggkälla GenAI eller titel med t.ex. prompt injection, LLM, MCP, Bedrock) får
+ATLAS-ID:n utifrån titeln, och IoPC-ID:n från [PromptIntels taxonomi](https://promptintel.securitybreak.io/taxonomy)
+där det finns en direkt motsvarighet (t.ex. `AML.T0051.000` / `IOPC-T1.001` för direkt prompt injection). Saknar
+regeln en giltig ATT&CK-teknik hamnar den under *AI-system (MITRE ATLAS)* i stället för *Saknar giltig teknik-ID*.
+Mappningen är en heuristik på titeln och står i `ATLAS_MAP` i `scripts/change_email.py`.
 
 ## Hur jämförelsen görs
 
