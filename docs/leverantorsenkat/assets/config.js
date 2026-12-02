@@ -1,7 +1,7 @@
 // Inställningar för webbformuläret. Ändra innan publicering.
 window.ENKAT_CONFIG = {
   // Upphandlande organisationens namn, visas i rubrik, texter och export.
-  buyer: "[Upphandlande organisation]",
+  buyer: "Upphandlande organisation",
   // Valfritt: upphandlingens namn eller diarienummer.
   procurement: "",
   // Valfritt: sista dag för svar, t.ex. "2027-01-31".
