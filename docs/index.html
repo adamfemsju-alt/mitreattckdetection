@@ -137,12 +137,17 @@ html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); fon
 .ac-siem { display: flex; flex-direction: column; gap: 6px; padding: var(--cds-pad-md) var(--cds-pad-lg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
 .ac-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-xl); }
 .ac-two > * { min-width: 0; }
+.ac-related { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: var(--cds-gap-md); padding: 10px 14px; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); color: var(--color-fg); text-decoration: none; max-width: 100%; }
+.ac-related:hover, .ac-related:focus-visible { border-color: var(--color-fg-muted); }
+.ac-related b { font-weight: var(--cds-font-weight-medium); }
+.ac-related span { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
 </style>
 
 <div class="ac" lang="en">
   <header id="oversikt">
     <h1>ATT&amp;CK Detection Coverage</h1>
     <p class="ac-lead" data-read lang="en">Public detection rules from Sigma, Splunk, Elastic, Panther, Anvilogic and ThreatDefence, mapped to the detection strategies and analytics of ATT&amp;CK Enterprise v20.1. With <b data-draw="lead-scope">—</b>, <b data-draw="lead-full">—</b> of 15 tactics have rules for every strategy, and <b data-draw="lead-90">—</b> are at 90% or more. The largest gaps are in <b data-draw="lead-worst">—</b>.</p>
+    <a class="ac-related" href="leverantorsenkat/" lang="sv"><b>Leverantörsenkät informationssäkerhet &rarr;</b> <span>Självskattning för leverantörer av IT-tjänster, CIS Controls v8.1</span></a>
   </header>
 
   <section class="ac-siem" id="siem-filter">
