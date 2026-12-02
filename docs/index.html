@@ -660,5 +660,14 @@ dash.draw('heat', (el) => {
   MITRE ATT&amp;CK&reg; is a registered trademark of The MITRE Corporation.</p>
 </footer>
 </main>
+<script>
+// When embedded (for example on the AOF-Tracker site), tell the parent page how tall the dashboard is.
+(function () {
+  if (window.parent === window) return;
+  const send = () => window.parent.postMessage({ type: 'attack-dashboard-height', height: document.querySelector('main').getBoundingClientRect().bottom + window.scrollY }, '*');
+  new ResizeObserver(send).observe(document.querySelector('main'));
+  window.addEventListener('load', send);
+})();
+</script>
 </body>
 </html>
