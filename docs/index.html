@@ -1,679 +1,79 @@
 <!doctype html>
-<html lang="en">
+<html lang="sv">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ATT&amp;CK Detection Coverage</title>
-<meta name="description" content="Public detection rules mapped to MITRE ATT&amp;CK Enterprise detection strategies and analytics, refreshed daily.">
+<title>Detektering och leverantörssäkerhet</title>
+<meta name="description" content="Täckning av publika detekteringsregler mot MITRE ATT&amp;CK och en självskattning av informationssäkerhet för leverantörer av IT-tjänster.">
+<script>
+// Gamla länkar till dashboarden (med ?data= eller #avsnitt) skickas vidare dit.
+if (location.search || location.hash) location.replace("dashboard/" + location.search + location.hash);
+</script>
 <style>
 :root {
-  --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-anthropic-serif: Georgia, "Times New Roman", serif;
-  --cds-gap-sm: 8px; --cds-gap-md: 14px; --cds-gap-xl: 32px;
-  --cds-pad-md: 12px; --cds-pad-lg: 16px; --cds-radius: 8px;
-  --cds-font-size-title: 30px; --cds-font-size-heading: 19px; --cds-font-size-body: 15px; --cds-font-size-caption: 13px;
-  --cds-font-weight-medium: 600;
-  --color-bg: #fbfaf7; --color-fg: #1f1e1c; --color-fg-muted: #6b6862; --color-panel: #ffffff; --color-border-line: #e4e1da;
-  --cds-text-secondary: #6b6862; --cds-surface-popover: #ffffff; --cds-border: #d9d5cc; --cds-shadow-popover: 0 4px 14px rgba(0,0,0,.12);
-  --cds-chart-grid: #e8e5de; --cds-chart-muted: #b9b5ac; --cds-chart-status-critical: #c0392b;
-  --color-bad: #b42318; --color-warn: #b26a00; --color-ok: #23744b;
+  --color-bg: #fbfaf7; --color-fg: #1f1e1c; --color-fg-muted: #6b6862; --color-panel: #ffffff; --color-border-line: #e4e1da; --color-border: #d9d5cc;
+  color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --color-bg: #1b1a18; --color-fg: #ecebe7; --color-fg-muted: #a29f98; --color-panel: #24231f; --color-border-line: #3a3833;
-    --cds-text-secondary: #a29f98; --cds-surface-popover: #2b2a26; --cds-border: #45423c; --cds-shadow-popover: 0 4px 14px rgba(0,0,0,.5);
-    --cds-chart-grid: #34322d; --cds-chart-muted: #6d6a63; --cds-chart-status-critical: #f06b5d;
-    --color-bad: #f27a6b; --color-warn: #e5a54a; --color-ok: #5cc48d;
+    --color-bg: #1b1a18; --color-fg: #ecebe7; --color-fg-muted: #a29f98; --color-panel: #24231f; --color-border-line: #3a3833; --color-border: #45423c;
+    color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --color-bg: #1b1a18; --color-fg: #ecebe7; --color-fg-muted: #a29f98; --color-panel: #24231f; --color-border-line: #3a3833;
-  --cds-text-secondary: #a29f98; --cds-surface-popover: #2b2a26; --cds-border: #45423c; --cds-shadow-popover: 0 4px 14px rgba(0,0,0,.5);
-  --cds-chart-grid: #34322d; --cds-chart-muted: #6d6a63; --cds-chart-status-critical: #f06b5d;
-  --color-bad: #f27a6b; --color-warn: #e5a54a; --color-ok: #5cc48d;
+  --color-bg: #1b1a18; --color-fg: #ecebe7; --color-fg-muted: #a29f98; --color-panel: #24231f; --color-border-line: #3a3833; --color-border: #45423c;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); }
-.page { max-width: 1180px; margin: 0 auto; padding: 32px 16px 48px; }
-.dash-select { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 6px; padding: 5px 8px; max-width: 100%; }
-.site-foot { margin-top: 32px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.site-foot a { color: inherit; }
-@media (max-width: 600px) { :root { --cds-font-size-title: 24px; --cds-gap-xl: 24px; } }
+html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 15px; line-height: 1.5; }
+.page { max-width: 1180px; margin: 0 auto; padding: 40px 16px 48px; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 30px; line-height: 1.2; margin: 0; text-wrap: balance; }
+.lead { margin: 8px 0 0; max-width: 68ch; color: var(--color-fg-muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; margin-top: 32px; }
+.card { display: flex; flex-direction: column; gap: 10px; padding: 20px; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 8px; color: inherit; text-decoration: none; }
+.card:hover { border-color: var(--color-fg-muted); }
+.card:focus-visible { outline: 2px solid #3b6fb6; outline-offset: 2px; }
+.kicker { font-size: 13px; color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; }
+.card h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 22px; margin: 0; }
+.card p { margin: 0; color: var(--color-fg-muted); max-width: 60ch; }
+.card ul { margin: 0; padding-left: 1.1rem; color: var(--color-fg-muted); font-size: 13px; }
+.go { margin-top: auto; padding-top: 6px; font-weight: 600; font-size: 14px; }
+.foot { margin-top: 40px; font-size: 13px; color: var(--color-fg-muted); }
+.foot a { color: inherit; }
+@media (max-width: 600px) { h1 { font-size: 24px; } .page { padding-top: 28px; } .cards { grid-template-columns: 1fr; } }
 </style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
-<script>
-// Minimal stand-in for the dashboard runtime: loads the CSVs from the repository,
-// computes the derived views on demand and runs the registered drawers.
-(function () {
-  const params = new URLSearchParams(location.search);
-  const BASE = params.get('data') || 'https://raw.githubusercontent.com/adamfemsju-alt/mitreattckdetection/main/dashboard/';
-  const FILES = ['tactics', 'platforms', 'sources', 'strategies', 'unique_rules', 'siems', 'siem_tactics', 'siem_platforms', 'siem_strategies'];
-  const raw = {}, calcs = {}, drawers = {};
-  let ready = false, state = { siem: '' };
-  try { state.siem = localStorage.getItem('ac-siem') || ''; } catch (e) {}
-  const run = (name) => {
-    const fn = drawers[name];
-    if (!fn || !ready) return;
-    document.querySelectorAll(`[data-draw="${name}"]`).forEach((el) => { try { fn(el); } catch (e) { console.error(name, e); } });
-  };
-  window.dash = {
-    colors: ['#3b6fb6', '#d9822b', '#3d9970', '#a65a9e', '#8c7a2b', '#5a5fc8', '#c0504d'],
-    params: () => state,
-    setParams(p) {
-      state = Object.assign({}, state, p);
-      try { localStorage.setItem('ac-siem', state.siem || ''); } catch (e) {}
-      Object.keys(drawers).forEach(run);
-    },
-    calc(id, def) { calcs[id] = def; },
-    data(id) {
-      if (raw[id] !== undefined) return raw[id] ? { status: 'ok', data: raw[id] } : { status: 'error', data: [] };
-      const c = calcs[id];
-      if (!c) return { status: 'missing', data: [] };
-      if (!ready) return { status: 'loading', data: [] };
-      const ins = c.inputs.map((i) => dash.data(i));
-      if (ins.some((d) => d.status !== 'ok')) return { status: 'error', data: [] };
-      try { return { status: 'ok', data: c.fn(...ins.map((d) => d.data)) }; } catch (e) { console.error(id, e); return { status: 'error', data: [] }; }
-    },
-    draw(name, fn) { if (fn) { drawers[name] = fn; run(name); } else run(name); }
-  };
-  Promise.all(FILES.map((f) => d3.csv(BASE + f + '.csv').then((d) => { raw[f] = d; }, () => { raw[f] = null; })))
-    .then(() => { ready = true; Object.keys(drawers).forEach(run); });
-  let t;
-  window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => ['tactics', 'sources', 'unique'].forEach(run), 150); });
-})();
-</script>
+<link rel="stylesheet" href="assets/site-nav.css">
 </head>
 <body>
-<main class="page">
-<style>
-.ac { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
-.ac h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
-.ac h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
-.ac-lead { margin: var(--cds-gap-sm) 0 0; max-width: 68ch; color: var(--color-fg-muted); line-height: 1.5; }
-.ac-lead b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
-.ac-sub { margin: 4px 0 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); max-width: 72ch; line-height: 1.45; }
-.ac-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--cds-gap-md); }
-.ac-kpi { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-.ac-kpi-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; }
-.ac-kpi-val { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.1; }
-.ac-kpi-val small { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); color: var(--color-fg-muted); }
-.ac-kpi-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.ac-sec { display: flex; flex-direction: column; gap: var(--cds-gap-md); min-width: 0; }
-.ac-chart { position: relative; min-height: 120px; min-width: 0; }
-.ac-chart svg { display: block; width: 100%; overflow: visible; }
-.ac-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
-.ac-chart .lbl-strong { fill: var(--color-fg); }
-.ac-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.ac-legend span { display: inline-flex; align-items: center; gap: 6px; }
-.ac-sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
-.ac-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); color: var(--color-fg); max-width: 260px; z-index: 5; line-height: 1.45; }
-.ac-tip .t { font-weight: var(--cds-font-weight-medium); }
-.ac-tip .m { color: var(--cds-text-secondary); }
-.ac-heat { overflow-x: auto; position: relative; }
-.ac-heat table { border-collapse: separate; border-spacing: 3px; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
-.ac-heat th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); text-align: left; white-space: nowrap; padding: 2px 6px 2px 0; }
-.ac-heat thead th { text-align: center; padding: 2px; vertical-align: bottom; }
-.ac-heat td { min-width: 54px; height: 30px; text-align: center; border-radius: 4px; padding: 0 4px; white-space: nowrap; }
-.ac-heat td.na { background: transparent; color: var(--color-fg-muted); opacity: .4; }
-.ac-heat td.gap0 { outline: 1px solid var(--cds-chart-status-critical); outline-offset: -1px; }
-.ac-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; }
-.ac-controls label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.ac-count { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.ac-tablewrap { overflow-x: auto; max-height: 560px; overflow-y: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
-.ac-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); }
-.ac-table th { position: sticky; top: 0; background: var(--color-panel); text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: 8px 10px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
-.ac-table td { padding: 7px 10px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
-.ac-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
-.ac-table a { color: inherit; }
-.ac-pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: var(--cds-font-size-caption); white-space: nowrap; border: 1px solid currentColor; }
-.ac-pill.none { color: var(--color-bad); }
-.ac-pill.part { color: var(--color-warn); }
-.ac-pill.full { color: var(--color-ok); }
-.ac-mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; white-space: nowrap; }
-.ac-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
-.ac-foot { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.ac-foot summary { cursor: pointer; }
-.ac-foot p, .ac-foot li { max-width: 72ch; line-height: 1.5; }
-.ac-siem { display: flex; flex-direction: column; gap: 6px; padding: var(--cds-pad-md) var(--cds-pad-lg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
-.ac-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-xl); }
-.ac-two > * { min-width: 0; }
-.ac-related { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: var(--cds-gap-md); padding: 10px 14px; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); color: var(--color-fg); text-decoration: none; max-width: 100%; }
-.ac-related:hover, .ac-related:focus-visible { border-color: var(--color-fg-muted); }
-.ac-related b { font-weight: var(--cds-font-weight-medium); }
-.ac-related span { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
-</style>
+<nav class="site-nav" aria-label="Webbplats" lang="sv"><div class="site-nav-inner"><a class="site-nav-home" href="" aria-current="page">Detektering och leverantörssäkerhet</a><a href="dashboard/">ATT&amp;CK Detection Coverage</a><a href="leverantorsenkat/">Leverantörsenkät</a></div></nav><main class="page">
+  <h1>Detektering och leverantörssäkerhet</h1>
+  <p class="lead">Två verktyg för att arbeta med cybersäkerhet utifrån aktuell hotbild: hur väl publika detekteringsregler täcker MITRE ATT&amp;CK, och vilka säkerhetskrav som ställs på leverantörer av IT-tjänster.</p>
 
-<div class="ac" lang="en">
-  <header id="oversikt">
-    <h1>ATT&amp;CK Detection Coverage</h1>
-    <p class="ac-lead" data-read lang="en">Public detection rules from Sigma, Splunk, Elastic, Panther, Anvilogic and ThreatDefence, mapped to the detection strategies and analytics of ATT&amp;CK Enterprise v20.1. With <b data-draw="lead-scope">—</b>, <b data-draw="lead-full">—</b> of 15 tactics have rules for every strategy, and <b data-draw="lead-90">—</b> are at 90% or more. The largest gaps are in <b data-draw="lead-worst">—</b>.</p>
-    <a class="ac-related" href="leverantorsenkat/" lang="sv"><b>Leverantörsenkät informationssäkerhet &rarr;</b> <span>Självskattning för leverantörer av IT-tjänster, CIS Controls v8.1</span></a>
-  </header>
-
-  <section class="ac-siem" id="siem-filter">
-    <div class="ac-controls">
-      <label for="f-siem">Show coverage for</label>
-      <select class="dash-select" id="f-siem" data-draw="f-siem" aria-label="SIEM" data-source="siems"></select>
-    </div>
-    <p class="ac-sub" data-draw="siem-note">—</p>
-  </section>
-
-  <section class="ac-kpis" id="nyckeltal" data-source="kpi">
-    <div class="ac-kpi">
-      <span class="ac-kpi-label" data-draw="k-rules-label">—</span>
-      <span class="ac-kpi-val" data-draw="k-rules" data-source="kpi" data-field="unique_rules" data-row="0">—</span>
-      <span class="ac-kpi-note" data-draw="k-rules-note">—</span>
-    </div>
-    <div class="ac-kpi">
-      <span class="ac-kpi-label">Strategies with a rule</span>
-      <span class="ac-kpi-val"><span data-draw="k-strat" data-source="kpi" data-field="strategies_pct" data-row="0">—</span></span>
-      <span class="ac-kpi-note"><span data-draw="k-strat-n" data-source="kpi" data-field="strategies_covered" data-row="0">—</span> of <span data-draw="k-strat-t" data-source="kpi" data-field="strategies" data-row="0">—</span>, counted per tactic</span>
-    </div>
-    <div class="ac-kpi">
-      <span class="ac-kpi-label">Analytics with a rule</span>
-      <span class="ac-kpi-val"><span data-draw="k-an" data-source="kpi" data-field="analytics_pct" data-row="0">—</span></span>
-      <span class="ac-kpi-note"><span data-draw="k-an-n" data-source="kpi" data-field="analytics_covered" data-row="0">—</span> of <span data-draw="k-an-t" data-source="kpi" data-field="analytics" data-row="0">—</span> (strategy × platform)</span>
-    </div>
-    <div class="ac-kpi">
-      <span class="ac-kpi-label">Strategies without a rule</span>
-      <span class="ac-kpi-val" data-draw="k-none" data-source="kpi" data-field="strategies_none" data-row="0">—</span>
-      <span class="ac-kpi-note">listed in the table at the bottom</span>
-    </div>
-  </section>
-
-  <section class="ac-sec" id="per-taktik">
-    <div>
-      <h2>Coverage per tactic</h2>
-      <p class="ac-sub">Share of detection strategies with at least one rule (thick bar) and share of analytics, that is strategy per platform, with at least one rule (thin bar). Click a tactic to filter the gaps below.</p>
-    </div>
-    <div class="ac-legend">
-      <span><i class="ac-sw" data-draw="sw-strat"></i>Strategies</span>
-      <span><i class="ac-sw" data-draw="sw-an"></i>Analytics</span>
-    </div>
-    <div class="ac-chart" id="chart-tactics" data-draw="tactics" data-source="view_tactics" style="min-height:560px"></div>
-  </section>
-
-  <section class="ac-sec" id="plattformar">
-    <div>
-      <h2>Platform gaps</h2>
-      <p class="ac-sub">Analytics with a rule out of all analytics, per tactic and platform. A darker cell means higher coverage, and a red border means no analytic has any rule. Empty cells have no analytics in ATT&amp;CK.</p>
-    </div>
-    <div class="ac-heat" id="chart-platforms" data-draw="heat" data-source="view_platforms" style="min-height:420px"></div>
-  </section>
-
-  <div class="ac-two">
-    <section class="ac-sec" id="regler-per-taktik">
-      <div>
-        <h2>Rules per tactic and source</h2>
-        <p class="ac-sub">A rule counts in every tactic it covers, so the total is larger than the number of unique rules.</p>
-      </div>
-      <div class="ac-legend" data-draw="src-legend"></div>
-      <div class="ac-chart" id="chart-sources" data-draw="sources" data-source="sources" style="min-height:520px"></div>
-    </section>
-    <section class="ac-sec" id="unika-per-kalla">
-      <div>
-        <h2>Unique rules per source</h2>
-        <p class="ac-sub">Each rule counts once, however many tactics it covers.</p>
-      </div>
-      <div class="ac-chart" id="chart-unique" data-draw="unique" data-source="unique_rules" style="min-height:220px"></div>
-    </section>
+  <div class="cards">
+    <a class="card" href="dashboard/">
+      <span class="kicker">Dashboard · uppdateras dagligen</span>
+      <h2>ATT&amp;CK Detection Coverage</h2>
+      <p>Publika detekteringsregler från Sigma, Splunk, Elastic, Panther, Anvilogic och ThreatDefence, mappade mot detekteringsstrategier och analyser i ATT&amp;CK Enterprise.</p>
+      <ul>
+        <li>Täckning per taktik, plattform, källa och SIEM</li>
+        <li>Prioriterade tekniker och luckor i täckningen</li>
+      </ul>
+      <span class="go">Öppna dashboarden &rarr;</span>
+    </a>
+    <a class="card" href="leverantorsenkat/">
+      <span class="kicker">Formulär · CIS Controls v8.1</span>
+      <h2>Leverantörsenkät informationssäkerhet</h2>
+      <p>Självskattning för leverantörer vid upphandling av IT-tjänster, med vägledning om god praxis och teknikval för varje fråga.</p>
+      <ul>
+        <li>33 frågor, varav 7 minimikrav</li>
+        <li>Kopplade till ENISA Threat Landscape 2026 och MITRE ATT&amp;CK</li>
+        <li>Svar sparas lokalt och exporteras som JSON, CSV eller PDF</li>
+      </ul>
+      <span class="go">Öppna formuläret &rarr;</span>
+    </a>
   </div>
 
-  <section class="ac-sec" id="luckor">
-    <div>
-      <h2>Strategies and gaps</h2>
-      <p class="ac-sub">"No rule" means no rule at all maps to the strategy. "Partial" means the strategy has rules but some platforms lack them.</p>
-    </div>
-    <div class="ac-controls">
-      <label for="f-tactic">Tactic</label>
-      <select class="dash-select" id="f-tactic" data-draw="f-tactic" aria-label="Tactic" data-source="tactics"></select>
-      <label for="f-status">Status</label>
-      <select class="dash-select" id="f-status" aria-label="Status">
-        <option value="gaps">No rule or partial</option>
-        <option value="No rule">No rule</option>
-        <option value="Partial">Partial</option>
-        <option value="Full">Full coverage</option>
-        <option value="">All</option>
-      </select>
-      <span class="ac-count" data-draw="t-count">—</span>
-    </div>
-    <div class="ac-tablewrap">
-      <table class="ac-table" data-source="view_strategies" data-row-key="tactic,strategy_id">
-        <thead><tr>
-          <th data-field="tactic">Tactic</th>
-          <th data-field="technique_id">Technique</th>
-          <th data-field="strategy_id">Strategy</th>
-          <th data-field="status">Status</th>
-          <th data-field="rules">Rules</th>
-          <th>Analytics with a rule</th>
-          <th data-field="platforms_missing">Platforms without a rule (all public rules)</th>
-        </tr></thead>
-        <tbody data-draw="gaps"></tbody>
-      </table>
-    </div>
-  </section>
-
-  <details class="ac-foot" id="om-datan">
-    <summary>About the numbers</summary>
-    <ul>
-      <li>Built from the <span class="ac-mono">adamfemsju-alt/mitreattckdetection</span> repository: the coverage views in <span class="ac-mono">coverage/</span> and the rule CSV of each tactic, refreshed every day.</li>
-      <li>A <b>detection strategy</b> (DET) is ATT&amp;CK's description of how a technique is detected. An <b>analytic</b> (AN) is the strategy's version for one platform. A strategy counts as covered when at least one rule maps to its technique.</li>
-      <li>The same strategy can belong to several tactics and then counts in each, which is why the headline figures add up strategies per tactic.</li>
-      <li>Rules from network sensors (proxy, DNS, flow logs) count for every platform whose analytic uses that data.</li>
-    </ul>
-  </details>
-</div>
-
-<script>
-(function(){
-  window.AC = window.AC || {};
-  const AC = window.AC;
-  AC.state = AC.state || { tactic: '' };
-  AC.num = (v) => +v || 0;
-  AC.pct = (a, b) => b ? a / b : 0;
-  AC.fmtPct = d3.format('.0%');
-  AC.fmtInt = (v) => d3.format(',')(v);
-  AC.tip = function(el){
-    let t = el.querySelector(':scope > .ac-tip');
-    if (!t) { t = document.createElement('div'); t.className = 'ac-tip'; t.hidden = true; el.appendChild(t); }
-    return {
-      show(ev, title, lines){
-        t.replaceChildren();
-        const h = document.createElement('div'); h.className = 't'; h.textContent = title; t.appendChild(h);
-        lines.forEach((l) => { const d = document.createElement('div'); d.className = 'm'; d.textContent = l; t.appendChild(d); });
-        t.hidden = false;
-        const r = el.getBoundingClientRect();
-        let x = ev.clientX - r.left + 12, y = ev.clientY - r.top + 12;
-        const w = t.offsetWidth, hh = t.offsetHeight;
-        if (x + w > el.clientWidth) x = Math.max(0, ev.clientX - r.left - w - 12);
-        if (y + hh > el.scrollHeight) y = Math.max(0, ev.clientY - r.top - hh - 12);
-        t.style.left = x + 'px'; t.style.top = y + 'px';
-      },
-      hide(){ t.hidden = true; }
-    };
-  };
-  AC.svg = function(el, h, label){
-    const svg = d3.select(el).selectAll('svg').data([0]).join('svg').attr('role', 'img').attr('aria-label', label);
-    svg.attr('viewBox', null).attr('height', h);
-    return svg;
-  };
-  AC.fail = function(el, d){
-    if (d.status === 'ok') return false;
-    el.replaceChildren();
-    if (d.status === 'error' || d.status === 'missing') { const p = document.createElement('p'); p.className = 'ac-err'; p.textContent = 'The data could not be loaded.'; el.appendChild(p); }
-    else el.textContent = '—';
-    return true;
-  };
-})();
-
-dash.calc('kpi', {
-  title: 'Headline figures',
-  description: 'Totals over all 15 tactics, plus the number of unique rules.',
-  inputs: ['view_tactics', 'unique_rules', 'siems'],
-  fn: (view_tactics, unique_rules, siems) => {
-    const tactics = view_tactics || [];
-    const siem = dash.params().siem || '';
-    const sm = siem ? (siems || []).find((r) => r.siem === siem) : null;
-    const s = (k) => tactics.reduce((a, r) => a + (+r[k] || 0), 0);
-    const strategies = s('strategies'), sc = s('strategies_covered'), an = s('analytics'), ac = s('analytics_covered');
-    return [{
-      unique_rules: sm ? (+sm.usable_rules || 0) : unique_rules.reduce((a, r) => a + (+r.rules || 0), 0),
-      strategies, strategies_covered: sc, strategies_none: strategies - sc,
-      strategies_pct: strategies ? Math.round(sc / strategies * 100) + '%' : '–',
-      analytics: an, analytics_covered: ac,
-      analytics_pct: an ? Math.round(ac / an * 100) + '%' : '–'
-    }];
-  }
-});
-
-dash.calc('lead', {
-  title: 'Summary',
-  description: 'Tactics with full coverage, at least 90% coverage, and the lowest strategy coverage.',
-  inputs: ['view_tactics'],
-  fn: (view_tactics) => {
-    const tactics = view_tactics || [];
-    const p = tactics.map((r) => ({ t: r.tactic, v: (+r.strategies_covered) / (+r.strategies) }));
-    const sorted = p.slice().sort((a, b) => a.v - b.v);
-    return [{
-      full: p.filter((x) => x.v >= 1).length,
-      over90: p.filter((x) => x.v >= 0.9).length,
-      scope: dash.params().siem || 'all public rules',
-      worst: sorted.slice(0, 2).map((x) => x.t + ' (' + Math.round(x.v * 100) + '%)').join(' and ')
-    }];
-  }
-});
-</script>
-
-<script>
-// SIEM filter: views that follow the chosen SIEM (empty = all public rules)
-dash.calc('view_tactics', {
-  title: 'Coverage per tactic (selected SIEM)',
-  description: 'Coverage per tactic for the SIEM chosen in the filter, or for all public rules.',
-  inputs: ['tactics', 'siem_tactics'],
-  fn: (tactics, siem_tactics) => {
-    const siem = dash.params().siem || '';
-    if (!siem) return tactics;
-    const ids = new Map(tactics.map((r) => [r.tactic, r.tactic_id]));
-    return siem_tactics.filter((r) => r.siem === siem).map((r) => ({
-      order: r.order, tactic: r.tactic, tactic_id: ids.get(r.tactic) || '', strategies: r.strategies,
-      strategies_covered: r.strategies_covered, analytics: r.analytics, analytics_covered: r.analytics_covered, rules: r.rules
-    }));
-  }
-});
-dash.calc('view_platforms', {
-  title: 'Coverage per platform (selected SIEM)',
-  description: 'Analytics with a usable rule per tactic and platform for the chosen SIEM, or for all public rules.',
-  inputs: ['platforms', 'siem_platforms'],
-  fn: (platforms, siem_platforms) => {
-    const siem = dash.params().siem || '';
-    if (!siem) return platforms;
-    return siem_platforms.filter((r) => r.siem === siem).map((r) => ({ tactic: r.tactic, platform: r.platform, analytics: r.analytics, covered: r.covered }));
-  }
-});
-dash.calc('view_strategies', {
-  title: 'Detection strategies (selected SIEM)',
-  description: 'Rules, analytics with a rule and status per strategy for the chosen SIEM, or for all public rules.',
-  inputs: ['strategies', 'siem_strategies', 'siems'],
-  fn: (strategies, siem_strategies, siems) => {
-    const siem = dash.params().siem || '';
-    const sm = siem ? siems.find((r) => r.siem === siem) : null;
-    if (!sm) return strategies;
-    const k = sm.key;
-    const by = new Map(siem_strategies.map((r) => [r.tactic + '|' + r.strategy_id, r]));
-    return strategies.map((r) => {
-      const x = by.get(r.tactic + '|' + r.strategy_id) || {};
-      const rules = +x['rules__' + k] || 0, cov = +x['covered__' + k] || 0, an = +r.analytics || 0;
-      return { tactic: r.tactic, technique_id: r.technique_id, technique: r.technique, strategy_id: r.strategy_id, strategy: r.strategy,
-        rules: String(rules), analytics: r.analytics, analytics_covered: String(cov), platforms_missing: '',
-        status: rules === 0 ? 'No rule' : (cov >= an ? 'Full' : 'Partial') };
-    });
-  }
-});
-</script>
-
-<script>
-(function(){
-  const AC = window.AC;
-  const redraw = () => ['tactics', 'heat', 'gaps', 't-count', 'siem-note', 'k-rules-label', 'k-rules-note'].forEach((n) => dash.draw(n));
-  dash.draw('f-siem', (sel) => {
-    const d = dash.data('siems');
-    const rows = d.status === 'ok' ? d.data.slice().sort((a, b) => (+a.order) - (+b.order)) : [];
-    sel.replaceChildren(new Option('All public rules', ''), ...rows.map((r) => new Option(r.siem, r.siem)));
-    sel.value = dash.params().siem || '';
-    sel.onchange = () => { dash.setParams({ siem: sel.value }); redraw(); };
-  });
-  dash.draw('siem-note', (el) => {
-    const siem = dash.params().siem || '';
-    if (!siem) { el.textContent = 'All rules from Sigma, Splunk, Elastic, Panther, Anvilogic and ThreatDefence, whichever SIEM they are written for. Pick a SIEM to count only the rules it can run.'; return; }
-    const d = dash.data('siems');
-    const r = d.status === 'ok' ? d.data.find((x) => x.siem === siem) : null;
-    el.textContent = r ? 'Rules ' + siem + ' can run: ' + r.rule_sources + '. Sigma rules are counted as usable when a pySigma backend exists; a rule still needs field mappings for your log sources to convert.' : '—';
-  });
-  dash.draw('k-rules-label', (el) => { el.textContent = dash.params().siem ? 'Usable rules' : 'Unique rules'; });
-  dash.draw('k-rules-note', (el) => { el.textContent = dash.params().siem ? 'native or convertible from Sigma' : 'from 6 sources, all tactics'; });
-})();
-</script>
-
-<script>
-(function(){
-  const AC = window.AC;
-  const kv = (name, field, fmt) => dash.draw(name, (el) => {
-    const d = dash.data('kpi');
-    if (d.status !== 'ok' || !d.data || !d.data[0]) { el.textContent = '—'; return; }
-    const v = d.data[0][field];
-    el.textContent = fmt ? fmt(v) : v;
-    el.classList.remove('dash-skeleton');
-  });
-  kv('k-rules', 'unique_rules', AC.fmtInt);
-  kv('k-strat', 'strategies_pct');
-  kv('k-strat-n', 'strategies_covered', AC.fmtInt);
-  kv('k-strat-t', 'strategies', AC.fmtInt);
-  kv('k-an', 'analytics_pct');
-  kv('k-an-n', 'analytics_covered', AC.fmtInt);
-  kv('k-an-t', 'analytics', AC.fmtInt);
-  kv('k-none', 'strategies_none', AC.fmtInt);
-  const lv = (name, field) => dash.draw(name, (el) => {
-    const d = dash.data('lead');
-    if (d.status !== 'ok' || !d.data || !d.data[0]) { el.textContent = '—'; return; }
-    el.textContent = d.data[0][field];
-  });
-  lv('lead-scope', 'scope'); lv('lead-full', 'full'); lv('lead-90', 'over90'); lv('lead-worst', 'worst');
-  dash.draw('sw-strat', (el) => { el.style.background = dash.colors[0]; });
-  dash.draw('sw-an', (el) => { el.style.background = dash.colors[1]; });
-})();
-</script>
-
-<script>
-// Per-tactic coverage bars
-dash.draw('tactics', (el) => {
-  const AC = window.AC;
-  const d = dash.data('view_tactics');
-  if (AC.fail(el, d) || !Array.isArray(d.data)) return;
-  const rows = d.data.slice().sort((a, b) => (+a.order) - (+b.order));
-  const W = el.clientWidth || 600;
-  const narrow = W < 520;
-  const rowH = narrow ? 44 : 34;
-  const labelW = narrow ? 0 : 170;
-  const right = 70;
-  const top = 18;
-  const H = top + rows.length * rowH + 8;
-  const svg = AC.svg(el, H, 'Share of strategies and analytics with rules per tactic');
-  const x = d3.scaleLinear().domain([0, 1]).range([labelW, W - right]);
-  const tip = AC.tip(el);
-  svg.selectAll('g.grid').data([0]).join('g').attr('class', 'grid').selectAll('line').data([0, .25, .5, .75, 1]).join('line')
-    .attr('x1', (v) => x(v)).attr('x2', (v) => x(v)).attr('y1', top - 4).attr('y2', H - 4)
-    .style('stroke', 'var(--cds-chart-grid)');
-  svg.selectAll('g.ticks').data([0]).join('g').attr('class', 'ticks').selectAll('text').data([0, .5, 1]).join('text')
-    .attr('x', (v) => x(v)).attr('y', 10).attr('text-anchor', (v) => v === 0 ? 'start' : v === 1 ? 'end' : 'middle').text((v) => AC.fmtPct(v));
-  const g = svg.selectAll('g.row').data(rows, (r) => r.tactic).join((en) => {
-    const gg = en.append('g').attr('class', 'row').style('cursor', 'pointer');
-    gg.append('rect').attr('class', 'hit').style('fill', 'transparent');
-    gg.append('rect').attr('class', 'track');
-    gg.append('rect').attr('class', 'bs');
-    gg.append('rect').attr('class', 'ba');
-    gg.append('text').attr('class', 'name lbl-strong');
-    gg.append('text').attr('class', 'val lbl-strong');
-    return gg;
-  });
-  const barY = narrow ? 18 : 6, bh = 14;
-  g.attr('transform', (r, i) => `translate(0,${top + i * rowH})`);
-  g.select('.hit').attr('x', 0).attr('y', 0).attr('width', W).attr('height', rowH);
-  g.select('.track').attr('x', x(0)).attr('y', barY).attr('width', x(1) - x(0)).attr('height', bh).attr('rx', 2).style('fill', 'var(--cds-chart-muted)').style('opacity', .25);
-  g.select('.bs').attr('x', x(0)).attr('y', barY).attr('height', bh).attr('rx', 2)
-    .attr('width', (r) => x(AC.pct(+r.strategies_covered, +r.strategies)) - x(0))
-    .style('fill', dash.colors[0])
-    .style('opacity', (r) => !AC.state.tactic || AC.state.tactic === r.tactic ? 1 : .35);
-  g.select('.ba').attr('x', x(0)).attr('y', barY + bh + 2).attr('height', 4).attr('rx', 1)
-    .attr('width', (r) => x(AC.pct(+r.analytics_covered, +r.analytics)) - x(0))
-    .style('fill', dash.colors[1])
-    .style('opacity', (r) => !AC.state.tactic || AC.state.tactic === r.tactic ? 1 : .35);
-  g.select('.name').attr('x', narrow ? 0 : labelW - 10).attr('y', narrow ? 12 : barY + 11).attr('text-anchor', narrow ? 'start' : 'end')
-    .style('font-weight', (r) => AC.state.tactic === r.tactic ? 600 : null)
-    .text((r) => r.tactic);
-  g.select('.val').attr('x', W - right + 8).attr('y', barY + 11).text((r) => r.strategies_covered + '/' + r.strategies);
-  g.on('mousemove', (ev, r) => tip.show(ev, r.tactic + ' (' + r.tactic_id + ')', [
-      'Strategies: ' + r.strategies_covered + ' of ' + r.strategies + ' (' + AC.fmtPct(AC.pct(+r.strategies_covered, +r.strategies)) + ')',
-      'Analytics: ' + r.analytics_covered + ' of ' + r.analytics + ' (' + AC.fmtPct(AC.pct(+r.analytics_covered, +r.analytics)) + ')',
-      r.rules_mapped !== undefined ? 'Rules: ' + AC.fmtInt(+r.rules) + ', of which ' + AC.fmtInt(+r.rules_mapped) + ' map to a strategy' : 'Usable rules: ' + AC.fmtInt(+r.rules)
-    ]))
-    .on('mouseleave', () => tip.hide())
-    .on('click', (ev, r) => {
-      AC.state.tactic = AC.state.tactic === r.tactic ? '' : r.tactic;
-      dash.draw('tactics'); dash.draw('gaps'); dash.draw('t-count'); dash.draw('f-tactic');
-      const t = document.getElementById('luckor'); if (t && AC.state.tactic) t.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
-    });
-});
-</script>
-
-<script>
-// Platform heatmap (HTML table)
-dash.draw('heat', (el) => {
-  const AC = window.AC;
-  const d = dash.data('view_platforms'), t = dash.data('tactics');
-  if (AC.fail(el, d) || !Array.isArray(d.data)) return;
-  const order = t.status === 'ok' ? t.data.slice().sort((a, b) => (+a.order) - (+b.order)).map((r) => r.tactic) : [...new Set(d.data.map((r) => r.tactic))];
-  const plats = ['Windows', 'Linux', 'macOS', 'ESXi', 'Network Devices', 'Containers', 'IaaS', 'SaaS', 'Office Suite', 'Identity Provider', 'PRE'];
-  const seen = new Set(d.data.map((r) => r.platform));
-  d.data.forEach((r) => { if (!plats.includes(r.platform)) plats.push(r.platform); });
-  const cols = plats.filter((p) => seen.has(p));
-  const m = new Map(d.data.map((r) => [r.tactic + '|' + r.platform, r]));
-  let tip = null;
-  const table = document.createElement('table');
-  table.setAttribute('aria-label', 'Coverage per tactic and platform');
-  const thead = table.createTHead().insertRow();
-  thead.appendChild(document.createElement('th'));
-  cols.forEach((p) => { const th = document.createElement('th'); th.textContent = p; th.scope = 'col'; thead.appendChild(th); });
-  const tb = table.createTBody();
-  order.forEach((tac) => {
-    const tr = tb.insertRow();
-    const th = document.createElement('th'); th.scope = 'row'; th.textContent = tac; tr.appendChild(th);
-    cols.forEach((p) => {
-      const r = m.get(tac + '|' + p);
-      const td = tr.insertCell();
-      if (!r) { td.className = 'na'; td.textContent = '·'; return; }
-      const a = +r.analytics, c = +r.covered, v = AC.pct(c, a);
-      td.textContent = c + '/' + a;
-      td.style.background = `color-mix(in srgb, ${dash.colors[0]} ${Math.round(8 + v * 82)}%, transparent)`;
-      td.style.color = v > .55 ? 'var(--color-bg)' : 'var(--color-fg)';
-      if (c === 0) td.classList.add('gap0');
-      td.addEventListener('mousemove', (ev) => tip.show(ev, tac + ' · ' + p, [c + ' of ' + a + ' analytics have a rule (' + AC.fmtPct(v) + ')', (a - c) + ' gaps']));
-      td.addEventListener('mouseleave', () => tip.hide());
-    });
-  });
-  el.replaceChildren(table);
-  tip = AC.tip(el);
-});
-</script>
-
-<script>
-// Rules per tactic by source (stacked) + unique per source
-(function(){
-  const AC = window.AC;
-  const SRC = ['Sigma Rules', 'Elastic Detection Rules', 'Splunk Security Content', 'Anvilogic Forge', 'Panther Rules', 'ThreatDefence Agentic'];
-  const short = { 'Sigma Rules': 'Sigma', 'Elastic Detection Rules': 'Elastic', 'Splunk Security Content': 'Splunk', 'Anvilogic Forge': 'Anvilogic', 'Panther Rules': 'Panther', 'ThreatDefence Agentic': 'ThreatDefence' };
-  const color = (s) => dash.colors[Math.max(0, SRC.indexOf(s)) % dash.colors.length];
-  dash.draw('src-legend', (el) => {
-    el.replaceChildren(...SRC.map((s) => {
-      const sp = document.createElement('span'); const i = document.createElement('i'); i.className = 'ac-sw'; i.style.background = color(s);
-      sp.append(i, document.createTextNode(short[s])); return sp;
-    }));
-  });
-  dash.draw('sources', (el) => {
-    const d = dash.data('sources'), t = dash.data('tactics');
-    if (AC.fail(el, d)) return;
-    const order = t.status === 'ok' ? t.data.slice().sort((a, b) => (+a.order) - (+b.order)).map((r) => r.tactic) : [...new Set(d.data.map((r) => r.tactic))];
-    const by = d3.rollup(d.data, (v) => Object.fromEntries(v.map((r) => [r.source, +r.rules])), (r) => r.tactic);
-    const W = el.clientWidth || 400, labelW = Math.min(150, W * .38), right = 52, rowH = 30, top = 4;
-    const H = top + order.length * rowH;
-    const svg = AC.svg(el, H, 'Number of rules per tactic, split by source');
-    const tot = (tac) => SRC.reduce((a, s) => a + ((by.get(tac) || {})[s] || 0), 0);
-    const x = d3.scaleLinear().domain([0, d3.max(order, tot) || 1]).range([labelW, W - right]);
-    const tip = AC.tip(el);
-    const g = svg.selectAll('g.row').data(order, (o) => o).join((en) => { const gg = en.append('g').attr('class', 'row'); gg.append('text').attr('class', 'name lbl-strong'); gg.append('g').attr('class', 'segs'); gg.append('text').attr('class', 'val'); return gg; });
-    g.attr('transform', (o, i) => `translate(0,${top + i * rowH})`);
-    g.select('.name').attr('x', labelW - 8).attr('y', 15).attr('text-anchor', 'end').text((o) => o);
-    g.select('.val').attr('x', (o) => x(tot(o)) + 6).attr('y', 15).text((o) => AC.fmtInt(tot(o)));
-    g.select('.segs').each(function(o){
-      let acc = 0; const vals = by.get(o) || {};
-      const segs = SRC.map((s) => { const v = vals[s] || 0; const r = { s, v, x0: acc }; acc += v; return r; });
-      d3.select(this).selectAll('rect').data(segs).join('rect')
-        .attr('x', (r) => x(r.x0)).attr('width', (r) => Math.max(0, x(r.x0 + r.v) - x(r.x0))).attr('y', 4).attr('height', 16)
-        .style('fill', (r) => color(r.s))
-        .on('mousemove', (ev, r) => tip.show(ev, o, [short[r.s] + ': ' + AC.fmtInt(r.v) + ' rules', 'Total: ' + AC.fmtInt(acc)]))
-        .on('mouseleave', () => tip.hide());
-    });
-  });
-  dash.draw('unique', (el) => {
-    const d = dash.data('unique_rules');
-    if (AC.fail(el, d)) return;
-    const rows = d.data.slice().sort((a, b) => (+b.rules) - (+a.rules));
-    const W = el.clientWidth || 400, labelW = 80, right = 56, rowH = 36;
-    const H = rows.length * rowH;
-    const svg = AC.svg(el, H, 'Number of unique rules per source');
-    const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => +r.rules) || 1]).range([labelW, W - right]);
-    const tip = AC.tip(el);
-    const g = svg.selectAll('g.row').data(rows, (r) => r.source).join((en) => { const gg = en.append('g').attr('class', 'row'); gg.append('text').attr('class', 'name lbl-strong'); gg.append('rect'); gg.append('text').attr('class', 'val'); return gg; });
-    g.attr('transform', (r, i) => `translate(0,${i * rowH})`);
-    g.select('.name').attr('x', labelW - 8).attr('y', 20).attr('text-anchor', 'end').text((r) => short[r.source] || r.source);
-    g.select('rect').attr('x', x(0)).attr('y', 7).attr('height', 20).attr('rx', 2).attr('width', (r) => x(+r.rules) - x(0)).style('fill', (r) => color(r.source))
-      .on('mousemove', (ev, r) => tip.show(ev, r.source, [AC.fmtInt(+r.rules) + ' unique rules'])).on('mouseleave', () => tip.hide());
-    g.select('.val').attr('x', (r) => x(+r.rules) + 6).attr('y', 21).text((r) => AC.fmtInt(+r.rules));
-  });
-})();
-</script>
-
-<script>
-// Gap table and filters
-(function(){
-  const AC = window.AC;
-  const st = document.querySelectorAll('#f-status');
-  st.forEach((s) => s.addEventListener('change', () => { dash.draw('gaps'); dash.draw('t-count'); }));
-  const filtered = () => {
-    const d = dash.data('view_strategies');
-    if (d.status !== 'ok' || !Array.isArray(d.data)) return null;
-    const sEl = document.getElementById('f-status');
-    const s = sEl ? sEl.value : 'gaps';
-    const rank = { 'No rule': 0, 'Partial': 1, 'Full': 2 };
-    const t = dash.data('tactics');
-    const ord = new Map(t.status === 'ok' ? t.data.map((r) => [r.tactic, +r.order]) : []);
-    return d.data.filter((r) => (!AC.state.tactic || r.tactic === AC.state.tactic) && (s === '' ? true : s === 'gaps' ? r.status !== 'Full' : r.status === s))
-      .sort((a, b) => (ord.get(a.tactic) || 0) - (ord.get(b.tactic) || 0) || rank[a.status] - rank[b.status] || a.technique_id.localeCompare(b.technique_id));
-  };
-  dash.draw('f-tactic', (sel) => {
-    const t = dash.data('tactics');
-    const rows = t.status === 'ok' ? t.data.slice().sort((a, b) => (+a.order) - (+b.order)) : [];
-    sel.replaceChildren(new Option('All tactics', ''), ...rows.map((r) => new Option(r.tactic, r.tactic)));
-    sel.value = AC.state.tactic || '';
-    sel.onchange = () => { AC.state.tactic = sel.value; dash.draw('gaps'); dash.draw('t-count'); dash.draw('tactics'); };
-  });
-  dash.draw('t-count', (el) => {
-    const f = filtered();
-    el.textContent = f ? f.length + (f.length === 1 ? ' row' : ' rows') : '—';
-  });
-  dash.draw('gaps', (tb) => {
-    const d = dash.data('view_strategies');
-    tb.replaceChildren();
-    if (d.status !== 'ok' || !Array.isArray(d.data)) {
-      const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 7;
-      td.textContent = (d.status === 'error' || d.status === 'missing') ? 'The data could not be loaded.' : '—';
-      if (d.status === 'error' || d.status === 'missing') td.className = 'ac-err';
-      return;
-    }
-    const rows = filtered();
-    const cls = { 'No rule': 'none', 'Partial': 'part', 'Full': 'full' };
-    rows.forEach((r) => {
-      const tr = tb.insertRow();
-      tr.dataset.key = encodeURIComponent(r.tactic) + ',' + encodeURIComponent(r.strategy_id);
-      tr.insertCell().textContent = r.tactic;
-      const c1 = tr.insertCell(); const tid = document.createElement('div'); tid.className = 'ac-mono'; tid.textContent = r.technique_id; const tn = document.createElement('div'); tn.textContent = r.technique; c1.append(tid, tn);
-      const c2 = tr.insertCell();
-      const a = document.createElement('a'); a.className = 'ac-mono'; a.textContent = r.strategy_id; a.target = '_blank'; a.rel = 'noopener';
-      if (/^DET\d+$/.test(r.strategy_id)) a.href = 'https://attack.mitre.org/detectionstrategies/' + r.strategy_id;
-      const sn = document.createElement('div'); sn.textContent = r.strategy; c2.append(a, sn);
-      const c3 = tr.insertCell(); const p = document.createElement('span'); p.className = 'ac-pill ' + (cls[r.status] || ''); p.textContent = r.status; c3.appendChild(p);
-      const c4 = tr.insertCell(); c4.className = 'num'; c4.textContent = r.rules;
-      const c5 = tr.insertCell(); c5.className = 'num'; c5.textContent = r.analytics_covered + ' / ' + r.analytics;
-      tr.insertCell().textContent = r.platforms_missing || '–';
-    });
-    if (!rows.length) { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 7; td.textContent = 'No strategies match the filter.'; }
-  });
-})();
-</script>
-<footer class="site-foot">
-  <p>Data: <a href="https://github.com/adamfemsju-alt/mitreattckdetection/tree/main/dashboard">dashboard/*.csv</a> in
-  <a href="https://github.com/adamfemsju-alt/mitreattckdetection">adamfemsju-alt/mitreattckdetection</a>, rebuilt every day at 06:00 Swedish time.
-  Se även <a href="leverantorsenkat/">Leverantörsenkät informationssäkerhet</a> (CIS Controls v8.1).
-  MITRE ATT&amp;CK&reg; is a registered trademark of The MITRE Corporation.</p>
-</footer>
+  <p class="foot">Källkod och data: <a href="https://github.com/adamfemsju-alt/mitreattckdetection">adamfemsju-alt/mitreattckdetection</a>. MITRE ATT&amp;CK&reg; är ett registrerat varumärke som tillhör The MITRE Corporation.</p>
 </main>
-<script>
-// When embedded (for example on the AOF-Tracker site), tell the parent page how tall the dashboard is.
-(function () {
-  if (window.parent === window) return;
-  const send = () => window.parent.postMessage({ type: 'attack-dashboard-height', height: document.querySelector('main').getBoundingClientRect().bottom + window.scrollY }, '*');
-  new ResizeObserver(send).observe(document.querySelector('main'));
-  window.addEventListener('load', send);
-})();
-</script>
 </body>
 </html>

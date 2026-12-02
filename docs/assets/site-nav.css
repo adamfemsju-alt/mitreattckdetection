@@ -1,0 +1,11 @@
+/* Gemensam meny för startsidan, dashboarden och leverantörsenkäten.
+   Använder sidornas egna färgvariabler, med dashboardens ljusa värden som reserv. */
+.site-nav { border-bottom: 1px solid var(--color-border-line, #e4e1da); background: var(--color-bg, #fbfaf7); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 14px; }
+.site-nav-inner { max-width: 1180px; margin: 0 auto; padding: 0 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 22px; min-height: 48px; }
+.site-nav a { color: var(--color-fg-muted, #6b6862); text-decoration: none; padding: 13px 0 11px; border-bottom: 2px solid transparent; }
+.site-nav a:hover { color: var(--color-fg, #1f1e1c); }
+.site-nav a[aria-current="page"] { color: var(--color-fg, #1f1e1c); border-bottom-color: var(--color-fg, #1f1e1c); font-weight: 600; }
+.site-nav a:focus-visible { outline: 2px solid #3b6fb6; outline-offset: 2px; border-radius: 2px; }
+.site-nav .site-nav-home { font-family: Georgia, "Times New Roman", serif; font-size: 16px; color: var(--color-fg, #1f1e1c); margin-right: auto; border-bottom-color: transparent !important; }
+@media (max-width: 600px) { .site-nav-inner { gap: 0 16px; } .site-nav .site-nav-home { flex-basis: 100%; padding-bottom: 0; } }
+@media print { .site-nav { display: none; } }
