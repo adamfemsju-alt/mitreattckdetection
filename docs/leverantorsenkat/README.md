@@ -38,9 +38,9 @@ PDF- och Excel-filerna i `downloads/` innehåller fortfarande platshållaren `[U
 
 ## Publicering
 
-Formuläret ligger i `docs/leverantorsenkat/` i repot mitreattckdetection och publiceras med GitHub Pages tillsammans med dashboarden i `docs/`, på `https://adamfemsju-alt.github.io/mitreattckdetection/leverantorsenkat/`.
+Formuläret är webbplatsens första sida, `https://adamfemsju-alt.github.io/mitreattckdetection/` (`docs/index.html`). Dess filer ligger i `docs/leverantorsenkat/`, och den gamla adressen `/leverantorsenkat/` skickas vidare till första sidan. Dashboarden ligger på `/dashboard/`.
 
-Sidan fungerar också om ni öppnar `index.html` direkt från disken.
+Sidan fungerar också om ni öppnar `docs/index.html` direkt från disken.
 
 ## Utvärdering
 
