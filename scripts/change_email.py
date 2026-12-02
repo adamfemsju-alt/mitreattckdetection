@@ -289,7 +289,7 @@ def build(old, new, attack, args):
     added, changed, removed = diff(old, new)
     tnames = {t["short"]: (t["id"], t["name"]) for t in attack["tactics"]}
     order = [t["short"] for t in attack["tactics"]] + ["_atlas", "_okänd"]
-    tnames["_atlas"] = ("ATLAS", "AI-system (MITRE ATLAS)")
+    tnames["_atlas"] = ("", "AI-system (MITRE ATLAS)")
     tnames["_okänd"] = ("", "Saknar giltig teknik-ID")
     groups = {s: {"new": [], "chg": [], "rem": []} for s in order}
     for r in added:
