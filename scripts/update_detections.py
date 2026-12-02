@@ -486,6 +486,25 @@ def write_csv(path: Path, rows: list[dict]) -> None:
         w.writerows(rows)
 
 
+def write_status(path: Path, tactic: str, now: str, tried: list[str], errors: dict[str, str]) -> None:
+    """Record, per source and tactic, when it was last fetched successfully and when it last failed.
+
+    The e-mail report uses this to say when the data may be incomplete, instead of letting
+    "0 removed" look like a reliable number when a source could not be read.
+    """
+    status = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    sources = status.setdefault("sources", {})
+    for name in tried:
+        st = sources.setdefault(name, {}).setdefault(tactic, {})
+        if name in errors:
+            st["last_failed"], st["error"] = now, errors[name]
+        else:
+            st["last_ok"] = now
+            st.pop("error", None)
+    status["updated"] = now
+    path.write_text(json.dumps(status, indent=2, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--csv", type=Path, default=DEFAULT_CSV, help="CSV file to update")
@@ -500,6 +519,8 @@ def main() -> int:
     ap.add_argument("--map-only", action="store_true",
                     help="only refresh the detection strategy/analytic columns; do not fetch sources")
     ap.add_argument("--summary", type=Path, help="write a Markdown change summary here")
+    ap.add_argument("--status", type=Path, default=REPO_ROOT / "data" / "source_status.json",
+                    help="per source and tactic: last successful and last failed fetch (read by change_email.py)")
     args = ap.parse_args()
 
     if args.map_only:
@@ -520,6 +541,7 @@ def main() -> int:
 
     new_rows: list[dict] = []
     failed: set[str] = set()
+    errors_by_source: dict[str, str] = {}
     skipped = {s.name for s in SOURCES if args.only and s.name not in args.only}
     for src in SOURCES:
         if src.name in skipped:
@@ -531,6 +553,7 @@ def main() -> int:
         except Exception as exc:  # noqa: BLE001
             print(f"ERROR {src.name}: {exc}", file=sys.stderr)
             failed.add(src.name)
+            errors_by_source[src.name] = str(exc)[:300]
             continue
         # A rule id must be unique within a source; keep the first occurrence.
         seen: set[str] = set()
@@ -576,6 +599,8 @@ def main() -> int:
         args.summary.write_text(text, encoding="utf-8")
     if not args.dry_run:
         write_csv(args.csv, rows)
+        if args.status:
+            write_status(args.status, args.tactic, now, [s.name for s in SOURCES if s.name not in skipped], errors_by_source)
     # Fail the run (so the workflow shows red) if any source could not be read.
     return 1 if failed - skipped else 0
 

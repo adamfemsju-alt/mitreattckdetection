@@ -108,7 +108,9 @@ jobs:
         run: cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY" || true
 
       - name: Commit changes
-        if: steps.gate.outputs.run == 'true'
+        # Also after a failed source, so data/source_status.json records the failure and the
+        # e-mail report can say that the data may be incomplete. Rows from a failed source are kept as-is.
+        if: always() && steps.gate.outputs.run == 'true'
         run: |
           if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard -- dashboard coverage deployed)" ]; then
             echo "No changes."
