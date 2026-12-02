@@ -522,7 +522,14 @@ def build(old, new, attack, args):
             L.append("  Ingen förändring.")
     if as_of: L += ["", f"Källorna senast hämtade {as_of}."]
     if args.signature: L += ["", args.signature]
-    return subject, html_out, "\n".join(L) + "\n", n, attach_rows
+    summary_data = dict(
+        date=date.today().isoformat(), period=period, subject=subject, new=n[0], changed=n[1], removed=n[2], as_of=as_of,
+        warnings=[x["text"] for x in probs], top=[t for _, t in top],
+        actions=[dict(action=a, count=count[a], help=ACTION_HELP[a]) for a in ACTIONS if count[a]],
+        tactics=[dict(id=tnames[s][0], name=tnames[s][1], new=len(groups[s]["new"]), changed=len(groups[s]["chg"]),
+                      removed=len(groups[s]["rem"])) for s in active],
+        gained=gained, lost=lost)
+    return subject, html_out, "\n".join(L) + "\n", n, attach_rows, summary_data
 
 
 def main():
@@ -542,6 +549,7 @@ def main():
                    help="fler förändringar än så listas bara i den bifogade CSV:n, inte per taktik i mailet")
     p.add_argument("--source-status", default=str(SOURCE_STATUS),
                    help="statusfil från update_detections.py (tom sträng stänger av varningen)")
+    p.add_argument("--summary-json", help="skriv även sammanfattningen (viktigast först, åtgärder, antal per taktik) som JSON hit")
     p.add_argument("--stale-hours", type=int, default=36, help="varna om en källa inte hämtats på så här många timmar")
     p.add_argument("--template", default=str(ROOT / "templates" / "change_email.html"))
     p.add_argument("--attack", default=str(ROOT / "data" / "attack_enterprise.json"))
@@ -569,7 +577,11 @@ def main():
         args.coverage_tactic = args.coverage_tactic or ["command-and-control"]
     skip = {x.strip() for x in args.exclude_source}
     keep = lambda rows: {k: r for k, r in rows.items() if k[0] not in skip}
-    subject, h, t, n, attach_rows = build(keep(load(*args.old)), keep(load(*args.new)), attack, args)
+    subject, h, t, n, attach_rows, summary_data = build(keep(load(*args.old)), keep(load(*args.new)), attack, args)
+    if args.summary_json:
+        # Bara sammanfattningen (ingen fullständig regellista), för publicering på AOF-Trackers webbplats.
+        sj = pathlib.Path(args.summary_json); sj.parent.mkdir(parents=True, exist_ok=True)
+        sj.write_text(json.dumps(summary_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     out = pathlib.Path(args.out); out.parent.mkdir(parents=True, exist_ok=True)
     out.with_suffix(".html").write_text(h, encoding="utf-8")
     out.with_suffix(".txt").write_text(t, encoding="utf-8")
