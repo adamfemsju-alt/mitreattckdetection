@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Persistence.csv` and MITRE ATT&CK Ent
 
 - Detection strategies with at least one rule: **103 of 113**
 - Analytics (strategy x platform) with at least one rule: **192 of 253**
-- Rules that map to a Persistence strategy: 2479 of 2709
+- Rules that map to a Persistence strategy: 2479 of 2710
 
 ## Per platform
 
@@ -72,10 +72,10 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1205 Traffic Signaling | [DET0524](https://attack.mitre.org/detectionstrategies/DET0524) Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205 | **0** | 2 | **0** |  | **0** |  |  |  |  |  | 2 |
 | T1205.001 Port Knocking | [DET0302](https://attack.mitre.org/detectionstrategies/DET0302) Port-knock → rule/daemon change → first successful connect (T1205.001) | **0** | 2 | **0** |  | **0** |  |  |  |  |  | 2 |
 | T1205.002 Socket Filters | [DET0162](https://attack.mitre.org/detectionstrategies/DET0162) Socket-filter trigger → on-host raw-socket activity → reverse connection (T1205.002) | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
-| T1505 Server Software Component | [DET0547](https://attack.mitre.org/detectionstrategies/DET0547) Detection Strategy for T1505 - Server Software Component | 14 | 27 | 8 | 1 |  |  |  |  |  |  | 41 |
+| T1505 Server Software Component | [DET0547](https://attack.mitre.org/detectionstrategies/DET0547) Detection Strategy for T1505 - Server Software Component | 14 | 26 | 8 | 1 |  |  |  |  |  |  | 40 |
 | T1505.001 SQL Stored Procedures | [DET0181](https://attack.mitre.org/detectionstrategies/DET0181) Detection Strategy for SQL Stored Procedures Abuse via T1505.001 | 11 | 6 |  |  |  |  |  |  |  |  | 17 |
 | T1505.002 Transport Agent | [DET0166](https://attack.mitre.org/detectionstrategies/DET0166) Detection Strategy for T1505.002 - Transport Agent Abuse (Windows/Linux) | 3 | **0** |  |  |  |  |  |  |  |  | 3 |
-| T1505.003 Web Shell | [DET0394](https://attack.mitre.org/detectionstrategies/DET0394) Web Shell Detection via Server Behavior and File Execution Chains | 63 | 60 | 11 |  |  |  |  |  |  |  | 90 |
+| T1505.003 Web Shell | [DET0394](https://attack.mitre.org/detectionstrategies/DET0394) Web Shell Detection via Server Behavior and File Execution Chains | 63 | 59 | 11 |  |  |  |  |  |  |  | 89 |
 | T1505.004 IIS Components | [DET0068](https://attack.mitre.org/detectionstrategies/DET0068) Detection Strategy for T1505.004 - Malicious IIS Components | 17 |  |  |  |  |  |  |  |  |  | 21 |
 | T1505.005 Terminal Services DLL | [DET0212](https://attack.mitre.org/detectionstrategies/DET0212) Detection Strategy for T1505.005 – Terminal Services DLL Modification (Windows) | 1 |  |  |  |  |  |  |  |  |  | 1 |
 | T1505.006 vSphere Installation Bundles | [DET0535](https://attack.mitre.org/detectionstrategies/DET0535) Detect Abuse of vSphere Installation Bundles (VIBs) for Persistent Access |  |  |  | **0** |  |  |  |  |  |  | 1 |
@@ -112,7 +112,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1546.017 Udev Rules | [DET0375](https://attack.mitre.org/detectionstrategies/DET0375) Detection Strategy for T1546.017 - Udev Rules (Linux) |  | 3 |  |  |  |  |  |  |  |  | 3 |
 | T1546.018 Python Startup Hooks | [DET0258](https://attack.mitre.org/detectionstrategies/DET0258) Linux Python Startup Hook Persistence via .pth and Customize Files (T1546.018) |  | 2 |  |  |  |  |  |  |  |  | 2 |
 | T1547 Boot or Logon Autostart Execution | [DET0274](https://attack.mitre.org/detectionstrategies/DET0274) Boot or Logon Autostart Execution Detection Strategy | 37 | 25 | 14 |  |  |  |  |  |  |  | 67 |
-| T1547.001 Registry Run Keys / Startup Folder | [DET0365](https://attack.mitre.org/detectionstrategies/DET0365) Detect Registry and Startup Folder Persistence (Windows) | 79 |  |  |  |  |  |  |  |  |  | 88 |
+| T1547.001 Registry Run Keys / Startup Folder | [DET0365](https://attack.mitre.org/detectionstrategies/DET0365) Detect Registry and Startup Folder Persistence (Windows) | 80 |  |  |  |  |  |  |  |  |  | 89 |
 | T1547.002 Authentication Package | [DET0207](https://attack.mitre.org/detectionstrategies/DET0207) Detect LSA Authentication Package Persistence via Registry and LSASS DLL Load | 7 |  |  |  |  |  |  |  |  |  | 12 |
 | T1547.003 Time Providers | [DET0122](https://attack.mitre.org/detectionstrategies/DET0122) Detect Abuse of Windows Time Providers for Persistence | 3 |  |  |  |  |  |  |  |  |  | 3 |
 | T1547.004 Winlogon Helper DLL | [DET0404](https://attack.mitre.org/detectionstrategies/DET0404) Detect Winlogon Helper DLL Abuse via Registry and Process Artifacts on Windows | 7 |  |  |  |  |  |  |  |  |  | 10 |
@@ -194,7 +194,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1699 |
+| platform+data component | 1700 |
 | platform | 409 |
 | data component | 81 |
 | technique only | 459 |
