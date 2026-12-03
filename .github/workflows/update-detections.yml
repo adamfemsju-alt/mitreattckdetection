@@ -103,6 +103,20 @@ jobs:
         if: always() && steps.gate.outputs.run == 'true'
         run: python scripts/deployed_coverage.py
 
+      - name: Build the daily summary for the website (dashboard/sammanfattning.json)
+        # Only the summary (most important first, actions, counts per tactic) is published;
+        # AOF-Tracker shows it on its rule-changes page. Compares with the last commit.
+        if: always() && steps.gate.outputs.run == 'true'
+        run: |
+          args=()
+          while IFS='|' read -r tactic csv; do
+            [ -z "$tactic" ] && continue
+            git show "HEAD:$csv" > "$RUNNER_TEMP/old - $csv" 2>/dev/null || : > "$RUNNER_TEMP/old - $csv"
+            args+=("$RUNNER_TEMP/old - $csv" "$csv")
+          done <<< "$TACTICS"
+          python scripts/change_email.py "${args[@]}" --out "$RUNNER_TEMP/utskick/sammanfattning" \
+            --period "$(TZ=Europe/Stockholm date +%Y-%m-%d)" --summary-json dashboard/sammanfattning.json
+
       - name: Job summary
         if: always() && steps.gate.outputs.run == 'true'
         run: cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY" || true

@@ -57,6 +57,12 @@ med både HTML- och textdel, redo att skickas.
 6. **Bilaga** `<namn>-alla.csv`: alla förändringar med åtgärd, allvar, taktik, tekniker, ATLAS/IoPC, ändrade fält och länk.
    Skrivs bredvid mailet och bifogas i `.eml`.
 
+## Sammanfattning på webbplatsen
+
+`--summary-json <fil>` skriver bara sammanfattningen (viktigast först, åtgärder, varningar och antal per taktik,
+ingen regellista) som JSON. Workflowen gör det varje dag till `dashboard/sammanfattning.json`, jämfört med förra
+commiten, och AOF-Tracker visar den på sidan med regeländringar.
+
 ## AI-relaterade regler (MITRE ATLAS)
 
 Regler för AI-tjänster och agenter (loggkälla GenAI eller titel med t.ex. prompt injection, LLM, MCP, Bedrock) får
