@@ -28,7 +28,7 @@ T1594,Search Victim-Owned Websites,DET0810,Detection of Search Victim-Owned Webs
 T1595,Active Scanning,DET0830,Detection of Active Scanning,AN1962,PRE,"Network Traffic Flow, Network Traffic Content",25,38,Elastic Detection Rules: 17; Panther Rules: 2; Sigma Rules: 1; Splunk Security Content: 4; ThreatDefence Agentic: 1,Covered
 T1595.001,Scanning IP Blocks,DET0817,Detection of Scanning IP Blocks,AN1949,PRE,"Network Traffic Content, Network Traffic Flow",10,10,Elastic Detection Rules: 6; Panther Rules: 3; Splunk Security Content: 1,Covered
 T1595.002,Vulnerability Scanning,DET0867,Detection of Vulnerability Scanning,AN1999,PRE,"Network Traffic Content, Network Traffic Flow",67,98,Elastic Detection Rules: 7; Sigma Rules: 1; Splunk Security Content: 5; ThreatDefence Agentic: 54,Covered
-T1595.003,Wordlist Scanning,DET0868,Detection of Wordlist Scanning,AN2000,PRE,Network Traffic Content,11,20,Elastic Detection Rules: 6; ThreatDefence Agentic: 5,Covered
+T1595.003,Wordlist Scanning,DET0868,Detection of Wordlist Scanning,AN2000,PRE,Network Traffic Content,12,21,Elastic Detection Rules: 6; ThreatDefence Agentic: 6,Covered
 T1596,Search Open Technical Databases,DET0860,Detection of Search Open Technical Databases,AN1992,PRE,,0,0,,Gap
 T1596.001,DNS/Passive DNS,DET0877,Detection of DNS/Passive DNS,AN2009,PRE,,0,0,,Gap
 T1596.002,WHOIS,DET0832,Detection of WHOIS,AN1964,PRE,,0,0,,Gap

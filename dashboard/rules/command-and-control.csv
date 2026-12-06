@@ -1209,6 +1209,7 @@ T1573,Encrypted Channel,T1573.002,Asymmetric Cryptography,DET0543 Detection Stra
 ,,,,,,DNS Query To Put.io - DNS Client,Sigma Rules,Medium,windows / dns-client,https://github.com/SigmaHQ/sigma/blob/master/rules/windows/builtin/dns_client/win_dns_client_put_io.yml
 ,,,,,,HTTP Request to Low Reputation TLD or Suspicious File Extension,Sigma Rules,Medium,zeek / http,https://github.com/SigmaHQ/sigma/blob/master/rules/network/zeek/zeek_http_susp_file_ext_from_susp_tld.yml
 ,,,,,Windows,Network Connection Initiated Via Notepad.EXE,Sigma Rules,High,windows / network_connection,https://github.com/SigmaHQ/sigma/blob/master/rules/windows/network_connection/net_connection_win_notepad.yml
+,,,,,,Network Or Data Transfer Tool Execution Via Auditd Watch,Sigma Rules,Info,linux / auditd,https://github.com/SigmaHQ/sigma/blob/master/rules/linux/auditd/lnx_auditd_susp_c2_commands.yml
 ,,,,,,New Kind of Network (NKN) Detection,Sigma Rules,Low,zeek / dns,https://github.com/SigmaHQ/sigma/blob/master/rules/network/zeek/zeek_dns_nkn.yml
 ,,,,,,Office Application Initiated Network Connection Over Uncommon Ports,Sigma Rules,Medium,windows / network_connection,https://github.com/SigmaHQ/sigma/blob/master/rules/windows/network_connection/net_connection_win_office_uncommon_ports.yml
 ,,,,,,Okta Security Threat Detected,Sigma Rules,Medium,okta / okta,https://github.com/SigmaHQ/sigma/blob/master/rules/identity/okta/okta_security_threat_detected.yml
@@ -1219,6 +1220,5 @@ T1573,Encrypted Channel,T1573.002,Asymmetric Cryptography,DET0543 Detection Stra
 ,,,,,,Potential XCSSET Malware Infection,Sigma Rules,Medium,macos / process_creation,https://github.com/SigmaHQ/sigma/blob/master/rules/macos/process_creation/proc_creation_macos_xcsset_malware_infection.yml
 ,,,,,,Renamed Remote Utilities RAT (RURAT) Execution,Sigma Rules,Medium,windows / process_creation,https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/proc_creation_win_renamed_rurat.yml
 ,,,,,,Renamed VsCode Code Tunnel Execution - File Indicator,Sigma Rules,High,windows / file_event,https://github.com/SigmaHQ/sigma/blob/master/rules/windows/file/file_event/file_event_win_vscode_tunnel_renamed_execution.yml
-,,,,,,Suspicious C2 Activities,Sigma Rules,Medium,linux / auditd,https://github.com/SigmaHQ/sigma/blob/master/rules/linux/auditd/lnx_auditd_susp_c2_commands.yml
 ,,,,,,Suspicious Wordpad Outbound Connections,Sigma Rules,Medium,windows / network_connection,https://github.com/SigmaHQ/sigma/blob/master/rules/windows/network_connection/net_connection_win_wordpad_uncommon_ports.yml
 ,,,,,,Visual Studio Code Tunnel Remote File Creation,Sigma Rules,Medium,windows / file_event,https://github.com/SigmaHQ/sigma/blob/master/rules/windows/file/file_event/file_event_win_vscode_tunnel_remote_creation_artefacts.yml

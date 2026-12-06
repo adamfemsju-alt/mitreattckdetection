@@ -1,17 +1,45 @@
 {
-  "date": "2026-12-05",
-  "period": "2026-12-05",
-  "subject": "Detektionsregler: 0 nya, 0 ändrade, 0 borttagna (2026-12-05)",
-  "new": 0,
-  "changed": 0,
+  "date": "2026-12-06",
+  "period": "2026-12-06",
+  "subject": "Detektionsregler: 1 nya, 1 ändrade, 0 borttagna (2026-12-06)",
+  "new": 1,
+  "changed": 1,
   "removed": 0,
-  "as_of": "2026-12-05 06:26 UTC",
+  "as_of": "2026-12-06 06:27 UTC",
   "warnings": [],
   "top": [
-    "Inga förändringar som kräver åtgärd."
+    "AI-system: 1 ny eller ändrad regel för AI-tjänster och agenter (MITRE ATLAS AML.T0053)."
   ],
-  "actions": [],
-  "tactics": [],
+  "actions": [
+    {
+      "action": "Granska i veckan",
+      "count": 2,
+      "help": "Nya Medium-regler och regler utan allvarlighetsgrad, ändrad titel, teknik eller allvar, samt borttagna regler. Kontrollera om ni använder dem."
+    }
+  ],
+  "tactics": [
+    {
+      "id": "TA0043",
+      "name": "Reconnaissance",
+      "new": 1,
+      "changed": 0,
+      "removed": 0
+    },
+    {
+      "id": "TA0006",
+      "name": "Credential Access",
+      "new": 1,
+      "changed": 0,
+      "removed": 0
+    },
+    {
+      "id": "",
+      "name": "Saknar giltig teknik-ID",
+      "new": 0,
+      "changed": 1,
+      "removed": 0
+    }
+  ],
   "gained": [],
   "lost": []
 }

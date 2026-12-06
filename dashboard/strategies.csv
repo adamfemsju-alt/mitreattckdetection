@@ -28,7 +28,7 @@ Reconnaissance,T1594,Search Victim-Owned Websites,DET0810,Detection of Search Vi
 Reconnaissance,T1595,Active Scanning,DET0830,Detection of Active Scanning,38,1,1,,Full
 Reconnaissance,T1595.001,Scanning IP Blocks,DET0817,Detection of Scanning IP Blocks,10,1,1,,Full
 Reconnaissance,T1595.002,Vulnerability Scanning,DET0867,Detection of Vulnerability Scanning,98,1,1,,Full
-Reconnaissance,T1595.003,Wordlist Scanning,DET0868,Detection of Wordlist Scanning,20,1,1,,Full
+Reconnaissance,T1595.003,Wordlist Scanning,DET0868,Detection of Wordlist Scanning,21,1,1,,Full
 Reconnaissance,T1596,Search Open Technical Databases,DET0860,Detection of Search Open Technical Databases,0,1,0,PRE,No rule
 Reconnaissance,T1596.001,DNS/Passive DNS,DET0877,Detection of DNS/Passive DNS,0,1,0,PRE,No rule
 Reconnaissance,T1596.002,WHOIS,DET0832,Detection of WHOIS,0,1,0,PRE,No rule
@@ -627,7 +627,7 @@ Credential Access,T1212,Exploitation for Credential Access,DET0174,Detection Str
 Credential Access,T1528,Steal Application Access Token,DET0515,Detection Strategy for T1528 - Steal Application Access Token,80,5,4,Office Suite,Partial
 Credential Access,T1539,Steal Web Session Cookie,DET0509,"Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts",27,5,4,Linux,Partial
 Credential Access,T1552,Unsecured Credentials,DET0412,Detect Access or Search for Unsecured Credentials Across Platforms,159,7,7,,Full
-Credential Access,T1552.001,Credentials In Files,DET0307,Detect Access to Unsecured Credential Files Across Platforms,92,5,5,,Full
+Credential Access,T1552.001,Credentials In Files,DET0307,Detect Access to Unsecured Credential Files Across Platforms,93,5,5,,Full
 Credential Access,T1552.002,Credentials in Registry,DET0250,Detect Credential Discovery via Windows Registry Enumeration,13,1,1,,Full
 Credential Access,T1552.003,Shell History,DET0385,Detect Access and Parsing of .bash_history Files for Credential Harvesting,4,2,2,,Full
 Credential Access,T1552.004,Private Keys,DET0549,Detect Suspicious Access to Private Key Files and Export Attempts Across Platforms,26,4,4,,Full

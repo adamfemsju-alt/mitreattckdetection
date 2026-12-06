@@ -3,7 +3,7 @@ Reconnaissance,Elastic Detection Rules,23
 Reconnaissance,Panther Rules,10
 Reconnaissance,Sigma Rules,23
 Reconnaissance,Splunk Security Content,31
-Reconnaissance,ThreatDefence Agentic,98
+Reconnaissance,ThreatDefence Agentic,99
 Resource Development,Elastic Detection Rules,15
 Resource Development,Panther Rules,8
 Resource Development,Sigma Rules,31
@@ -50,7 +50,7 @@ Credential Access,Elastic Detection Rules,395
 Credential Access,Panther Rules,113
 Credential Access,Sigma Rules,353
 Credential Access,Splunk Security Content,269
-Credential Access,ThreatDefence Agentic,23
+Credential Access,ThreatDefence Agentic,24
 Discovery,Anvilogic Forge,260
 Discovery,Elastic Detection Rules,226
 Discovery,Panther Rules,44
