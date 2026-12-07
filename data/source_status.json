@@ -2,286 +2,286 @@
   "sources": {
     "Anvilogic Forge": {
       "collection": {
-        "last_ok": "2026-12-06 06:33:38 UTC"
+        "last_ok": "2026-12-07 05:50:59 UTC"
       },
       "command-and-control": {
-        "last_ok": "2026-12-06 06:27:51 UTC"
+        "last_ok": "2026-12-07 05:45:14 UTC"
       },
       "credential-access": {
-        "last_ok": "2026-12-06 06:31:58 UTC"
+        "last_ok": "2026-12-07 05:49:20 UTC"
       },
       "defense-impairment": {
-        "last_ok": "2026-12-06 06:31:24 UTC"
+        "last_ok": "2026-12-07 05:48:47 UTC"
       },
       "discovery": {
-        "last_ok": "2026-12-06 06:32:32 UTC"
+        "last_ok": "2026-12-07 05:49:53 UTC"
       },
       "execution": {
-        "last_ok": "2026-12-06 06:29:09 UTC"
+        "last_ok": "2026-12-07 05:46:34 UTC"
       },
       "exfiltration": {
-        "last_ok": "2026-12-06 06:34:11 UTC"
+        "last_ok": "2026-12-07 05:51:32 UTC"
       },
       "impact": {
-        "last_ok": "2026-12-06 06:34:44 UTC"
+        "last_ok": "2026-12-07 05:52:05 UTC"
       },
       "initial-access": {
-        "last_ok": "2026-12-06 06:28:36 UTC"
+        "last_ok": "2026-12-07 05:46:01 UTC"
       },
       "lateral-movement": {
-        "last_ok": "2026-12-06 06:33:05 UTC"
+        "last_ok": "2026-12-07 05:50:26 UTC"
       },
       "persistence": {
-        "last_ok": "2026-12-06 06:29:43 UTC"
+        "last_ok": "2026-12-07 05:47:08 UTC"
       },
       "privilege-escalation": {
-        "last_ok": "2026-12-06 06:30:17 UTC"
+        "last_ok": "2026-12-07 05:47:41 UTC"
       },
       "reconnaissance": {
-        "last_ok": "2026-12-06 06:35:18 UTC"
+        "last_ok": "2026-12-07 05:52:38 UTC"
       },
       "resource-development": {
-        "last_ok": "2026-12-06 06:35:51 UTC"
+        "last_ok": "2026-12-07 05:53:10 UTC"
       },
       "stealth": {
-        "last_ok": "2026-12-06 06:30:51 UTC"
+        "last_ok": "2026-12-07 05:48:14 UTC"
       }
     },
     "Elastic Detection Rules": {
       "collection": {
-        "last_ok": "2026-12-06 06:33:38 UTC"
+        "last_ok": "2026-12-07 05:50:59 UTC"
       },
       "command-and-control": {
-        "last_ok": "2026-12-06 06:27:51 UTC"
+        "last_ok": "2026-12-07 05:45:14 UTC"
       },
       "credential-access": {
-        "last_ok": "2026-12-06 06:31:58 UTC"
+        "last_ok": "2026-12-07 05:49:20 UTC"
       },
       "defense-impairment": {
-        "last_ok": "2026-12-06 06:31:24 UTC"
+        "last_ok": "2026-12-07 05:48:47 UTC"
       },
       "discovery": {
-        "last_ok": "2026-12-06 06:32:32 UTC"
+        "last_ok": "2026-12-07 05:49:53 UTC"
       },
       "execution": {
-        "last_ok": "2026-12-06 06:29:09 UTC"
+        "last_ok": "2026-12-07 05:46:34 UTC"
       },
       "exfiltration": {
-        "last_ok": "2026-12-06 06:34:11 UTC"
+        "last_ok": "2026-12-07 05:51:32 UTC"
       },
       "impact": {
-        "last_ok": "2026-12-06 06:34:44 UTC"
+        "last_ok": "2026-12-07 05:52:05 UTC"
       },
       "initial-access": {
-        "last_ok": "2026-12-06 06:28:36 UTC"
+        "last_ok": "2026-12-07 05:46:01 UTC"
       },
       "lateral-movement": {
-        "last_ok": "2026-12-06 06:33:05 UTC"
+        "last_ok": "2026-12-07 05:50:26 UTC"
       },
       "persistence": {
-        "last_ok": "2026-12-06 06:29:43 UTC"
+        "last_ok": "2026-12-07 05:47:08 UTC"
       },
       "privilege-escalation": {
-        "last_ok": "2026-12-06 06:30:17 UTC"
+        "last_ok": "2026-12-07 05:47:41 UTC"
       },
       "reconnaissance": {
-        "last_ok": "2026-12-06 06:35:18 UTC"
+        "last_ok": "2026-12-07 05:52:38 UTC"
       },
       "resource-development": {
-        "last_ok": "2026-12-06 06:35:51 UTC"
+        "last_ok": "2026-12-07 05:53:10 UTC"
       },
       "stealth": {
-        "last_ok": "2026-12-06 06:30:51 UTC"
+        "last_ok": "2026-12-07 05:48:14 UTC"
       }
     },
     "Panther Rules": {
       "collection": {
-        "last_ok": "2026-12-06 06:33:38 UTC"
+        "last_ok": "2026-12-07 05:50:59 UTC"
       },
       "command-and-control": {
-        "last_ok": "2026-12-06 06:27:51 UTC"
+        "last_ok": "2026-12-07 05:45:14 UTC"
       },
       "credential-access": {
-        "last_ok": "2026-12-06 06:31:58 UTC"
+        "last_ok": "2026-12-07 05:49:20 UTC"
       },
       "defense-impairment": {
-        "last_ok": "2026-12-06 06:31:24 UTC"
+        "last_ok": "2026-12-07 05:48:47 UTC"
       },
       "discovery": {
-        "last_ok": "2026-12-06 06:32:32 UTC"
+        "last_ok": "2026-12-07 05:49:53 UTC"
       },
       "execution": {
-        "last_ok": "2026-12-06 06:29:09 UTC"
+        "last_ok": "2026-12-07 05:46:34 UTC"
       },
       "exfiltration": {
-        "last_ok": "2026-12-06 06:34:11 UTC"
+        "last_ok": "2026-12-07 05:51:32 UTC"
       },
       "impact": {
-        "last_ok": "2026-12-06 06:34:44 UTC"
+        "last_ok": "2026-12-07 05:52:05 UTC"
       },
       "initial-access": {
-        "last_ok": "2026-12-06 06:28:36 UTC"
+        "last_ok": "2026-12-07 05:46:01 UTC"
       },
       "lateral-movement": {
-        "last_ok": "2026-12-06 06:33:05 UTC"
+        "last_ok": "2026-12-07 05:50:26 UTC"
       },
       "persistence": {
-        "last_ok": "2026-12-06 06:29:43 UTC"
+        "last_ok": "2026-12-07 05:47:08 UTC"
       },
       "privilege-escalation": {
-        "last_ok": "2026-12-06 06:30:17 UTC"
+        "last_ok": "2026-12-07 05:47:41 UTC"
       },
       "reconnaissance": {
-        "last_ok": "2026-12-06 06:35:18 UTC"
+        "last_ok": "2026-12-07 05:52:38 UTC"
       },
       "resource-development": {
-        "last_ok": "2026-12-06 06:35:51 UTC"
+        "last_ok": "2026-12-07 05:53:10 UTC"
       },
       "stealth": {
-        "last_ok": "2026-12-06 06:30:51 UTC"
+        "last_ok": "2026-12-07 05:48:14 UTC"
       }
     },
     "Sigma Rules": {
       "collection": {
-        "last_ok": "2026-12-06 06:33:38 UTC"
+        "last_ok": "2026-12-07 05:50:59 UTC"
       },
       "command-and-control": {
-        "last_ok": "2026-12-06 06:27:51 UTC"
+        "last_ok": "2026-12-07 05:45:14 UTC"
       },
       "credential-access": {
-        "last_ok": "2026-12-06 06:31:58 UTC"
+        "last_ok": "2026-12-07 05:49:20 UTC"
       },
       "defense-impairment": {
-        "last_ok": "2026-12-06 06:31:24 UTC"
+        "last_ok": "2026-12-07 05:48:47 UTC"
       },
       "discovery": {
-        "last_ok": "2026-12-06 06:32:32 UTC"
+        "last_ok": "2026-12-07 05:49:53 UTC"
       },
       "execution": {
-        "last_ok": "2026-12-06 06:29:09 UTC"
+        "last_ok": "2026-12-07 05:46:34 UTC"
       },
       "exfiltration": {
-        "last_ok": "2026-12-06 06:34:11 UTC"
+        "last_ok": "2026-12-07 05:51:32 UTC"
       },
       "impact": {
-        "last_ok": "2026-12-06 06:34:44 UTC"
+        "last_ok": "2026-12-07 05:52:05 UTC"
       },
       "initial-access": {
-        "last_ok": "2026-12-06 06:28:36 UTC"
+        "last_ok": "2026-12-07 05:46:01 UTC"
       },
       "lateral-movement": {
-        "last_ok": "2026-12-06 06:33:05 UTC"
+        "last_ok": "2026-12-07 05:50:26 UTC"
       },
       "persistence": {
-        "last_ok": "2026-12-06 06:29:43 UTC"
+        "last_ok": "2026-12-07 05:47:08 UTC"
       },
       "privilege-escalation": {
-        "last_ok": "2026-12-06 06:30:17 UTC"
+        "last_ok": "2026-12-07 05:47:41 UTC"
       },
       "reconnaissance": {
-        "last_ok": "2026-12-06 06:35:18 UTC"
+        "last_ok": "2026-12-07 05:52:38 UTC"
       },
       "resource-development": {
-        "last_ok": "2026-12-06 06:35:51 UTC"
+        "last_ok": "2026-12-07 05:53:10 UTC"
       },
       "stealth": {
-        "last_ok": "2026-12-06 06:30:51 UTC"
+        "last_ok": "2026-12-07 05:48:14 UTC"
       }
     },
     "Splunk Security Content": {
       "collection": {
-        "last_ok": "2026-12-06 06:33:38 UTC"
+        "last_ok": "2026-12-07 05:50:59 UTC"
       },
       "command-and-control": {
-        "last_ok": "2026-12-06 06:27:51 UTC"
+        "last_ok": "2026-12-07 05:45:14 UTC"
       },
       "credential-access": {
-        "last_ok": "2026-12-06 06:31:58 UTC"
+        "last_ok": "2026-12-07 05:49:20 UTC"
       },
       "defense-impairment": {
-        "last_ok": "2026-12-06 06:31:24 UTC"
+        "last_ok": "2026-12-07 05:48:47 UTC"
       },
       "discovery": {
-        "last_ok": "2026-12-06 06:32:32 UTC"
+        "last_ok": "2026-12-07 05:49:53 UTC"
       },
       "execution": {
-        "last_ok": "2026-12-06 06:29:09 UTC"
+        "last_ok": "2026-12-07 05:46:34 UTC"
       },
       "exfiltration": {
-        "last_ok": "2026-12-06 06:34:11 UTC"
+        "last_ok": "2026-12-07 05:51:32 UTC"
       },
       "impact": {
-        "last_ok": "2026-12-06 06:34:44 UTC"
+        "last_ok": "2026-12-07 05:52:05 UTC"
       },
       "initial-access": {
-        "last_ok": "2026-12-06 06:28:36 UTC"
+        "last_ok": "2026-12-07 05:46:01 UTC"
       },
       "lateral-movement": {
-        "last_ok": "2026-12-06 06:33:05 UTC"
+        "last_ok": "2026-12-07 05:50:26 UTC"
       },
       "persistence": {
-        "last_ok": "2026-12-06 06:29:43 UTC"
+        "last_ok": "2026-12-07 05:47:08 UTC"
       },
       "privilege-escalation": {
-        "last_ok": "2026-12-06 06:30:17 UTC"
+        "last_ok": "2026-12-07 05:47:41 UTC"
       },
       "reconnaissance": {
-        "last_ok": "2026-12-06 06:35:18 UTC"
+        "last_ok": "2026-12-07 05:52:38 UTC"
       },
       "resource-development": {
-        "last_ok": "2026-12-06 06:35:51 UTC"
+        "last_ok": "2026-12-07 05:53:10 UTC"
       },
       "stealth": {
-        "last_ok": "2026-12-06 06:30:51 UTC"
+        "last_ok": "2026-12-07 05:48:14 UTC"
       }
     },
     "ThreatDefence Agentic": {
       "collection": {
-        "last_ok": "2026-12-06 06:33:38 UTC"
+        "last_ok": "2026-12-07 05:50:59 UTC"
       },
       "command-and-control": {
-        "last_ok": "2026-12-06 06:27:51 UTC"
+        "last_ok": "2026-12-07 05:45:14 UTC"
       },
       "credential-access": {
-        "last_ok": "2026-12-06 06:31:58 UTC"
+        "last_ok": "2026-12-07 05:49:20 UTC"
       },
       "defense-impairment": {
-        "last_ok": "2026-12-06 06:31:24 UTC"
+        "last_ok": "2026-12-07 05:48:47 UTC"
       },
       "discovery": {
-        "last_ok": "2026-12-06 06:32:32 UTC"
+        "last_ok": "2026-12-07 05:49:53 UTC"
       },
       "execution": {
-        "last_ok": "2026-12-06 06:29:09 UTC"
+        "last_ok": "2026-12-07 05:46:34 UTC"
       },
       "exfiltration": {
-        "last_ok": "2026-12-06 06:34:11 UTC"
+        "last_ok": "2026-12-07 05:51:32 UTC"
       },
       "impact": {
-        "last_ok": "2026-12-06 06:34:44 UTC"
+        "last_ok": "2026-12-07 05:52:05 UTC"
       },
       "initial-access": {
-        "last_ok": "2026-12-06 06:28:36 UTC"
+        "last_ok": "2026-12-07 05:46:01 UTC"
       },
       "lateral-movement": {
-        "last_ok": "2026-12-06 06:33:05 UTC"
+        "last_ok": "2026-12-07 05:50:26 UTC"
       },
       "persistence": {
-        "last_ok": "2026-12-06 06:29:43 UTC"
+        "last_ok": "2026-12-07 05:47:08 UTC"
       },
       "privilege-escalation": {
-        "last_ok": "2026-12-06 06:30:17 UTC"
+        "last_ok": "2026-12-07 05:47:41 UTC"
       },
       "reconnaissance": {
-        "last_ok": "2026-12-06 06:35:18 UTC"
+        "last_ok": "2026-12-07 05:52:38 UTC"
       },
       "resource-development": {
-        "last_ok": "2026-12-06 06:35:51 UTC"
+        "last_ok": "2026-12-07 05:53:10 UTC"
       },
       "stealth": {
-        "last_ok": "2026-12-06 06:30:51 UTC"
+        "last_ok": "2026-12-07 05:48:14 UTC"
       }
     }
   },
-  "updated": "2026-12-06 06:35:51 UTC"
+  "updated": "2026-12-07 05:53:10 UTC"
 }

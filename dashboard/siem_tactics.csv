@@ -49,14 +49,14 @@ Palo Alto Cortex XSIAM,5,Persistence,113,73,253,102,730
 Sumo Logic Cloud SIEM,5,Persistence,113,73,253,102,730
 Exabeam (incl. LogRhythm),5,Persistence,113,0,253,0,0
 Securonix,5,Persistence,113,0,253,0,0
-Splunk Enterprise Security,6,Privilege Escalation,96,78,177,120,1429
-Microsoft Sentinel,6,Privilege Escalation,96,67,177,86,659
-Google SecOps,6,Privilege Escalation,96,67,177,86,659
-Elastic Security,6,Privilege Escalation,96,89,177,144,1503
-IBM QRadar,6,Privilege Escalation,96,67,177,86,659
-CrowdStrike Falcon Next-Gen SIEM,6,Privilege Escalation,96,67,177,86,659
-Palo Alto Cortex XSIAM,6,Privilege Escalation,96,67,177,86,659
-Sumo Logic Cloud SIEM,6,Privilege Escalation,96,67,177,86,659
+Splunk Enterprise Security,6,Privilege Escalation,96,78,177,120,1428
+Microsoft Sentinel,6,Privilege Escalation,96,67,177,86,658
+Google SecOps,6,Privilege Escalation,96,67,177,86,658
+Elastic Security,6,Privilege Escalation,96,89,177,144,1502
+IBM QRadar,6,Privilege Escalation,96,67,177,86,658
+CrowdStrike Falcon Next-Gen SIEM,6,Privilege Escalation,96,67,177,86,658
+Palo Alto Cortex XSIAM,6,Privilege Escalation,96,67,177,86,658
+Sumo Logic Cloud SIEM,6,Privilege Escalation,96,67,177,86,658
 Exabeam (incl. LogRhythm),6,Privilege Escalation,96,0,177,0,0
 Securonix,6,Privilege Escalation,96,0,177,0,0
 Splunk Enterprise Security,7,Stealth,151,101,346,184,1818

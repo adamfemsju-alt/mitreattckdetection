@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Privilege Escalation.csv` and MITRE A
 
 - Detection strategies with at least one rule: **90 of 96**
 - Analytics (strategy x platform) with at least one rule: **150 of 177**
-- Rules that map to a Privilege Escalation strategy: 2403 of 2580
+- Rules that map to a Privilege Escalation strategy: 2402 of 2579
 
 ## Per platform
 
@@ -117,7 +117,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1547.015 Login Items | [DET0121](https://attack.mitre.org/detectionstrategies/DET0121) Detection Strategy for T1547.015 – Login Items on macOS |  |  | 1 |  |  |  |  |  |  |  | 2 |
 | T1548 Abuse Elevation Control Mechanism | [DET0345](https://attack.mitre.org/detectionstrategies/DET0345) Detection Strategy for Abuse Elevation Control Mechanism (T1548) | 28 | 50 | 18 |  |  |  | 35 |  |  | 8 | 134 |
 | T1548.001 Setuid and Setgid | [DET0110](https://attack.mitre.org/detectionstrategies/DET0110) Setuid/Setgid Privilege Abuse Detection (Linux/macOS) |  | 33 | 8 |  |  |  |  |  |  |  | 36 |
-| T1548.002 Bypass User Account Control | [DET0388](https://attack.mitre.org/detectionstrategies/DET0388) Detection Strategy for T1548.002 – Bypass User Account Control (UAC) | 104 |  |  |  |  |  |  |  |  |  | 117 |
+| T1548.002 Bypass User Account Control | [DET0388](https://attack.mitre.org/detectionstrategies/DET0388) Detection Strategy for T1548.002 – Bypass User Account Control (UAC) | 103 |  |  |  |  |  |  |  |  |  | 116 |
 | T1548.003 Sudo and Sudo Caching | [DET0052](https://attack.mitre.org/detectionstrategies/DET0052) Behavioral Detection Strategy for Abuse of Sudo and Sudo Caching |  | 17 | 40 |  |  |  |  |  |  |  | 58 |
 | T1548.004 Elevated Execution with Prompt | [DET0395](https://attack.mitre.org/detectionstrategies/DET0395) macOS AuthorizationExecuteWithPrivileges Elevation Prompt Detection |  |  | 2 |  |  |  |  |  |  |  | 2 |
 | T1548.005 Temporary Elevated Cloud Access | [DET0393](https://attack.mitre.org/detectionstrategies/DET0393) Detection Strategy for Temporary Elevated Cloud Access Abuse (T1548.005) |  |  |  |  |  |  | 5 |  | **0** | 2 | 7 |
@@ -158,7 +158,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1708 |
+| platform+data component | 1707 |
 | platform | 373 |
 | data component | 20 |
 | technique only | 441 |

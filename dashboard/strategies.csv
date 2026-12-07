@@ -387,7 +387,7 @@ Privilege Escalation,T1547.014,Active Setup,DET0312,Detect Active Setup Persiste
 Privilege Escalation,T1547.015,Login Items,DET0121,Detection Strategy for T1547.015 – Login Items on macOS,2,1,1,,Full
 Privilege Escalation,T1548,Abuse Elevation Control Mechanism,DET0345,Detection Strategy for Abuse Elevation Control Mechanism (T1548),134,5,5,,Full
 Privilege Escalation,T1548.001,Setuid and Setgid,DET0110,Setuid/Setgid Privilege Abuse Detection (Linux/macOS),36,2,2,,Full
-Privilege Escalation,T1548.002,Bypass User Account Control,DET0388,Detection Strategy for T1548.002 – Bypass User Account Control (UAC),117,1,1,,Full
+Privilege Escalation,T1548.002,Bypass User Account Control,DET0388,Detection Strategy for T1548.002 – Bypass User Account Control (UAC),116,1,1,,Full
 Privilege Escalation,T1548.003,Sudo and Sudo Caching,DET0052,Behavioral Detection Strategy for Abuse of Sudo and Sudo Caching,58,2,2,,Full
 Privilege Escalation,T1548.004,Elevated Execution with Prompt,DET0395,macOS AuthorizationExecuteWithPrivileges Elevation Prompt Detection,2,1,1,,Full
 Privilege Escalation,T1548.005,Temporary Elevated Cloud Access,DET0393,Detection Strategy for Temporary Elevated Cloud Access Abuse (T1548.005),7,3,2,Office Suite,Partial

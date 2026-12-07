@@ -4,7 +4,7 @@ order,tactic,tactic_id,strategies,strategies_covered,analytics,analytics_covered
 3,Initial Access,TA0001,22,18,86,60,1296,1282
 4,Execution,TA0002,66,57,127,101,2372,2198
 5,Persistence,TA0003,113,103,253,192,2710,2479
-6,Privilege Escalation,TA0004,96,90,177,150,2580,2403
+6,Privilege Escalation,TA0004,96,90,177,150,2579,2402
 7,Stealth,TA0005,151,110,346,202,3169,2578
 8,Defense Impairment,TA0112,57,49,111,75,1087,1061
 9,Credential Access,TA0006,68,61,201,148,1364,1317

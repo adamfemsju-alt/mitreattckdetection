@@ -387,7 +387,7 @@ Privilege Escalation,DET0312,3,1,1,1,1,1,2,1,1,1,1,1,1,1,1,1,0,0,0,0
 Privilege Escalation,DET0121,1,0,1,0,1,0,2,1,1,0,1,0,1,0,1,0,0,0,0,0
 Privilege Escalation,DET0345,35,5,23,4,23,4,103,5,23,4,23,4,23,4,23,4,0,0,0,0
 Privilege Escalation,DET0110,11,2,1,1,1,1,25,2,1,1,1,1,1,1,1,1,0,0,0,0
-Privilege Escalation,DET0388,99,1,56,1,56,1,68,1,56,1,56,1,56,1,56,1,0,0,0,0
+Privilege Escalation,DET0388,98,1,55,1,55,1,67,1,55,1,55,1,55,1,55,1,0,0,0,0
 Privilege Escalation,DET0052,37,2,1,1,1,1,21,2,1,1,1,1,1,1,1,1,0,0,0,0
 Privilege Escalation,DET0395,0,0,0,0,0,0,2,1,0,0,0,0,0,0,0,0,0,0,0,0
 Privilege Escalation,DET0393,0,0,0,0,0,0,7,2,0,0,0,0,0,0,0,0,0,0,0,0
