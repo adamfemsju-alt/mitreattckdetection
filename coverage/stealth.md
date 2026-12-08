@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Stealth.csv` and MITRE ATT&CK Enterpr
 
 - Detection strategies with at least one rule: **110 of 151**
 - Analytics (strategy x platform) with at least one rule: **202 of 346**
-- Rules that map to a Stealth strategy: 2578 of 3169
+- Rules that map to a Stealth strategy: 2579 of 3172
 
 ## Per platform
 
@@ -168,7 +168,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1574.013 KernelCallbackTable | [DET0577](https://attack.mitre.org/detectionstrategies/DET0577) Detection Strategy for Hijack Execution Flow through the KernelCallbackTable on Windows. | **0** |  |  |  |  |  |  |  |  |  | 2 |
 | T1574.014 AppDomainManager | [DET0517](https://attack.mitre.org/detectionstrategies/DET0517) Detection Strategy for Hijack Execution Flow through the AppDomainManager on Windows. | 1 |  |  |  |  |  |  |  |  |  | 1 |
 | T1612 Build Image on Host | [DET0459](https://attack.mitre.org/detectionstrategies/DET0459) Detection Strategy for Build Image on Host |  |  |  |  |  | 2 |  |  |  |  | 2 |
-| T1620 Reflective Code Loading | [DET0300](https://attack.mitre.org/detectionstrategies/DET0300) Detection Strategy for Reflective Code Loading | 8 | 9 | 3 |  |  |  |  |  |  |  | 16 |
+| T1620 Reflective Code Loading | [DET0300](https://attack.mitre.org/detectionstrategies/DET0300) Detection Strategy for Reflective Code Loading | 9 | 10 | 4 |  |  |  |  |  |  |  | 17 |
 | T1622 Debugger Evasion | [DET0371](https://attack.mitre.org/detectionstrategies/DET0371) Detection Strategy for Debugger Evasion (T1622) | 1 | **0** | **0** |  |  |  |  |  |  |  | 2 |
 | T1678 Delay Execution | [DET0372](https://attack.mitre.org/detectionstrategies/DET0372) Multi-Platform Detection Strategy for T1678 - Delay Execution | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1679 Selective Exclusion | [DET0897](https://attack.mitre.org/detectionstrategies/DET0897) Detection of Selective Exclusion | **0** |  |  |  |  |  |  |  |  |  | **0** |
@@ -266,11 +266,11 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 2150 |
+| platform+data component | 2151 |
 | platform | 268 |
 | data component | 22 |
 | technique only | 445 |
-| no strategy | 284 |
+| no strategy | 286 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.
 - *platform*: the OS matches, but the log source is not one the analytic lists.

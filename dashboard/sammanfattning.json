@@ -1,41 +1,110 @@
 {
-  "date": "2026-12-07",
-  "period": "2026-12-07",
-  "subject": "Detektionsregler: 0 nya, 2 ändrade, 1 borttagna (2026-12-07)",
-  "new": 0,
-  "changed": 2,
-  "removed": 1,
-  "as_of": "2026-12-07 05:45 UTC",
+  "date": "2026-12-08",
+  "period": "2026-12-08",
+  "subject": "Detektionsregler: 12 nya, 1 ändrade, 3 borttagna (2026-12-08)",
+  "new": 12,
+  "changed": 1,
+  "removed": 3,
+  "as_of": "2026-12-08 05:31 UTC",
   "warnings": [],
   "top": [
-    "Borttagna: 1 regel finns inte längre i källan. Kontrollera om ni har den driftsatt.",
-    "1 av 3 förändringar är bara metadata och kräver ingen åtgärd."
+    "Agera i dag: 4 regler med Critical/High att testa och aktivera, t.ex. OpenShell HTTP Request Authority Mismatch, OpenShell High-Risk Security Finding, OpenShell Sandbox Connection to Cloud Instance Metadata Service.",
+    "AI-system: 11 nya eller ändrade regler för AI-tjänster och agenter.",
+    "Borttagna: 3 regler finns inte längre i källan. Kontrollera om ni har dem driftsatta."
   ],
   "actions": [
     {
+      "action": "Agera i dag",
+      "count": 4,
+      "help": "Nya regler med Critical/High, eller regler som höjts till Critical/High. Testa mot egna loggar och aktivera."
+    },
+    {
       "action": "Granska i veckan",
-      "count": 2,
+      "count": 11,
       "help": "Nya Medium-regler och regler utan allvarlighetsgrad, ändrad titel, teknik eller allvar, samt borttagna regler. Kontrollera om ni använder dem."
     },
     {
-      "action": "Ingen åtgärd",
+      "action": "Logga",
       "count": 1,
-      "help": "Bara metadata har ändrats (datum, loggkälla, ID-format, länk)."
+      "help": "Nya Low/Info-regler. Kan aktiveras som loggning utan larm."
     }
   ],
   "tactics": [
     {
+      "id": "TA0001",
+      "name": "Initial Access",
+      "new": 0,
+      "changed": 0,
+      "removed": 2
+    },
+    {
+      "id": "TA0003",
+      "name": "Persistence",
+      "new": 0,
+      "changed": 1,
+      "removed": 0
+    },
+    {
       "id": "TA0004",
       "name": "Privilege Escalation",
       "new": 0,
-      "changed": 2,
-      "removed": 1
+      "changed": 1,
+      "removed": 0
     },
     {
       "id": "TA0005",
       "name": "Stealth",
+      "new": 1,
+      "changed": 0,
+      "removed": 0
+    },
+    {
+      "id": "TA0112",
+      "name": "Defense Impairment",
       "new": 0,
       "changed": 1,
+      "removed": 0
+    },
+    {
+      "id": "TA0006",
+      "name": "Credential Access",
+      "new": 1,
+      "changed": 1,
+      "removed": 0
+    },
+    {
+      "id": "TA0007",
+      "name": "Discovery",
+      "new": 2,
+      "changed": 0,
+      "removed": 1
+    },
+    {
+      "id": "TA0008",
+      "name": "Lateral Movement",
+      "new": 1,
+      "changed": 0,
+      "removed": 0
+    },
+    {
+      "id": "TA0011",
+      "name": "Command and Control",
+      "new": 4,
+      "changed": 0,
+      "removed": 0
+    },
+    {
+      "id": "TA0040",
+      "name": "Impact",
+      "new": 2,
+      "changed": 0,
+      "removed": 0
+    },
+    {
+      "id": "",
+      "name": "AI-system (MITRE ATLAS)",
+      "new": 2,
+      "changed": 0,
       "removed": 0
     }
   ],

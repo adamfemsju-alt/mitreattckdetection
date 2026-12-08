@@ -318,9 +318,9 @@ T1574.012,COR_PROFILER,DET0479,Detection Strategy for Hijack Execution Flow usin
 T1574.013,KernelCallbackTable,DET0577,Detection Strategy for Hijack Execution Flow through the KernelCallbackTable on Windows.,AN1593,Windows,"Process Access, Process Creation, OS API Execution",0,2,,Gap (strategy covered)
 T1574.014,AppDomainManager,DET0517,Detection Strategy for Hijack Execution Flow through the AppDomainManager on Windows.,AN1433,Windows,"Process Creation, File Creation, Module Load",1,1,Splunk Security Content: 1,Covered
 T1612,Build Image on Host,DET0459,Detection Strategy for Build Image on Host,AN1261,Containers,"Image Creation, Network Connection Creation",2,2,Elastic Detection Rules: 2,Covered
-T1620,Reflective Code Loading,DET0300,Detection Strategy for Reflective Code Loading,AN0838,Windows,"Process Creation, Module Load, OS API Execution, Script Execution, Process Access",8,16,Elastic Detection Rules: 3; Sigma Rules: 3; Splunk Security Content: 2,Covered
-T1620,Reflective Code Loading,DET0300,Detection Strategy for Reflective Code Loading,AN0839,Linux,"Process Creation, OS API Execution",9,16,Elastic Detection Rules: 6; Splunk Security Content: 2; ThreatDefence Agentic: 1,Covered
-T1620,Reflective Code Loading,DET0300,Detection Strategy for Reflective Code Loading,AN0840,macOS,"Process Creation, Module Load",3,16,Elastic Detection Rules: 1; Splunk Security Content: 2,Covered
+T1620,Reflective Code Loading,DET0300,Detection Strategy for Reflective Code Loading,AN0838,Windows,"Process Creation, Module Load, OS API Execution, Script Execution, Process Access",9,17,Elastic Detection Rules: 3; Sigma Rules: 3; Splunk Security Content: 3,Covered
+T1620,Reflective Code Loading,DET0300,Detection Strategy for Reflective Code Loading,AN0839,Linux,"Process Creation, OS API Execution",10,17,Elastic Detection Rules: 6; Splunk Security Content: 3; ThreatDefence Agentic: 1,Covered
+T1620,Reflective Code Loading,DET0300,Detection Strategy for Reflective Code Loading,AN0840,macOS,"Process Creation, Module Load",4,17,Elastic Detection Rules: 1; Splunk Security Content: 3,Covered
 T1622,Debugger Evasion,DET0371,Detection Strategy for Debugger Evasion (T1622),AN1045,Windows,"Process Creation, OS API Execution",1,2,Sigma Rules: 1,Covered
 T1622,Debugger Evasion,DET0371,Detection Strategy for Debugger Evasion (T1622),AN1046,Linux,File Access,0,2,,Gap (strategy covered)
 T1622,Debugger Evasion,DET0371,Detection Strategy for Debugger Evasion (T1622),AN1047,macOS,OS API Execution,0,2,,Gap (strategy covered)

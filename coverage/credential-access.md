@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Credential Access.csv` and MITRE ATT&
 
 - Detection strategies with at least one rule: **61 of 68**
 - Analytics (strategy x platform) with at least one rule: **148 of 201**
-- Rules that map to a Credential Access strategy: 1317 of 1364
+- Rules that map to a Credential Access strategy: 1318 of 1365
 
 ## Per platform
 
@@ -51,12 +51,12 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1212 Exploitation for Credential Access | [DET0174](https://attack.mitre.org/detectionstrategies/DET0174) Detection Strategy for Exploitation for Credential Access | 5 | 5 | 1 |  |  |  |  |  | 1 | 12 |
 | T1528 Steal Application Access Token | [DET0515](https://attack.mitre.org/detectionstrategies/DET0515) Detection Strategy for T1528 - Steal Application Access Token |  |  |  |  | 3 | 50 | 15 | **0** | 45 | 80 |
 | T1539 Steal Web Session Cookie | [DET0509](https://attack.mitre.org/detectionstrategies/DET0509) Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts | 6 | **0** | 4 |  |  |  | 3 | 1 |  | 27 |
-| T1552 Unsecured Credentials | [DET0412](https://attack.mitre.org/detectionstrategies/DET0412) Detect Access or Search for Unsecured Credentials Across Platforms | 31 | 42 | 20 | 6 | 48 |  | 11 |  | 16 | 159 |
+| T1552 Unsecured Credentials | [DET0412](https://attack.mitre.org/detectionstrategies/DET0412) Detect Access or Search for Unsecured Credentials Across Platforms | 31 | 42 | 20 | 6 | 49 |  | 11 |  | 16 | 160 |
 | T1552.001 Credentials In Files | [DET0307](https://attack.mitre.org/detectionstrategies/DET0307) Detect Access to Unsecured Credential Files Across Platforms | 36 | 34 | 17 |  | 15 | 15 |  |  |  | 93 |
 | T1552.002 Credentials in Registry | [DET0250](https://attack.mitre.org/detectionstrategies/DET0250) Detect Credential Discovery via Windows Registry Enumeration | 11 |  |  |  |  |  |  |  |  | 13 |
 | T1552.003 Shell History | [DET0385](https://attack.mitre.org/detectionstrategies/DET0385) Detect Access and Parsing of .bash_history Files for Credential Harvesting |  | 2 | 1 |  |  |  |  |  |  | 4 |
 | T1552.004 Private Keys | [DET0549](https://attack.mitre.org/detectionstrategies/DET0549) Detect Suspicious Access to Private Key Files and Export Attempts Across Platforms | 16 | 11 | 7 | 1 |  |  |  |  |  | 26 |
-| T1552.005 Cloud Instance Metadata API | [DET0001](https://attack.mitre.org/detectionstrategies/DET0001) Detect Access to Cloud Instance Metadata API (IaaS) |  |  |  |  |  | 27 |  |  |  | 38 |
+| T1552.005 Cloud Instance Metadata API | [DET0001](https://attack.mitre.org/detectionstrategies/DET0001) Detect Access to Cloud Instance Metadata API (IaaS) |  |  |  |  |  | 27 |  |  |  | 39 |
 | T1552.006 Group Policy Preferences | [DET0381](https://attack.mitre.org/detectionstrategies/DET0381) Detect Access and Decryption of Group Policy Preference (GPP) Credentials in SYSVOL | 8 |  |  |  |  |  |  |  |  | 8 |
 | T1552.007 Container API | [DET0198](https://attack.mitre.org/detectionstrategies/DET0198) Detect Abuse of Container APIs for Credential Access |  |  |  |  | 30 |  |  |  |  | 39 |
 | T1552.008 Chat Messages | [DET0111](https://attack.mitre.org/detectionstrategies/DET0111) Detect Unsecured Credentials Shared in Chat Messages |  |  |  |  |  |  | **0** | **0** |  | **0** |
@@ -135,7 +135,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 | Mapping basis | Rules |
 |---|---|
 | platform+data component | 807 |
-| platform | 253 |
+| platform | 254 |
 | data component | 41 |
 | technique only | 244 |
 | no strategy | 19 |

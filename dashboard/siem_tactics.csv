@@ -59,10 +59,10 @@ Palo Alto Cortex XSIAM,6,Privilege Escalation,96,67,177,86,658
 Sumo Logic Cloud SIEM,6,Privilege Escalation,96,67,177,86,658
 Exabeam (incl. LogRhythm),6,Privilege Escalation,96,0,177,0,0
 Securonix,6,Privilege Escalation,96,0,177,0,0
-Splunk Enterprise Security,7,Stealth,151,101,346,184,1818
+Splunk Enterprise Security,7,Stealth,151,101,346,184,1819
 Microsoft Sentinel,7,Stealth,151,81,346,113,951
 Google SecOps,7,Stealth,151,81,346,113,951
-Elastic Security,7,Stealth,151,102,346,169,1943
+Elastic Security,7,Stealth,151,102,346,169,1945
 IBM QRadar,7,Stealth,151,81,346,113,951
 CrowdStrike Falcon Next-Gen SIEM,7,Stealth,151,81,346,113,951
 Palo Alto Cortex XSIAM,7,Stealth,151,81,346,113,951
@@ -82,7 +82,7 @@ Securonix,8,Defense Impairment,57,0,111,0,0
 Splunk Enterprise Security,9,Credential Access,68,53,201,111,794
 Microsoft Sentinel,9,Credential Access,68,42,201,68,353
 Google SecOps,9,Credential Access,68,42,201,68,353
-Elastic Security,9,Credential Access,68,57,201,133,748
+Elastic Security,9,Credential Access,68,57,201,133,749
 IBM QRadar,9,Credential Access,68,42,201,68,353
 CrowdStrike Falcon Next-Gen SIEM,9,Credential Access,68,42,201,68,353
 Palo Alto Cortex XSIAM,9,Credential Access,68,42,201,68,353
@@ -92,7 +92,7 @@ Securonix,9,Credential Access,68,0,201,0,0
 Splunk Enterprise Security,10,Discovery,49,44,175,115,651
 Microsoft Sentinel,10,Discovery,49,36,175,73,248
 Google SecOps,10,Discovery,49,36,175,73,248
-Elastic Security,10,Discovery,49,41,175,105,474
+Elastic Security,10,Discovery,49,41,175,105,475
 IBM QRadar,10,Discovery,49,36,175,73,248
 CrowdStrike Falcon Next-Gen SIEM,10,Discovery,49,36,175,73,248
 Palo Alto Cortex XSIAM,10,Discovery,49,36,175,73,248
@@ -102,7 +102,7 @@ Securonix,10,Discovery,49,0,175,0,0
 Splunk Enterprise Security,11,Lateral Movement,23,20,67,29,333
 Microsoft Sentinel,11,Lateral Movement,23,17,67,24,145
 Google SecOps,11,Lateral Movement,23,17,67,24,145
-Elastic Security,11,Lateral Movement,23,23,67,48,346
+Elastic Security,11,Lateral Movement,23,23,67,48,347
 IBM QRadar,11,Lateral Movement,23,17,67,24,145
 CrowdStrike Falcon Next-Gen SIEM,11,Lateral Movement,23,17,67,24,145
 Palo Alto Cortex XSIAM,11,Lateral Movement,23,17,67,24,145
@@ -122,7 +122,7 @@ Securonix,12,Collection,41,0,115,0,0
 Splunk Enterprise Security,13,Command and Control,45,28,184,107,543
 Microsoft Sentinel,13,Command and Control,45,23,184,60,250
 Google SecOps,13,Command and Control,45,23,184,60,250
-Elastic Security,13,Command and Control,45,30,184,103,513
+Elastic Security,13,Command and Control,45,30,184,103,517
 IBM QRadar,13,Command and Control,45,23,184,60,250
 CrowdStrike Falcon Next-Gen SIEM,13,Command and Control,45,23,184,60,250
 Palo Alto Cortex XSIAM,13,Command and Control,45,23,184,60,250
@@ -142,7 +142,7 @@ Securonix,14,Exfiltration,20,0,73,0,0
 Splunk Enterprise Security,15,Impact,33,21,130,53,289
 Microsoft Sentinel,15,Impact,33,18,130,35,154
 Google SecOps,15,Impact,33,18,130,35,154
-Elastic Security,15,Impact,33,27,130,56,306
+Elastic Security,15,Impact,33,27,130,56,308
 IBM QRadar,15,Impact,33,18,130,35,154
 CrowdStrike Falcon Next-Gen SIEM,15,Impact,33,18,130,35,154
 Palo Alto Cortex XSIAM,15,Impact,33,18,130,35,154

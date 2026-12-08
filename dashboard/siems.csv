@@ -1,8 +1,8 @@
 order,siem,key,usable_rules,rule_sources
-1,Splunk Enterprise Security,splunk_enterprise_security,6831,Splunk Security Content: native (Splunk ESCU detections (SPL)); Anvilogic Forge (Splunk): native (Anvilogic rules written in SPL); Sigma Rules: Sigma conversion (pySigma-backend-splunk)
+1,Splunk Enterprise Security,splunk_enterprise_security,6832,Splunk Security Content: native (Splunk ESCU detections (SPL)); Anvilogic Forge (Splunk): native (Anvilogic rules written in SPL); Sigma Rules: Sigma conversion (pySigma-backend-splunk)
 2,Microsoft Sentinel,microsoft_sentinel,3162,Sigma Rules: Sigma conversion (pySigma-backend-kusto (KQL))
 3,Google SecOps,google_secops,3162,Sigma Rules: Sigma conversion (pySigma-backend-secops (YARA-L))
-4,Elastic Security,elastic_security,5486,Elastic Detection Rules: native (Elastic detection-rules (EQL / KQL / ES|QL)); Sigma Rules: Sigma conversion (pySigma-backend-elasticsearch)
+4,Elastic Security,elastic_security,5496,Elastic Detection Rules: native (Elastic detection-rules (EQL / KQL / ES|QL)); Sigma Rules: Sigma conversion (pySigma-backend-elasticsearch)
 5,IBM QRadar,ibm_qradar,3162,Sigma Rules: Sigma conversion (pySigma-backend-QRadar-AQL (community))
 6,CrowdStrike Falcon Next-Gen SIEM,crowdstrike_falcon_next_gen_siem,3162,Sigma Rules: Sigma conversion (pySigma-backend-crowdstrike (LogScale))
 7,Palo Alto Cortex XSIAM,palo_alto_cortex_xsiam,3162,Sigma Rules: Sigma conversion (pySigma-backend-cortexxdr (XQL; community))

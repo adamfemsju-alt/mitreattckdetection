@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Lateral Movement.csv` and MITRE ATT&C
 
 - Detection strategies with at least one rule: **23 of 23**
 - Analytics (strategy x platform) with at least one rule: **52 of 67**
-- Rules that map to a Lateral Movement strategy: 553 of 594
+- Rules that map to a Lateral Movement strategy: 554 of 595
 
 ## Per platform
 
@@ -27,7 +27,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 
 | Technique | Detection strategy | Windows | Linux | macOS | ESXi | Network Devices | Containers | IaaS | SaaS | Office Suite | Identity Provider | Strategy |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T1021 Remote Services | [DET0269](https://attack.mitre.org/detectionstrategies/DET0269) Behavioral Detection Strategy for Remote Service Logins and Post-Access Activity | 69 | 37 | 17 | 10 |  |  | 27 |  |  |  | 128 |
+| T1021 Remote Services | [DET0269](https://attack.mitre.org/detectionstrategies/DET0269) Behavioral Detection Strategy for Remote Service Logins and Post-Access Activity | 69 | 37 | 17 | 10 |  |  | 27 |  |  |  | 129 |
 | T1021.001 Remote Desktop Protocol | [DET0327](https://attack.mitre.org/detectionstrategies/DET0327) Multi-event Detection Strategy for RDP-Based Remote Logins and Post-Access Activity | 56 |  |  |  |  |  |  |  |  |  | 69 |
 | T1021.002 SMB/Windows Admin Shares | [DET0530](https://attack.mitre.org/detectionstrategies/DET0530) Multi-Event Detection for SMB Admin Share Lateral Movement | 87 |  |  |  |  |  |  |  |  |  | 94 |
 | T1021.003 Distributed Component Object Model | [DET0285](https://attack.mitre.org/detectionstrategies/DET0285) Multi-Event Behavioral Detection for DCOM-Based Remote Code Execution | 34 |  |  |  |  |  |  |  |  |  | 36 |
@@ -75,7 +75,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 | Mapping basis | Rules |
 |---|---|
 | platform+data component | 412 |
-| platform | 54 |
+| platform | 55 |
 | data component | 38 |
 | technique only | 82 |
 | no strategy | 8 |
