@@ -589,7 +589,7 @@ Defense Impairment,T1685,Disable or Modify Tools,DET0497,Detection of Defense Im
 Defense Impairment,T1685.001,Disable or Modify Windows Event Log,DET0187,Detect Disabled Windows Event Log,39,1,1,,Full
 Defense Impairment,T1685.002,Disable or Modify Cloud Log,DET0289,Detection Strategy for Disable or Modify Cloud Log,22,4,2,"SaaS, Office Suite",Partial
 Defense Impairment,T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across OS Platforms,0,3,0,"Windows, Linux, macOS",No rule
-Defense Impairment,T1685.004,Disable or Modify Linux Audit System Log,DET0062,Detection Strategy for Disable or Modify Linux Audit System Log,4,1,1,,Full
+Defense Impairment,T1685.004,Disable or Modify Linux Audit System Log,DET0062,Detection Strategy for Disable or Modify Linux Audit System Log,5,1,1,,Full
 Defense Impairment,T1685.005,Clear Windows Event Logs,DET0532,Detection of Event Log Clearing on Windows via Behavioral Chain,13,1,1,,Full
 Defense Impairment,T1685.006,Clear Linux or Mac System Logs,DET0520,Behavioral Detection of Log File Clearing on Linux and macOS,4,2,2,,Full
 Defense Impairment,T1685.007,Impair Autonomous Defenses,DET0943,Adversarial Content Inducing Autonomous Defense Impairment,0,1,0,SaaS,No rule

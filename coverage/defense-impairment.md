@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Defense Impairment.csv` and MITRE ATT
 
 - Detection strategies with at least one rule: **49 of 57**
 - Analytics (strategy x platform) with at least one rule: **75 of 111**
-- Rules that map to a Defense Impairment strategy: 1061 of 1087
+- Rules that map to a Defense Impairment strategy: 1062 of 1088
 
 ## Per platform
 
@@ -72,7 +72,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1685.001 Disable or Modify Windows Event Log | [DET0187](https://attack.mitre.org/detectionstrategies/DET0187) Detect Disabled Windows Event Log | 38 |  |  |  |  |  |  |  |  |  | 39 |
 | T1685.002 Disable or Modify Cloud Log | [DET0289](https://attack.mitre.org/detectionstrategies/DET0289) Detection Strategy for Disable or Modify Cloud Log |  |  |  |  |  |  | 3 | **0** | **0** | 1 | 22 |
 | T1685.003 Modify or Spoof Tool UI | [DET0311](https://attack.mitre.org/detectionstrategies/DET0311) Detection for Spoofing Tool UI across OS Platforms | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
-| T1685.004 Disable or Modify Linux Audit System Log | [DET0062](https://attack.mitre.org/detectionstrategies/DET0062) Detection Strategy for Disable or Modify Linux Audit System Log |  | 4 |  |  |  |  |  |  |  |  | 4 |
+| T1685.004 Disable or Modify Linux Audit System Log | [DET0062](https://attack.mitre.org/detectionstrategies/DET0062) Detection Strategy for Disable or Modify Linux Audit System Log |  | 5 |  |  |  |  |  |  |  |  | 5 |
 | T1685.005 Clear Windows Event Logs | [DET0532](https://attack.mitre.org/detectionstrategies/DET0532) Detection of Event Log Clearing on Windows via Behavioral Chain | 12 |  |  |  |  |  |  |  |  |  | 13 |
 | T1685.006 Clear Linux or Mac System Logs | [DET0520](https://attack.mitre.org/detectionstrategies/DET0520) Behavioral Detection of Log File Clearing on Linux and macOS |  | 3 | 1 |  |  |  |  |  |  |  | 4 |
 | T1685.007 Impair Autonomous Defenses | [DET0943](https://attack.mitre.org/detectionstrategies/DET0943) Adversarial Content Inducing Autonomous Defense Impairment |  |  |  |  |  |  |  | **0** |  |  | **0** |
@@ -123,7 +123,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 712 |
+| platform+data component | 713 |
 | platform | 192 |
 | data component | 20 |
 | technique only | 138 |

@@ -6,7 +6,7 @@ order,tactic,tactic_id,strategies,strategies_covered,analytics,analytics_covered
 5,Persistence,TA0003,113,103,253,192,2710,2479
 6,Privilege Escalation,TA0004,96,90,177,150,2579,2402
 7,Stealth,TA0005,151,110,346,202,3172,2579
-8,Defense Impairment,TA0112,57,49,111,75,1087,1061
+8,Defense Impairment,TA0112,57,49,111,75,1088,1062
 9,Credential Access,TA0006,68,61,201,148,1365,1318
 10,Discovery,TA0007,49,45,175,128,1010,965
 11,Lateral Movement,TA0008,23,23,67,52,595,554

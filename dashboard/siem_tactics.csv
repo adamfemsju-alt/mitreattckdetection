@@ -69,7 +69,7 @@ Palo Alto Cortex XSIAM,7,Stealth,151,81,346,113,951
 Sumo Logic Cloud SIEM,7,Stealth,151,81,346,113,951
 Exabeam (incl. LogRhythm),7,Stealth,151,0,346,0,0
 Securonix,7,Stealth,151,0,346,0,0
-Splunk Enterprise Security,8,Defense Impairment,57,40,111,59,821
+Splunk Enterprise Security,8,Defense Impairment,57,40,111,59,822
 Microsoft Sentinel,8,Defense Impairment,57,33,111,42,387
 Google SecOps,8,Defense Impairment,57,33,111,42,387
 Elastic Security,8,Defense Impairment,57,45,111,63,585
