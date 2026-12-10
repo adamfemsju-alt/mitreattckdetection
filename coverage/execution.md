@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Execution.csv` and MITRE ATT&CK Enter
 
 - Detection strategies with at least one rule: **57 of 66**
 - Analytics (strategy x platform) with at least one rule: **101 of 127**
-- Rules that map to a Execution strategy: 2198 of 2372
+- Rules that map to a Execution strategy: 2199 of 2373
 
 ## Per platform
 
@@ -33,12 +33,12 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 97 |  |  |  |  |  |  |  |  | 102 |
 | T1053.006 Systemd Timers | [DET0231](https://attack.mitre.org/detectionstrategies/DET0231) Behavioral Detection of Systemd Timer Abuse for Scheduled Execution |  | 6 |  |  |  |  |  |  |  | 6 |
 | T1053.007 Container Orchestration Job | [DET0206](https://attack.mitre.org/detectionstrategies/DET0206) Detection of Malicious Kubernetes CronJob Scheduling |  |  |  |  |  | 4 |  |  |  | 5 |
-| T1059 Command and Scripting Interpreter | [DET0516](https://attack.mitre.org/detectionstrategies/DET0516) Behavioral Detection of Command and Scripting Interpreter Abuse | 318 | 230 | 102 | **0** | 2 |  |  |  |  | 635 |
+| T1059 Command and Scripting Interpreter | [DET0516](https://attack.mitre.org/detectionstrategies/DET0516) Behavioral Detection of Command and Scripting Interpreter Abuse | 319 | 230 | 102 | **0** | 2 |  |  |  |  | 636 |
 | T1059.001 PowerShell | [DET0455](https://attack.mitre.org/detectionstrategies/DET0455) Abuse of PowerShell for Arbitrary Execution | 423 |  |  |  |  |  |  |  |  | 471 |
 | T1059.002 AppleScript | [DET0414](https://attack.mitre.org/detectionstrategies/DET0414) Detection of AppleScript-Based Execution on macOS |  |  | 32 |  |  |  |  |  |  | 32 |
 | T1059.003 Windows Command Shell | [DET0202](https://attack.mitre.org/detectionstrategies/DET0202) Behavioral Detection of Windows Command Shell Execution | 132 |  |  |  |  |  |  |  |  | 161 |
 | T1059.004 Unix Shell | [DET0384](https://attack.mitre.org/detectionstrategies/DET0384) Behavioral Detection of Unix Shell Execution |  | 197 | 41 | **0** | 3 |  |  |  |  | 270 |
-| T1059.005 Visual Basic | [DET0076](https://attack.mitre.org/detectionstrategies/DET0076) Behavioral Detection of Visual Basic Execution (VBS/VBA/VBScript) | 57 | 8 | 9 |  |  |  |  |  |  | 64 |
+| T1059.005 Visual Basic | [DET0076](https://attack.mitre.org/detectionstrategies/DET0076) Behavioral Detection of Visual Basic Execution (VBS/VBA/VBScript) | 58 | 8 | 9 |  |  |  |  |  |  | 65 |
 | T1059.006 Python | [DET0063](https://attack.mitre.org/detectionstrategies/DET0063) Cross-Platform Behavioral Detection of Python Execution | 17 | 46 | 27 | **0** |  |  |  |  |  | 94 |
 | T1059.007 JavaScript | [DET0264](https://attack.mitre.org/detectionstrategies/DET0264) Cross-Platform Detection of JavaScript Execution Abuse | 55 | 18 | 26 |  |  |  |  |  |  | 78 |
 | T1059.008 Network Device CLI | [DET0142](https://attack.mitre.org/detectionstrategies/DET0142) Behavioral Detection of CLI Abuse on Network Devices |  |  |  |  | 2 |  |  |  |  | 2 |
@@ -131,7 +131,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1694 |
+| platform+data component | 1695 |
 | platform | 218 |
 | data component | 77 |
 | technique only | 293 |

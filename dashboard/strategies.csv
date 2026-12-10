@@ -27,7 +27,7 @@ Reconnaissance,T1593.003,Code Repositories,DET0805,Detection of Code Repositorie
 Reconnaissance,T1594,Search Victim-Owned Websites,DET0810,Detection of Search Victim-Owned Websites,13,1,1,,Full
 Reconnaissance,T1595,Active Scanning,DET0830,Detection of Active Scanning,38,1,1,,Full
 Reconnaissance,T1595.001,Scanning IP Blocks,DET0817,Detection of Scanning IP Blocks,10,1,1,,Full
-Reconnaissance,T1595.002,Vulnerability Scanning,DET0867,Detection of Vulnerability Scanning,98,1,1,,Full
+Reconnaissance,T1595.002,Vulnerability Scanning,DET0867,Detection of Vulnerability Scanning,100,1,1,,Full
 Reconnaissance,T1595.003,Wordlist Scanning,DET0868,Detection of Wordlist Scanning,21,1,1,,Full
 Reconnaissance,T1596,Search Open Technical Databases,DET0860,Detection of Search Open Technical Databases,0,1,0,PRE,No rule
 Reconnaissance,T1596.001,DNS/Passive DNS,DET0877,Detection of DNS/Passive DNS,0,1,0,PRE,No rule
@@ -104,7 +104,7 @@ Initial Access,T1078.004,Cloud Accounts,DET0546,Detection of Abused or Compromis
 Initial Access,T1091,Replication Through Removable Media,DET0301,Removable Media Execution Chain Detection via File and Process Activity,9,1,1,,Full
 Initial Access,T1133,External Remote Services,DET0354,"Behavior-chain detection for T1133 External Remote Services across Windows, Linux, macOS, Containers",102,4,4,,Full
 Initial Access,T1189,Drive-by Compromise,DET0176,"Drive-by Compromise — Behavior-based, Multi-platform Detection Strategy (T1189)",14,4,4,,Full
-Initial Access,T1190,Exploit Public-Facing Application,DET0080,Exploit Public-Facing Application – multi-signal correlation (request → error → post-exploit process/egress),360,7,7,,Full
+Initial Access,T1190,Exploit Public-Facing Application,DET0080,Exploit Public-Facing Application – multi-signal correlation (request → error → post-exploit process/egress),363,7,7,,Full
 Initial Access,T1195,Supply Chain Compromise,DET0537,Behavioral detection for Supply Chain Compromise (package/update tamper → install → first-run),60,3,3,,Full
 Initial Access,T1195.001,Compromise Software Dependencies and Development Tools,DET0009,Supply-chain tamper in dependencies/dev-tools (manager→write/install→first-run→egress),12,3,3,,Full
 Initial Access,T1195.002,Compromise Software Supply Chain,DET0309,Compromised software/update chain (installer/write → first-run/child → egress/signature anomaly),40,3,3,,Full
@@ -125,12 +125,12 @@ Execution,T1053.003,Cron,DET0290,Cross-Platform Detection of Cron Job Abuse for 
 Execution,T1053.005,Scheduled Task,DET0441,Detection of Suspicious Scheduled Task Creation and Execution on Windows,102,1,1,,Full
 Execution,T1053.006,Systemd Timers,DET0231,Behavioral Detection of Systemd Timer Abuse for Scheduled Execution,6,1,1,,Full
 Execution,T1053.007,Container Orchestration Job,DET0206,Detection of Malicious Kubernetes CronJob Scheduling,5,1,1,,Full
-Execution,T1059,Command and Scripting Interpreter,DET0516,Behavioral Detection of Command and Scripting Interpreter Abuse,635,5,4,ESXi,Partial
+Execution,T1059,Command and Scripting Interpreter,DET0516,Behavioral Detection of Command and Scripting Interpreter Abuse,636,5,4,ESXi,Partial
 Execution,T1059.001,PowerShell,DET0455,Abuse of PowerShell for Arbitrary Execution,471,1,1,,Full
 Execution,T1059.002,AppleScript,DET0414,Detection of AppleScript-Based Execution on macOS,32,1,1,,Full
 Execution,T1059.003,Windows Command Shell,DET0202,Behavioral Detection of Windows Command Shell Execution,161,1,1,,Full
 Execution,T1059.004,Unix Shell,DET0384,Behavioral Detection of Unix Shell Execution,270,4,3,ESXi,Partial
-Execution,T1059.005,Visual Basic,DET0076,Behavioral Detection of Visual Basic Execution (VBS/VBA/VBScript),64,3,3,,Full
+Execution,T1059.005,Visual Basic,DET0076,Behavioral Detection of Visual Basic Execution (VBS/VBA/VBScript),65,3,3,,Full
 Execution,T1059.006,Python,DET0063,Cross-Platform Behavioral Detection of Python Execution,94,4,3,ESXi,Partial
 Execution,T1059.007,JavaScript,DET0264,Cross-Platform Detection of JavaScript Execution Abuse,78,3,3,,Full
 Execution,T1059.008,Network Device CLI,DET0142,Behavioral Detection of CLI Abuse on Network Devices,2,1,1,,Full
@@ -589,7 +589,7 @@ Defense Impairment,T1685,Disable or Modify Tools,DET0497,Detection of Defense Im
 Defense Impairment,T1685.001,Disable or Modify Windows Event Log,DET0187,Detect Disabled Windows Event Log,39,1,1,,Full
 Defense Impairment,T1685.002,Disable or Modify Cloud Log,DET0289,Detection Strategy for Disable or Modify Cloud Log,22,4,2,"SaaS, Office Suite",Partial
 Defense Impairment,T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across OS Platforms,0,3,0,"Windows, Linux, macOS",No rule
-Defense Impairment,T1685.004,Disable or Modify Linux Audit System Log,DET0062,Detection Strategy for Disable or Modify Linux Audit System Log,5,1,1,,Full
+Defense Impairment,T1685.004,Disable or Modify Linux Audit System Log,DET0062,Detection Strategy for Disable or Modify Linux Audit System Log,6,1,1,,Full
 Defense Impairment,T1685.005,Clear Windows Event Logs,DET0532,Detection of Event Log Clearing on Windows via Behavioral Chain,13,1,1,,Full
 Defense Impairment,T1685.006,Clear Linux or Mac System Logs,DET0520,Behavioral Detection of Log File Clearing on Linux and macOS,4,2,2,,Full
 Defense Impairment,T1685.007,Impair Autonomous Defenses,DET0943,Adversarial Content Inducing Autonomous Defense Impairment,0,1,0,SaaS,No rule

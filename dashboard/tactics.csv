@@ -1,12 +1,12 @@
 order,tactic,tactic_id,strategies,strategies_covered,analytics,analytics_covered,rules,rules_mapped
-1,Reconnaissance,TA0043,46,22,46,6,186,180
+1,Reconnaissance,TA0043,46,22,46,6,188,182
 2,Resource Development,TA0042,51,24,51,0,209,206
-3,Initial Access,TA0001,22,18,86,60,1294,1280
-4,Execution,TA0002,66,57,127,101,2372,2198
+3,Initial Access,TA0001,22,18,86,60,1297,1283
+4,Execution,TA0002,66,57,127,101,2373,2199
 5,Persistence,TA0003,113,103,253,192,2710,2479
 6,Privilege Escalation,TA0004,96,90,177,150,2579,2402
 7,Stealth,TA0005,151,110,346,202,3172,2579
-8,Defense Impairment,TA0112,57,49,111,75,1088,1062
+8,Defense Impairment,TA0112,57,49,111,75,1089,1063
 9,Credential Access,TA0006,68,61,201,148,1365,1318
 10,Discovery,TA0007,49,45,175,128,1010,965
 11,Lateral Movement,TA0008,23,23,67,52,595,554

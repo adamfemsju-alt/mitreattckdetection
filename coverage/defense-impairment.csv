@@ -83,7 +83,7 @@ T1685.002,Disable or Modify Cloud Log,DET0289,Detection Strategy for Disable or 
 T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across OS Platforms,AN0868,Windows,"Service Creation, Process Creation",0,0,,Gap
 T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across OS Platforms,AN0869,Linux,"Process Creation, Host Status",0,0,,Gap
 T1685.003,Modify or Spoof Tool UI,DET0311,Detection for Spoofing Tool UI across OS Platforms,AN0870,macOS,"Process Creation, Host Status",0,0,,Gap
-T1685.004,Disable or Modify Linux Audit System Log,DET0062,Detection Strategy for Disable or Modify Linux Audit System Log,AN0171,Linux,"Command Execution, Process Modification, File Modification, Service Metadata",5,5,Sigma Rules: 1; Splunk Security Content: 4,Covered
+T1685.004,Disable or Modify Linux Audit System Log,DET0062,Detection Strategy for Disable or Modify Linux Audit System Log,AN0171,Linux,"Command Execution, Process Modification, File Modification, Service Metadata",6,6,Sigma Rules: 1; Splunk Security Content: 5,Covered
 T1685.005,Clear Windows Event Logs,DET0532,Detection of Event Log Clearing on Windows via Behavioral Chain,AN1472,Windows,"Application Log Content, Process Creation, File Deletion",12,13,Sigma Rules: 7; Splunk Security Content: 5,Covered
 T1685.006,Clear Linux or Mac System Logs,DET0520,Behavioral Detection of Log File Clearing on Linux and macOS,AN1438,Linux,"Process Creation, File Deletion",3,4,Sigma Rules: 3,Covered
 T1685.006,Clear Linux or Mac System Logs,DET0520,Behavioral Detection of Log File Clearing on Linux and macOS,AN1439,macOS,"Process Creation, File Modification",1,4,Sigma Rules: 1,Covered

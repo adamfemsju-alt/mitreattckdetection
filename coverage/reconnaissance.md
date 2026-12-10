@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Reconnaissance.csv` and MITRE ATT&CK 
 
 - Detection strategies with at least one rule: **22 of 46**
 - Analytics (strategy x platform) with at least one rule: **6 of 46**
-- Rules that map to a Reconnaissance strategy: 180 of 186
+- Rules that map to a Reconnaissance strategy: 182 of 188
 
 ## Per platform
 
@@ -46,7 +46,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1594 Search Victim-Owned Websites | [DET0810](https://attack.mitre.org/detectionstrategies/DET0810) Detection of Search Victim-Owned Websites | 8 | 13 |
 | T1595 Active Scanning | [DET0830](https://attack.mitre.org/detectionstrategies/DET0830) Detection of Active Scanning | 25 | 38 |
 | T1595.001 Scanning IP Blocks | [DET0817](https://attack.mitre.org/detectionstrategies/DET0817) Detection of Scanning IP Blocks | 10 | 10 |
-| T1595.002 Vulnerability Scanning | [DET0867](https://attack.mitre.org/detectionstrategies/DET0867) Detection of Vulnerability Scanning | 67 | 98 |
+| T1595.002 Vulnerability Scanning | [DET0867](https://attack.mitre.org/detectionstrategies/DET0867) Detection of Vulnerability Scanning | 69 | 100 |
 | T1595.003 Wordlist Scanning | [DET0868](https://attack.mitre.org/detectionstrategies/DET0868) Detection of Wordlist Scanning | 12 | 21 |
 | T1596 Search Open Technical Databases | [DET0860](https://attack.mitre.org/detectionstrategies/DET0860) Detection of Search Open Technical Databases | **0** | **0** |
 | T1596.001 DNS/Passive DNS | [DET0877](https://attack.mitre.org/detectionstrategies/DET0877) Detection of DNS/Passive DNS | **0** | **0** |
@@ -121,7 +121,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 |---|---|
 | platform+data component | 20 |
 | platform | 5 |
-| data component | 97 |
+| data component | 99 |
 | technique only | 58 |
 | no strategy | 6 |
 

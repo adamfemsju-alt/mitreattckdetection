@@ -1,42 +1,47 @@
 {
-  "date": "2026-12-09",
-  "period": "2026-12-09",
-  "subject": "Detektionsregler: 1 nya, 1 ändrade, 0 borttagna (2026-12-09)",
-  "new": 1,
-  "changed": 1,
+  "date": "2026-12-10",
+  "period": "2026-12-10",
+  "subject": "Detektionsregler: 6 nya, 0 ändrade, 0 borttagna (2026-12-10)",
+  "new": 6,
+  "changed": 0,
   "removed": 0,
-  "as_of": "2026-12-09 06:07 UTC",
+  "as_of": "2026-12-10 06:17 UTC",
   "warnings": [],
   "top": [
-    "Inga förändringar som kräver åtgärd."
+    "Agera i dag: 5 regler med Critical/High att testa och aktivera, t.ex. Potential NemesIIS ASP.NET Remote Code Execution Attempt (CVE-2026-142748), CLPZ Kit URI Markers in Web Server Logs, CLPZ Kit User Agents in Web Server Logs."
   ],
   "actions": [
     {
+      "action": "Agera i dag",
+      "count": 5,
+      "help": "Nya regler med Critical/High, eller regler som höjts till Critical/High. Testa mot egna loggar och aktivera."
+    },
+    {
       "action": "Granska i veckan",
-      "count": 2,
+      "count": 1,
       "help": "Nya Medium-regler och regler utan allvarlighetsgrad, ändrad titel, teknik eller allvar, samt borttagna regler. Kontrollera om ni använder dem."
     }
   ],
   "tactics": [
     {
+      "id": "TA0043",
+      "name": "Reconnaissance",
+      "new": 2,
+      "changed": 0,
+      "removed": 0
+    },
+    {
+      "id": "TA0001",
+      "name": "Initial Access",
+      "new": 3,
+      "changed": 0,
+      "removed": 0
+    },
+    {
       "id": "TA0002",
       "name": "Execution",
-      "new": 0,
-      "changed": 1,
-      "removed": 0
-    },
-    {
-      "id": "TA0003",
-      "name": "Persistence",
-      "new": 0,
-      "changed": 1,
-      "removed": 0
-    },
-    {
-      "id": "TA0004",
-      "name": "Privilege Escalation",
-      "new": 0,
-      "changed": 1,
+      "new": 1,
+      "changed": 0,
       "removed": 0
     },
     {

@@ -3,20 +3,20 @@ Reconnaissance,Elastic Detection Rules,23
 Reconnaissance,Panther Rules,10
 Reconnaissance,Sigma Rules,23
 Reconnaissance,Splunk Security Content,31
-Reconnaissance,ThreatDefence Agentic,99
+Reconnaissance,ThreatDefence Agentic,101
 Resource Development,Elastic Detection Rules,15
 Resource Development,Panther Rules,8
 Resource Development,Sigma Rules,31
 Resource Development,Splunk Security Content,53
 Resource Development,ThreatDefence Agentic,102
 Initial Access,Anvilogic Forge,201
-Initial Access,Elastic Detection Rules,400
+Initial Access,Elastic Detection Rules,402
 Initial Access,Panther Rules,140
 Initial Access,Sigma Rules,203
 Initial Access,Splunk Security Content,306
-Initial Access,ThreatDefence Agentic,44
+Initial Access,ThreatDefence Agentic,45
 Execution,Anvilogic Forge,403
-Execution,Elastic Detection Rules,628
+Execution,Elastic Detection Rules,629
 Execution,Panther Rules,42
 Execution,Sigma Rules,805
 Execution,Splunk Security Content,386
@@ -43,7 +43,7 @@ Defense Impairment,Anvilogic Forge,104
 Defense Impairment,Elastic Detection Rules,198
 Defense Impairment,Panther Rules,43
 Defense Impairment,Sigma Rules,387
-Defense Impairment,Splunk Security Content,353
+Defense Impairment,Splunk Security Content,354
 Defense Impairment,ThreatDefence Agentic,3
 Credential Access,Anvilogic Forge,210
 Credential Access,Elastic Detection Rules,396
