@@ -637,7 +637,7 @@ Google SecOps,Credential Access,SaaS,15,1
 Google SecOps,Credential Access,Office Suite,10,1
 Google SecOps,Credential Access,Identity Provider,17,6
 Elastic Security,Credential Access,Windows,52,39
-Elastic Security,Credential Access,Linux,38,21
+Elastic Security,Credential Access,Linux,38,22
 Elastic Security,Credential Access,macOS,36,21
 Elastic Security,Credential Access,Network Devices,12,6
 Elastic Security,Credential Access,Containers,6,4

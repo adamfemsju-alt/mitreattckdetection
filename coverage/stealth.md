@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Stealth.csv` and MITRE ATT&CK Enterpr
 
 - Detection strategies with at least one rule: **110 of 151**
 - Analytics (strategy x platform) with at least one rule: **202 of 346**
-- Rules that map to a Stealth strategy: 2579 of 3172
+- Rules that map to a Stealth strategy: 2584 of 3176
 
 ## Per platform
 
@@ -87,7 +87,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1078.001 Default Accounts | [DET0465](https://attack.mitre.org/detectionstrategies/DET0465) Detection of Default Account Abuse Across Platforms | 5 | 2 |  | **0** | **0** |  |  |  |  | **0** | 22 |
 | T1078.002 Domain Accounts | [DET0210](https://attack.mitre.org/detectionstrategies/DET0210) Abuse of Domain Accounts | 24 | **0** | **0** | **0** |  |  |  |  |  |  | 28 |
 | T1078.003 Local Accounts | [DET0407](https://attack.mitre.org/detectionstrategies/DET0407) Detection of Local Account Abuse for Initial Access and Persistence | 9 | 7 | 13 |  |  |  |  |  |  |  | 28 |
-| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 202 | 36 | 11 | 140 | 264 |
+| T1078.004 Cloud Accounts | [DET0546](https://attack.mitre.org/detectionstrategies/DET0546) Detection of Abused or Compromised Cloud Accounts for Access and Persistence |  |  |  |  |  |  | 206 | 36 | 11 | 140 | 269 |
 | T1127 Trusted Developer Utilities Proxy Execution | [DET0172](https://attack.mitre.org/detectionstrategies/DET0172) Behavior-chain, platform-aware detection strategy for T1127 Trusted Developer Utilities Proxy Execution (Windows) | 45 |  |  |  |  |  |  |  |  |  | 55 |
 | T1127.001 MSBuild | [DET0556](https://attack.mitre.org/detectionstrategies/DET0556) Behavior-chain detection strategy for T1127.001 Trusted Developer Utilities Proxy Execution: MSBuild (Windows) | 19 |  |  |  |  |  |  |  |  |  | 21 |
 | T1127.002 ClickOnce | [DET0191](https://attack.mitre.org/detectionstrategies/DET0191) Behavior-chain detection strategy for T1127.002 Trusted Developer Utilities Proxy Execution: ClickOnce (Windows) | **0** |  |  |  |  |  |  |  |  |  | **0** |
@@ -266,11 +266,11 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 2151 |
+| platform+data component | 2155 |
 | platform | 268 |
 | data component | 22 |
-| technique only | 445 |
-| no strategy | 286 |
+| technique only | 446 |
+| no strategy | 285 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.
 - *platform*: the OS matches, but the log source is not one the analytic lists.

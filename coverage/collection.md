@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Collection.csv` and MITRE ATT&CK Ente
 
 - Detection strategies with at least one rule: **34 of 41**
 - Analytics (strategy x platform) with at least one rule: **79 of 115**
-- Rules that map to a Collection strategy: 496 of 505
+- Rules that map to a Collection strategy: 500 of 509
 
 ## Per platform
 
@@ -28,7 +28,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1005 Data from Local System | [DET0380](https://attack.mitre.org/detectionstrategies/DET0380) Detection of Local Data Collection Prior to Exfiltration | 25 | 27 | 15 | **0** | 1 |  |  |  | 62 |
 | T1025 Data from Removable Media | [DET0511](https://attack.mitre.org/detectionstrategies/DET0511) Detection of Data Access and Collection from Removable Media | 4 | 3 | 3 |  |  |  |  |  | 4 |
 | T1039 Data from Network Shared Drive | [DET0410](https://attack.mitre.org/detectionstrategies/DET0410) Detection Strategy for Data from Network Shared Drive | 8 | **0** | **0** |  |  |  |  |  | 14 |
-| T1056 Input Capture | [DET0102](https://attack.mitre.org/detectionstrategies/DET0102) Behavioral Detection of Input Capture Across Platforms | 2 | 2 | 3 |  | 2 |  |  |  | 9 |
+| T1056 Input Capture | [DET0102](https://attack.mitre.org/detectionstrategies/DET0102) Behavioral Detection of Input Capture Across Platforms | 2 | 2 | 4 |  | 2 |  |  |  | 10 |
 | T1056.001 Keylogging | [DET0089](https://attack.mitre.org/detectionstrategies/DET0089) Behavioral Detection of Keylogging Activity Across Platforms | 4 | 1 | **0** |  | **0** |  |  |  | 5 |
 | T1056.002 GUI Input Capture | [DET0521](https://attack.mitre.org/detectionstrategies/DET0521) Behavioral Detection of Spoofed GUI Credential Prompts | 4 | 2 | 4 |  |  |  |  |  | 9 |
 | T1056.003 Web Portal Capture | [DET0480](https://attack.mitre.org/detectionstrategies/DET0480) Detection of Credential Harvesting via Web Portal Modification | **0** | **0** | **0** |  |  |  |  |  | **0** |
@@ -53,7 +53,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1213.004 Customer Relationship Management Software | [DET0550](https://attack.mitre.org/detectionstrategies/DET0550) Detecting Suspicious Access to CRM Data in SaaS Environments |  |  |  |  |  |  | **0** |  | **0** |
 | T1213.005 Messaging Applications | [DET0567](https://attack.mitre.org/detectionstrategies/DET0567) Detecting Unauthorized Collection from Messaging Applications in SaaS and Office Environments |  |  |  |  |  |  | **0** | **0** | **0** |
 | T1213.006 Databases | [DET0242](https://attack.mitre.org/detectionstrategies/DET0242) Suspicious Database Access and Dump Activity Across Environments (T1213.006) | **0** | **0** | **0** |  |  | 2 | **0** |  | 2 |
-| T1530 Data from Cloud Storage | [DET0484](https://attack.mitre.org/detectionstrategies/DET0484) Multi-Platform Cloud Storage Exfiltration Behavior Chain |  |  |  |  |  | 56 | 9 | 6 | 79 |
+| T1530 Data from Cloud Storage | [DET0484](https://attack.mitre.org/detectionstrategies/DET0484) Multi-Platform Cloud Storage Exfiltration Behavior Chain |  |  |  |  |  | 59 | 9 | 6 | 82 |
 | T1557 Adversary-in-the-Middle | [DET0296](https://attack.mitre.org/detectionstrategies/DET0296) Detect Adversary-in-the-Middle via Network and Configuration Anomalies | 25 | 6 | 7 |  | 10 |  |  |  | 38 |
 | T1557.001 Name Resolution Poisoning and SMB Relay | [DET0462](https://attack.mitre.org/detectionstrategies/DET0462) Detect LLMNR/NBT-NS Poisoning and SMB Relay on Windows | 24 |  |  |  |  |  |  |  | 25 |
 | T1557.002 ARP Cache Poisoning | [DET0387](https://attack.mitre.org/detectionstrategies/DET0387) Detect ARP Cache Poisoning Across Linux, Windows, and macOS | 4 | 4 | 4 |  |  |  |  |  | 4 |
@@ -101,8 +101,8 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 276 |
-| platform | 96 |
+| platform+data component | 278 |
+| platform | 98 |
 | data component | 33 |
 | technique only | 98 |
 | no strategy | 2 |

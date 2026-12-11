@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Lateral Movement.csv` and MITRE ATT&C
 
 - Detection strategies with at least one rule: **23 of 23**
 - Analytics (strategy x platform) with at least one rule: **52 of 67**
-- Rules that map to a Lateral Movement strategy: 554 of 595
+- Rules that map to a Lateral Movement strategy: 558 of 599
 
 ## Per platform
 
@@ -39,10 +39,10 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1072 Software Deployment Tools | [DET0223](https://attack.mitre.org/detectionstrategies/DET0223) Detection of Adversary Abuse of Software Deployment Tools | 9 | 1 | 1 |  | **0** |  |  | 7 |  |  | 24 |
 | T1080 Taint Shared Content | [DET0471](https://attack.mitre.org/detectionstrategies/DET0471) Detection of Tainted Content Written to Shared Storage | 2 | **0** | **0** |  |  |  |  | 2 | **0** |  | 4 |
 | T1091 Replication Through Removable Media | [DET0301](https://attack.mitre.org/detectionstrategies/DET0301) Removable Media Execution Chain Detection via File and Process Activity | 9 |  |  |  |  |  |  |  |  |  | 9 |
-| T1210 Exploitation of Remote Services | [DET0118](https://attack.mitre.org/detectionstrategies/DET0118) Exploitation of Remote Services – multi-platform lateral movement detection | 28 | 16 | 11 | 6 |  |  |  |  |  |  | 50 |
+| T1210 Exploitation of Remote Services | [DET0118](https://attack.mitre.org/detectionstrategies/DET0118) Exploitation of Remote Services – multi-platform lateral movement detection | 30 | 18 | 13 | 6 |  |  |  |  |  |  | 52 |
 | T1534 Internal Spearphishing | [DET0054](https://attack.mitre.org/detectionstrategies/DET0054) Internal Spearphishing via Trusted Accounts | **0** | **0** | **0** |  |  |  |  | **0** | **0** |  | 2 |
 | T1550 Use Alternate Authentication Material | [DET0338](https://attack.mitre.org/detectionstrategies/DET0338) Behavioral Detection Strategy for Use Alternate Authentication Material (T1550) | 12 | 5 |  |  |  | 8 | 14 | 16 | **0** | 44 | 94 |
-| T1550.001 Application Access Token | [DET0185](https://attack.mitre.org/detectionstrategies/DET0185) Behavioral Detection Strategy for Use Alternate Authentication Material: Application Access Token (T1550.001) |  |  |  |  |  | 7 | 53 | 9 | **0** | 31 | 60 |
+| T1550.001 Application Access Token | [DET0185](https://attack.mitre.org/detectionstrategies/DET0185) Behavioral Detection Strategy for Use Alternate Authentication Material: Application Access Token (T1550.001) |  |  |  |  |  | 7 | 55 | 9 | **0** | 31 | 62 |
 | T1550.002 Pass the Hash | [DET0409](https://attack.mitre.org/detectionstrategies/DET0409) Detection Strategy for T1550.002 - Pass the Hash (Windows) | 13 |  |  |  |  |  |  |  |  |  | 15 |
 | T1550.003 Pass the Ticket | [DET0352](https://attack.mitre.org/detectionstrategies/DET0352) Detection Strategy for T1550.003 - Pass the Ticket (Windows) | 11 |  |  |  |  |  |  |  |  |  | 13 |
 | T1550.004 Web Session Cookie | [DET0074](https://attack.mitre.org/detectionstrategies/DET0074) Detect Use of Stolen Web Session Cookies Across Platforms |  |  |  |  |  |  | 2 | 1 | **0** |  | 8 |
@@ -74,7 +74,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 412 |
+| platform+data component | 416 |
 | platform | 55 |
 | data component | 38 |
 | technique only | 82 |

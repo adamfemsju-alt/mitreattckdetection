@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Defense Impairment.csv` and MITRE ATT
 
 - Detection strategies with at least one rule: **49 of 57**
 - Analytics (strategy x platform) with at least one rule: **75 of 111**
-- Rules that map to a Defense Impairment strategy: 1063 of 1089
+- Rules that map to a Defense Impairment strategy: 1068 of 1094
 
 ## Per platform
 
@@ -54,7 +54,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1556.009 Conditional Access Policies | [DET0030](https://attack.mitre.org/detectionstrategies/DET0030) Detect Conditional Access Policy Modification in Identity and Cloud Platforms |  |  |  |  |  |  | 6 |  |  | 5 | 13 |
 | T1578 Modify Cloud Compute Infrastructure | [DET0308](https://attack.mitre.org/detectionstrategies/DET0308) Detection Strategy for Modify Cloud Compute Infrastructure |  |  |  |  |  |  | 39 |  |  |  | 39 |
 | T1578.001 Create Snapshot | [DET0423](https://attack.mitre.org/detectionstrategies/DET0423) Detection Strategy for Modify Cloud Compute Infrastructure: Create Snapshot |  |  |  |  |  |  | 5 |  |  |  | 5 |
-| T1578.002 Create Cloud Instance | [DET0449](https://attack.mitre.org/detectionstrategies/DET0449) Detection Strategy for Modify Cloud Compute Infrastructure: Create Cloud Instance |  |  |  |  |  |  | 5 |  |  |  | 6 |
+| T1578.002 Create Cloud Instance | [DET0449](https://attack.mitre.org/detectionstrategies/DET0449) Detection Strategy for Modify Cloud Compute Infrastructure: Create Cloud Instance |  |  |  |  |  |  | 6 |  |  |  | 7 |
 | T1578.003 Delete Cloud Instance | [DET0084](https://attack.mitre.org/detectionstrategies/DET0084) Detection Strategy for Modify Cloud Compute Infrastructure: Delete Cloud Instance |  |  |  |  |  |  | 1 |  |  |  | 1 |
 | T1578.004 Revert Cloud Instance | [DET0337](https://attack.mitre.org/detectionstrategies/DET0337) Detection Strategy for Modify Cloud Compute Infrastructure: Revert Cloud Instance |  |  |  |  |  |  | 1 |  |  |  | 1 |
 | T1578.005 Modify Cloud Compute Configurations | [DET0492](https://attack.mitre.org/detectionstrategies/DET0492) Detection Strategy for Modify Cloud Compute Infrastructure: Modify Cloud Compute Configurations |  |  |  |  |  |  | 18 |  |  |  | 20 |
@@ -70,14 +70,14 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1666 Modify Cloud Resource Hierarchy | [DET0155](https://attack.mitre.org/detectionstrategies/DET0155) Detection Strategy for Modify Cloud Resource Hierarchy |  |  |  |  |  |  | 1 |  |  |  | 1 |
 | T1685 Disable or Modify Tools | [DET0497](https://attack.mitre.org/detectionstrategies/DET0497) Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms. | 136 | 108 | 103 | **0** | 2 | **0** | 7 |  |  |  | 285 |
 | T1685.001 Disable or Modify Windows Event Log | [DET0187](https://attack.mitre.org/detectionstrategies/DET0187) Detect Disabled Windows Event Log | 38 |  |  |  |  |  |  |  |  |  | 39 |
-| T1685.002 Disable or Modify Cloud Log | [DET0289](https://attack.mitre.org/detectionstrategies/DET0289) Detection Strategy for Disable or Modify Cloud Log |  |  |  |  |  |  | 3 | **0** | **0** | 1 | 22 |
+| T1685.002 Disable or Modify Cloud Log | [DET0289](https://attack.mitre.org/detectionstrategies/DET0289) Detection Strategy for Disable or Modify Cloud Log |  |  |  |  |  |  | 5 | **0** | **0** | 2 | 24 |
 | T1685.003 Modify or Spoof Tool UI | [DET0311](https://attack.mitre.org/detectionstrategies/DET0311) Detection for Spoofing Tool UI across OS Platforms | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1685.004 Disable or Modify Linux Audit System Log | [DET0062](https://attack.mitre.org/detectionstrategies/DET0062) Detection Strategy for Disable or Modify Linux Audit System Log |  | 6 |  |  |  |  |  |  |  |  | 6 |
 | T1685.005 Clear Windows Event Logs | [DET0532](https://attack.mitre.org/detectionstrategies/DET0532) Detection of Event Log Clearing on Windows via Behavioral Chain | 12 |  |  |  |  |  |  |  |  |  | 13 |
 | T1685.006 Clear Linux or Mac System Logs | [DET0520](https://attack.mitre.org/detectionstrategies/DET0520) Behavioral Detection of Log File Clearing on Linux and macOS |  | 3 | 1 |  |  |  |  |  |  |  | 4 |
 | T1685.007 Impair Autonomous Defenses | [DET0943](https://attack.mitre.org/detectionstrategies/DET0943) Adversarial Content Inducing Autonomous Defense Impairment |  |  |  |  |  |  |  | **0** |  |  | **0** |
 | T1686 Disable or Modify System Firewall | [DET0145](https://attack.mitre.org/detectionstrategies/DET0145) Detection of Disabled or Modified System Firewalls across OS Platforms. | 10 | 17 | 10 | **0** | **0** |  |  |  |  |  | 18 |
-| T1686.001 Cloud Firewall | [DET0424](https://attack.mitre.org/detectionstrategies/DET0424) Detection Strategy for Disable or Modify Cloud Firewall |  |  |  |  |  |  | 6 |  |  |  | 13 |
+| T1686.001 Cloud Firewall | [DET0424](https://attack.mitre.org/detectionstrategies/DET0424) Detection Strategy for Disable or Modify Cloud Firewall |  |  |  |  |  |  | 8 |  |  |  | 15 |
 | T1686.002 Network Device Firewall | [DET0306](https://attack.mitre.org/detectionstrategies/DET0306) Detection of Unauthorized Network Firewall Rule Modification |  |  |  |  | 2 |  |  |  |  |  | 2 |
 | T1686.003 Windows Host Firewall | [DET0901](https://attack.mitre.org/detectionstrategies/DET0901) Detect Windows Firewall | 19 |  |  |  |  |  |  |  |  |  | 19 |
 | T1687 Exploitation for Defense Impairment | [DET0900](https://attack.mitre.org/detectionstrategies/DET0900) Detection of Defense Impairment | **0** | **0** | **0** |  |  |  | **0** | **0** |  |  | **0** |
@@ -123,8 +123,8 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 714 |
-| platform | 192 |
+| platform+data component | 716 |
+| platform | 195 |
 | data component | 20 |
 | technique only | 138 |
 | no strategy | 25 |

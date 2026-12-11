@@ -3,8 +3,8 @@
 Built from `MITRE ATT&CK Detection Rules - Discovery.csv` and MITRE ATT&CK Enterprise v20.1 by `scripts/coverage.py`. Refreshed together with the rules CSV.
 
 - Detection strategies with at least one rule: **45 of 49**
-- Analytics (strategy x platform) with at least one rule: **128 of 175**
-- Rules that map to a Discovery strategy: 965 of 1010
+- Analytics (strategy x platform) with at least one rule: **129 of 175**
+- Rules that map to a Discovery strategy: 970 of 1015
 
 ## Per platform
 
@@ -16,7 +16,7 @@ Built from `MITRE ATT&CK Detection Rules - Discovery.csv` and MITRE ATT&CK Enter
 | ESXi | 1 of 14 | 13 |
 | Network Devices | 10 of 10 | 0 |
 | Containers | 2 of 2 | 0 |
-| IaaS | 13 of 14 | 1 |
+| IaaS | 14 of 14 | 0 |
 | SaaS | 5 of 6 | 1 |
 | Office Suite | 2 of 6 | 4 |
 | Identity Provider | 4 of 5 | 1 |
@@ -42,14 +42,14 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1069 Permission Groups Discovery | [DET0179](https://attack.mitre.org/detectionstrategies/DET0179) Behavioral Detection of Permission Groups Discovery | 22 | 9 | 6 |  |  |  |  |  |  |  | 49 |
 | T1069.001 Local Groups | [DET0114](https://attack.mitre.org/detectionstrategies/DET0114) Behavioral Detection of Local Group Enumeration Across OS Platforms | 32 | 17 | 16 |  |  |  |  |  |  |  | 38 |
 | T1069.002 Domain Groups | [DET0360](https://attack.mitre.org/detectionstrategies/DET0360) Behavioral Detection of Domain Group Discovery | 55 | 21 | 22 |  |  |  |  |  |  |  | 64 |
-| T1069.003 Cloud Groups | [DET0251](https://attack.mitre.org/detectionstrategies/DET0251) Behavioral Detection of Cloud Group Enumeration via API and CLI Access |  |  |  |  |  |  | 15 | 2 | **0** |  | 20 |
+| T1069.003 Cloud Groups | [DET0251](https://attack.mitre.org/detectionstrategies/DET0251) Behavioral Detection of Cloud Group Enumeration via API and CLI Access |  |  |  |  |  |  | 16 | 2 | **0** |  | 21 |
 | T1082 System Information Discovery | [DET0525](https://attack.mitre.org/detectionstrategies/DET0525) System Discovery via Native and Remote Utilities | 65 | 56 | 28 | **0** | 1 |  | 16 |  |  |  | 146 |
-| T1083 File and Directory Discovery | [DET0370](https://attack.mitre.org/detectionstrategies/DET0370) Recursive Enumeration of Files and Directories Across Privilege Contexts | 17 | 35 | 8 | **0** | 1 |  |  |  |  |  | 71 |
+| T1083 File and Directory Discovery | [DET0370](https://attack.mitre.org/detectionstrategies/DET0370) Recursive Enumeration of Files and Directories Across Privilege Contexts | 17 | 35 | 8 | **0** | 1 |  |  |  |  |  | 72 |
 | T1087 Account Discovery | [DET0587](https://attack.mitre.org/detectionstrategies/DET0587) Enumeration of User or Account Information Across Platforms | 41 | 8 | 5 | **0** |  |  | 23 | 7 | 3 | 13 | 91 |
 | T1087.001 Local Account | [DET0303](https://attack.mitre.org/detectionstrategies/DET0303) Local Account Enumeration Across Host Platforms | 34 | 18 | 16 | **0** |  |  |  |  |  |  | 46 |
 | T1087.002 Domain Account | [DET0129](https://attack.mitre.org/detectionstrategies/DET0129) Domain Account Enumeration Across Platforms | 72 | 28 | 29 |  |  |  |  |  |  |  | 80 |
 | T1087.003 Email Account | [DET0229](https://attack.mitre.org/detectionstrategies/DET0229) Enumeration of Global Address Lists via Email Account Discovery | 1 |  |  |  |  |  |  |  | **0** |  | 1 |
-| T1087.004 Cloud Account | [DET0386](https://attack.mitre.org/detectionstrategies/DET0386) Cloud Account Enumeration via API, CLI, and Scripting Interfaces |  |  |  |  |  |  | 23 | 2 | **0** | 17 | 30 |
+| T1087.004 Cloud Account | [DET0386](https://attack.mitre.org/detectionstrategies/DET0386) Cloud Account Enumeration via API, CLI, and Scripting Interfaces |  |  |  |  |  |  | 24 | 2 | **0** | 17 | 31 |
 | T1120 Peripheral Device Discovery | [DET0491](https://attack.mitre.org/detectionstrategies/DET0491) Peripheral Device Enumeration via System Utilities and API Calls | 5 | **0** | **0** |  |  |  |  |  |  |  | 6 |
 | T1124 System Time Discovery | [DET0151](https://attack.mitre.org/detectionstrategies/DET0151) Behavior-chain, platform-aware detection strategy for T1124 System Time Discovery | 4 | 1 | 1 | **0** | 1 |  |  |  |  |  | 6 |
 | T1135 Network Share Discovery | [DET0182](https://attack.mitre.org/detectionstrategies/DET0182) Behavior-chain detection for T1135 Network Share Discovery across Windows, Linux, and macOS | 20 | 9 | 8 |  |  |  |  |  |  |  | 26 |
@@ -61,11 +61,11 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1497.002 User Activity Based Checks | [DET0420](https://attack.mitre.org/detectionstrategies/DET0420) Detect User Activity Based Sandbox Evasion via Input & Artifact Probing | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1497.003 Time Based Checks | [DET0141](https://attack.mitre.org/detectionstrategies/DET0141) Detect Time-Based Evasion via Sleep, Timer Loops, and Delayed Execution | 4 | 3 | 3 |  |  |  |  |  |  |  | 4 |
 | T1518 Software Discovery | [DET0392](https://attack.mitre.org/detectionstrategies/DET0392) Multi-Platform Software Discovery Behavior Chain | 9 | 10 | 2 | **0** |  |  | 2 |  |  |  | 22 |
-| T1518.001 Security Software Discovery | [DET0016](https://attack.mitre.org/detectionstrategies/DET0016) Security Software Discovery Across Platforms | 11 | 2 | 4 |  |  |  |  |  |  |  | 22 |
+| T1518.001 Security Software Discovery | [DET0016](https://attack.mitre.org/detectionstrategies/DET0016) Security Software Discovery Across Platforms | 11 | 2 | 4 |  |  |  |  |  |  |  | 23 |
 | T1518.002 Backup Software Discovery | [DET0088](https://attack.mitre.org/detectionstrategies/DET0088) Backup Software Discovery via CLI, Registry, and Process Inspection (T1518.002) | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1526 Cloud Service Discovery | [DET0402](https://attack.mitre.org/detectionstrategies/DET0402) Detection Strategy for Cloud Service Discovery |  |  |  |  |  |  | 31 | 6 | 1 | 13 | 57 |
 | T1538 Cloud Service Dashboard | [DET0291](https://attack.mitre.org/detectionstrategies/DET0291) Detection of Cloud Service Dashboard Usage via GUI-Based Cloud Access |  |  |  |  |  |  | 2 | **0** | **0** | **0** | 3 |
-| T1580 Cloud Infrastructure Discovery | [DET0169](https://attack.mitre.org/detectionstrategies/DET0169) Detection Strategy for Cloud Infrastructure Discovery |  |  |  |  |  |  | 43 |  |  |  | 53 |
+| T1580 Cloud Infrastructure Discovery | [DET0169](https://attack.mitre.org/detectionstrategies/DET0169) Detection Strategy for Cloud Infrastructure Discovery |  |  |  |  |  |  | 44 |  |  |  | 55 |
 | T1613 Container and Resource Discovery | [DET0490](https://attack.mitre.org/detectionstrategies/DET0490) Detection Strategy for Container and Resource Discovery |  |  |  |  |  | 58 |  |  |  |  | 65 |
 | T1614 System Location Discovery | [DET0043](https://attack.mitre.org/detectionstrategies/DET0043) Detection Strategy for System Location Discovery | **0** | **0** | **0** |  |  |  | 2 |  |  |  | 2 |
 | T1614.001 System Language Discovery | [DET0565](https://attack.mitre.org/detectionstrategies/DET0565) Detection Strategy for System Language Discovery | 4 | **0** | **0** |  |  |  |  |  |  |  | 6 |
@@ -73,7 +73,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1619 Cloud Storage Object Discovery | [DET0578](https://attack.mitre.org/detectionstrategies/DET0578) Detection Strategy for Cloud Storage Object Discovery |  |  |  |  |  |  | 12 |  |  |  | 12 |
 | T1622 Debugger Evasion | [DET0371](https://attack.mitre.org/detectionstrategies/DET0371) Detection Strategy for Debugger Evasion (T1622) | 1 | **0** | **0** |  |  |  |  |  |  |  | 2 |
 | T1652 Device Driver Discovery | [DET0579](https://attack.mitre.org/detectionstrategies/DET0579) Detection Strategy for Device Driver Discovery | 1 | **0** | **0** |  |  |  |  |  |  |  | 1 |
-| T1654 Log Enumeration | [DET0255](https://attack.mitre.org/detectionstrategies/DET0255) Detection Strategy for Log Enumeration | 2 | 2 | 2 | **0** |  |  | **0** |  |  |  | 3 |
+| T1654 Log Enumeration | [DET0255](https://attack.mitre.org/detectionstrategies/DET0255) Detection Strategy for Log Enumeration | 2 | 2 | 2 | **0** |  |  | 1 |  |  |  | 4 |
 | T1673 Virtual Machine Discovery | [DET0199](https://attack.mitre.org/detectionstrategies/DET0199) Detection Strategy for Virtual Machine Discovery | 2 | 2 | 2 | **0** |  |  |  |  |  |  | 4 |
 | T1680 Local Storage Discovery | [DET0188](https://attack.mitre.org/detectionstrategies/DET0188) Local Storage Discovery via Drive Enumeration and Filesystem Probing | **0** | **0** | **0** | **0** |  |  |  |  |  |  | **0** |
 
@@ -109,7 +109,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 - [DET0565](https://attack.mitre.org/detectionstrategies/DET0565) T1614.001: Linux (AN1562), macOS (AN1563)
 - [DET0371](https://attack.mitre.org/detectionstrategies/DET0371) T1622: Linux (AN1046), macOS (AN1047)
 - [DET0579](https://attack.mitre.org/detectionstrategies/DET0579) T1652: Linux (AN1596), macOS (AN1597)
-- [DET0255](https://attack.mitre.org/detectionstrategies/DET0255) T1654: IaaS (AN0708), ESXi (AN0709)
+- [DET0255](https://attack.mitre.org/detectionstrategies/DET0255) T1654: ESXi (AN0709)
 - [DET0199](https://attack.mitre.org/detectionstrategies/DET0199) T1673: ESXi (AN0572)
 
 ## How rules were mapped
@@ -118,10 +118,10 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 635 |
-| platform | 156 |
-| data component | 38 |
-| technique only | 159 |
+| platform+data component | 636 |
+| platform | 158 |
+| data component | 39 |
+| technique only | 160 |
 | no strategy | 22 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.
@@ -129,3 +129,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 - *data component*: a network sensor (proxy, DNS, flow, ...) whose data the analytic uses.
 - *technique only*: the platform could not be tied to an analytic (e.g. cloud/SaaS or no OS given); the rule counts for the strategy only.
 - *no strategy*: the rule has no technique ID.
+
+Log source values that are not recognised (extend `LOG_SOURCE_RULES`):
+
+- ThreatDefence Agentic: `keyvault` (1)

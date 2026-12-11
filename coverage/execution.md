@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Execution.csv` and MITRE ATT&CK Enter
 
 - Detection strategies with at least one rule: **57 of 66**
 - Analytics (strategy x platform) with at least one rule: **101 of 127**
-- Rules that map to a Execution strategy: 2199 of 2373
+- Rules that map to a Execution strategy: 2202 of 2376
 
 ## Per platform
 
@@ -86,7 +86,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1609 Container Administration Command | [DET0065](https://attack.mitre.org/detectionstrategies/DET0065) Detection Strategy for Container Administration Command Abuse |  |  |  |  |  | 43 |  |  |  | 47 |
 | T1610 Deploy Container | [DET0249](https://attack.mitre.org/detectionstrategies/DET0249) Behavior-chain detection for T1610 Deploy Container across Docker & Kubernetes control/node planes |  |  |  |  |  | 36 |  |  |  | 53 |
 | T1648 Serverless Execution | [DET0374](https://attack.mitre.org/detectionstrategies/DET0374) Detection Strategy for Serverless Execution (T1648) |  |  |  |  |  |  | 12 | 3 | **0** | 12 |
-| T1651 Cloud Administration Command | [DET0545](https://attack.mitre.org/detectionstrategies/DET0545) Detection Strategy for Cloud Administration Command |  |  |  |  |  |  | 16 |  |  | 17 |
+| T1651 Cloud Administration Command | [DET0545](https://attack.mitre.org/detectionstrategies/DET0545) Detection Strategy for Cloud Administration Command |  |  |  |  |  |  | 19 |  |  | 20 |
 | T1674 Input Injection | [DET0568](https://attack.mitre.org/detectionstrategies/DET0568) Detection Strategy for Input Injection | **0** | **0** | **0** |  |  |  |  |  |  | **0** |
 | T1675 ESXi Administration Command | [DET0232](https://attack.mitre.org/detectionstrategies/DET0232) Detection Strategy for ESXi Administration Command |  |  |  | **0** |  |  |  |  |  | **0** |
 | T1677 Poisoned Pipeline Execution | [DET0533](https://attack.mitre.org/detectionstrategies/DET0533) Detection Strategy for Poisoned Pipeline Execution via SaaS CI/CD Workflows |  |  |  |  |  |  |  | **0** |  | **0** |
@@ -132,7 +132,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 | Mapping basis | Rules |
 |---|---|
 | platform+data component | 1695 |
-| platform | 218 |
+| platform | 221 |
 | data component | 77 |
 | technique only | 293 |
 | no strategy | 90 |

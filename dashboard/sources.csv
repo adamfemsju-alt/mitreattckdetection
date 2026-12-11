@@ -14,61 +14,61 @@ Initial Access,Elastic Detection Rules,402
 Initial Access,Panther Rules,140
 Initial Access,Sigma Rules,203
 Initial Access,Splunk Security Content,306
-Initial Access,ThreatDefence Agentic,45
+Initial Access,ThreatDefence Agentic,53
 Execution,Anvilogic Forge,403
 Execution,Elastic Detection Rules,629
 Execution,Panther Rules,42
 Execution,Sigma Rules,805
 Execution,Splunk Security Content,386
-Execution,ThreatDefence Agentic,108
+Execution,ThreatDefence Agentic,111
 Persistence,Anvilogic Forge,423
 Persistence,Elastic Detection Rules,810
 Persistence,Panther Rules,197
 Persistence,Sigma Rules,730
 Persistence,Splunk Security Content,516
-Persistence,ThreatDefence Agentic,34
+Persistence,ThreatDefence Agentic,47
 Privilege Escalation,Anvilogic Forge,405
 Privilege Escalation,Elastic Detection Rules,844
 Privilege Escalation,Panther Rules,181
 Privilege Escalation,Sigma Rules,658
 Privilege Escalation,Splunk Security Content,472
-Privilege Escalation,ThreatDefence Agentic,19
+Privilege Escalation,ThreatDefence Agentic,31
 Stealth,Anvilogic Forge,585
-Stealth,Elastic Detection Rules,994
+Stealth,Elastic Detection Rules,993
 Stealth,Panther Rules,209
 Stealth,Sigma Rules,951
 Stealth,Splunk Security Content,424
-Stealth,ThreatDefence Agentic,9
+Stealth,ThreatDefence Agentic,14
 Defense Impairment,Anvilogic Forge,104
 Defense Impairment,Elastic Detection Rules,198
 Defense Impairment,Panther Rules,43
 Defense Impairment,Sigma Rules,387
 Defense Impairment,Splunk Security Content,354
-Defense Impairment,ThreatDefence Agentic,3
+Defense Impairment,ThreatDefence Agentic,8
 Credential Access,Anvilogic Forge,210
-Credential Access,Elastic Detection Rules,396
+Credential Access,Elastic Detection Rules,397
 Credential Access,Panther Rules,113
 Credential Access,Sigma Rules,353
 Credential Access,Splunk Security Content,269
-Credential Access,ThreatDefence Agentic,24
+Credential Access,ThreatDefence Agentic,39
 Discovery,Anvilogic Forge,260
 Discovery,Elastic Detection Rules,227
 Discovery,Panther Rules,44
 Discovery,Sigma Rules,248
 Discovery,Splunk Security Content,212
-Discovery,ThreatDefence Agentic,19
+Discovery,ThreatDefence Agentic,24
 Lateral Movement,Anvilogic Forge,117
 Lateral Movement,Elastic Detection Rules,202
 Lateral Movement,Panther Rules,34
 Lateral Movement,Sigma Rules,145
-Lateral Movement,Splunk Security Content,94
-Lateral Movement,ThreatDefence Agentic,3
+Lateral Movement,Splunk Security Content,96
+Lateral Movement,ThreatDefence Agentic,5
 Collection,Anvilogic Forge,91
-Collection,Elastic Detection Rules,158
+Collection,Elastic Detection Rules,159
 Collection,Panther Rules,39
 Collection,Sigma Rules,110
 Collection,Splunk Security Content,99
-Collection,ThreatDefence Agentic,8
+Collection,ThreatDefence Agentic,11
 Command and Control,Anvilogic Forge,193
 Command and Control,Elastic Detection Rules,267
 Command and Control,Panther Rules,14
@@ -80,7 +80,7 @@ Exfiltration,Elastic Detection Rules,110
 Exfiltration,Panther Rules,52
 Exfiltration,Sigma Rules,77
 Exfiltration,Splunk Security Content,59
-Exfiltration,ThreatDefence Agentic,2
+Exfiltration,ThreatDefence Agentic,4
 Impact,Anvilogic Forge,42
 Impact,Elastic Detection Rules,154
 Impact,Panther Rules,74

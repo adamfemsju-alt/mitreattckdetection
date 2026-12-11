@@ -118,7 +118,7 @@ T1610,Deploy Container,DET0249,Behavior-chain detection for T1610 Deploy Contain
 T1648,Serverless Execution,DET0374,Detection Strategy for Serverless Execution (T1648),AN1053,IaaS,"Cloud Service Modification, Application Log Content",12,12,Anvilogic Forge: 1; Elastic Detection Rules: 11,Covered
 T1648,Serverless Execution,DET0374,Detection Strategy for Serverless Execution (T1648),AN1055,SaaS,"Cloud Service Modification, Application Log Content",3,12,Elastic Detection Rules: 3,Covered
 T1648,Serverless Execution,DET0374,Detection Strategy for Serverless Execution (T1648),AN1054,Office Suite,"Cloud Service Modification, Application Log Content",0,12,,Gap (strategy covered)
-T1651,Cloud Administration Command,DET0545,Detection Strategy for Cloud Administration Command,AN1502,IaaS,"Command Execution, Script Execution, Process Creation",16,17,Elastic Detection Rules: 14; Panther Rules: 2,Covered
+T1651,Cloud Administration Command,DET0545,Detection Strategy for Cloud Administration Command,AN1502,IaaS,"Command Execution, Script Execution, Process Creation",19,20,Elastic Detection Rules: 14; Panther Rules: 2; ThreatDefence Agentic: 3,Covered
 T1674,Input Injection,DET0568,Detection Strategy for Input Injection,AN1567,Windows,"Drive Creation, Process Creation, Command Execution",0,0,,Gap
 T1674,Input Injection,DET0568,Detection Strategy for Input Injection,AN1568,Linux,"Process Creation, Drive Creation",0,0,,Gap
 T1674,Input Injection,DET0568,Detection Strategy for Input Injection,AN1569,macOS,"Drive Creation, Script Execution",0,0,,Gap

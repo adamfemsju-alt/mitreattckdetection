@@ -1,16 +1,16 @@
 order,tactic,tactic_id,strategies,strategies_covered,analytics,analytics_covered,rules,rules_mapped
 1,Reconnaissance,TA0043,46,22,46,6,188,182
 2,Resource Development,TA0042,51,24,51,0,209,206
-3,Initial Access,TA0001,22,18,86,60,1297,1283
-4,Execution,TA0002,66,57,127,101,2373,2199
-5,Persistence,TA0003,113,103,253,192,2710,2479
-6,Privilege Escalation,TA0004,96,90,177,150,2579,2402
-7,Stealth,TA0005,151,110,346,202,3172,2579
-8,Defense Impairment,TA0112,57,49,111,75,1089,1063
-9,Credential Access,TA0006,68,61,201,148,1365,1318
-10,Discovery,TA0007,49,45,175,128,1010,965
-11,Lateral Movement,TA0008,23,23,67,52,595,554
-12,Collection,TA0009,41,34,115,79,505,496
+3,Initial Access,TA0001,22,18,86,60,1305,1291
+4,Execution,TA0002,66,57,127,101,2376,2202
+5,Persistence,TA0003,113,103,253,192,2723,2492
+6,Privilege Escalation,TA0004,96,90,177,150,2591,2414
+7,Stealth,TA0005,151,110,346,202,3176,2584
+8,Defense Impairment,TA0112,57,49,111,75,1094,1068
+9,Credential Access,TA0006,68,61,201,148,1381,1334
+10,Discovery,TA0007,49,45,175,129,1015,970
+11,Lateral Movement,TA0008,23,23,67,52,599,558
+12,Collection,TA0009,41,34,115,79,509,500
 13,Command and Control,TA0011,45,32,184,123,920,881
-14,Exfiltration,TA0010,20,18,73,52,371,342
+14,Exfiltration,TA0010,20,18,73,52,373,344
 15,Impact,TA0040,33,28,130,68,534,472

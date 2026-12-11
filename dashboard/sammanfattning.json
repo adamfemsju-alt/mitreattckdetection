@@ -1,55 +1,124 @@
 {
-  "date": "2026-12-10",
-  "period": "2026-12-10",
-  "subject": "Detektionsregler: 6 nya, 0 ändrade, 0 borttagna (2026-12-10)",
-  "new": 6,
-  "changed": 0,
-  "removed": 0,
-  "as_of": "2026-12-10 06:17 UTC",
+  "date": "2026-12-11",
+  "period": "2026-12-11",
+  "subject": "Detektionsregler: 47 nya, 3 ändrade, 1 borttagna (2026-12-11)",
+  "new": 47,
+  "changed": 3,
+  "removed": 1,
+  "as_of": "2026-12-11 06:09 UTC",
   "warnings": [],
   "top": [
-    "Agera i dag: 5 regler med Critical/High att testa och aktivera, t.ex. Potential NemesIIS ASP.NET Remote Code Execution Attempt (CVE-2026-142748), CLPZ Kit URI Markers in Web Server Logs, CLPZ Kit User Agents in Web Server Logs."
+    "Agera i dag: 18 regler med Critical/High att testa och aktivera, t.ex. AWS Role Assumption Spray, AWS Root User Activity, Cloud Metadata or Loopback Address in a Request Parameter.",
+    "Borttagna: 1 regel finns inte längre i källan. Kontrollera om ni har den driftsatt."
   ],
   "actions": [
     {
       "action": "Agera i dag",
-      "count": 5,
+      "count": 18,
       "help": "Nya regler med Critical/High, eller regler som höjts till Critical/High. Testa mot egna loggar och aktivera."
     },
     {
       "action": "Granska i veckan",
-      "count": 1,
+      "count": 28,
       "help": "Nya Medium-regler och regler utan allvarlighetsgrad, ändrad titel, teknik eller allvar, samt borttagna regler. Kontrollera om ni använder dem."
+    },
+    {
+      "action": "Logga",
+      "count": 5,
+      "help": "Nya Low/Info-regler. Kan aktiveras som loggning utan larm."
     }
   ],
   "tactics": [
     {
       "id": "TA0043",
       "name": "Reconnaissance",
-      "new": 2,
-      "changed": 0,
+      "new": 0,
+      "changed": 1,
       "removed": 0
     },
     {
       "id": "TA0001",
       "name": "Initial Access",
-      "new": 3,
-      "changed": 0,
+      "new": 8,
+      "changed": 1,
       "removed": 0
     },
     {
       "id": "TA0002",
       "name": "Execution",
-      "new": 1,
+      "new": 3,
+      "changed": 0,
+      "removed": 0
+    },
+    {
+      "id": "TA0003",
+      "name": "Persistence",
+      "new": 13,
+      "changed": 2,
+      "removed": 0
+    },
+    {
+      "id": "TA0004",
+      "name": "Privilege Escalation",
+      "new": 12,
+      "changed": 2,
+      "removed": 0
+    },
+    {
+      "id": "TA0005",
+      "name": "Stealth",
+      "new": 5,
       "changed": 0,
       "removed": 0
     },
     {
       "id": "TA0112",
       "name": "Defense Impairment",
-      "new": 1,
+      "new": 5,
       "changed": 0,
       "removed": 0
+    },
+    {
+      "id": "TA0006",
+      "name": "Credential Access",
+      "new": 15,
+      "changed": 2,
+      "removed": 0
+    },
+    {
+      "id": "TA0007",
+      "name": "Discovery",
+      "new": 5,
+      "changed": 1,
+      "removed": 0
+    },
+    {
+      "id": "TA0008",
+      "name": "Lateral Movement",
+      "new": 4,
+      "changed": 0,
+      "removed": 0
+    },
+    {
+      "id": "TA0009",
+      "name": "Collection",
+      "new": 3,
+      "changed": 1,
+      "removed": 0
+    },
+    {
+      "id": "TA0010",
+      "name": "Exfiltration",
+      "new": 2,
+      "changed": 0,
+      "removed": 0
+    },
+    {
+      "id": "",
+      "name": "Saknar giltig teknik-ID",
+      "new": 0,
+      "changed": 0,
+      "removed": 1
     }
   ],
   "gained": [],

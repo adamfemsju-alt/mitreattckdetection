@@ -56,20 +56,20 @@ T1069.001,Local Groups,DET0114,Behavioral Detection of Local Group Enumeration A
 T1069.002,Domain Groups,DET0360,Behavioral Detection of Domain Group Discovery,AN1025,Windows,"Process Creation, Command Execution",55,64,Anvilogic Forge: 14; Elastic Detection Rules: 6; Sigma Rules: 14; Splunk Security Content: 21,Covered
 T1069.002,Domain Groups,DET0360,Behavioral Detection of Domain Group Discovery,AN1026,Linux,"Process Creation, Command Execution, Network Traffic Content",21,64,Splunk Security Content: 21,Covered
 T1069.002,Domain Groups,DET0360,Behavioral Detection of Domain Group Discovery,AN1027,macOS,Process Creation,22,64,Elastic Detection Rules: 1; Splunk Security Content: 21,Covered
-T1069.003,Cloud Groups,DET0251,Behavioral Detection of Cloud Group Enumeration via API and CLI Access,AN0695,IaaS,Group Enumeration,15,20,Anvilogic Forge: 3; Elastic Detection Rules: 12,Covered
-T1069.003,Cloud Groups,DET0251,Behavioral Detection of Cloud Group Enumeration via API and CLI Access,AN0697,SaaS,Group Enumeration,2,20,Elastic Detection Rules: 2,Covered
-T1069.003,Cloud Groups,DET0251,Behavioral Detection of Cloud Group Enumeration via API and CLI Access,AN0696,Office Suite,"Command Execution, Group Metadata",0,20,,Gap (strategy covered)
+T1069.003,Cloud Groups,DET0251,Behavioral Detection of Cloud Group Enumeration via API and CLI Access,AN0695,IaaS,Group Enumeration,16,21,Anvilogic Forge: 3; Elastic Detection Rules: 12; ThreatDefence Agentic: 1,Covered
+T1069.003,Cloud Groups,DET0251,Behavioral Detection of Cloud Group Enumeration via API and CLI Access,AN0697,SaaS,Group Enumeration,2,21,Elastic Detection Rules: 2,Covered
+T1069.003,Cloud Groups,DET0251,Behavioral Detection of Cloud Group Enumeration via API and CLI Access,AN0696,Office Suite,"Command Execution, Group Metadata",0,21,,Gap (strategy covered)
 T1082,System Information Discovery,DET0525,System Discovery via Native and Remote Utilities,AN1452,Windows,"Process Creation, Command Execution, Windows Registry Key Modification",65,146,Anvilogic Forge: 23; Elastic Detection Rules: 12; Sigma Rules: 15; Splunk Security Content: 15,Covered
 T1082,System Information Discovery,DET0525,System Discovery via Native and Remote Utilities,AN1453,Linux,Process Creation,56,146,Anvilogic Forge: 2; Elastic Detection Rules: 29; Sigma Rules: 9; Splunk Security Content: 15; ThreatDefence Agentic: 1,Covered
 T1082,System Information Discovery,DET0525,System Discovery via Native and Remote Utilities,AN1454,macOS,Command Execution,28,146,Elastic Detection Rules: 9; Sigma Rules: 4; Splunk Security Content: 15,Covered
 T1082,System Information Discovery,DET0525,System Discovery via Native and Remote Utilities,AN1455,ESXi,Command Execution,0,146,,Gap (strategy covered)
 T1082,System Information Discovery,DET0525,System Discovery via Native and Remote Utilities,AN1457,Network Devices,Command Execution,1,146,Sigma Rules: 1,Covered
 T1082,System Information Discovery,DET0525,System Discovery via Native and Remote Utilities,AN1456,IaaS,Instance Enumeration,16,146,Anvilogic Forge: 13; Elastic Detection Rules: 3,Covered
-T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,AN1040,Windows,"Process Creation, File Creation",17,71,Anvilogic Forge: 6; Sigma Rules: 7; Splunk Security Content: 4,Covered
-T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,AN1041,Linux,"Process Creation, File Access",35,71,Anvilogic Forge: 1; Elastic Detection Rules: 19; Sigma Rules: 11; Splunk Security Content: 4,Covered
-T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,AN1042,macOS,"Process Creation, File Access",8,71,Elastic Detection Rules: 2; Sigma Rules: 2; Splunk Security Content: 4,Covered
-T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,AN1043,ESXi,"Command Execution, File Access",0,71,,Gap (strategy covered)
-T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,AN1044,Network Devices,Command Execution,1,71,Sigma Rules: 1,Covered
+T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,AN1040,Windows,"Process Creation, File Creation",17,72,Anvilogic Forge: 6; Sigma Rules: 7; Splunk Security Content: 4,Covered
+T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,AN1041,Linux,"Process Creation, File Access",35,72,Anvilogic Forge: 1; Elastic Detection Rules: 19; Sigma Rules: 11; Splunk Security Content: 4,Covered
+T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,AN1042,macOS,"Process Creation, File Access",8,72,Elastic Detection Rules: 2; Sigma Rules: 2; Splunk Security Content: 4,Covered
+T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,AN1043,ESXi,"Command Execution, File Access",0,72,,Gap (strategy covered)
+T1083,File and Directory Discovery,DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,AN1044,Network Devices,Command Execution,1,72,Sigma Rules: 1,Covered
 T1087,Account Discovery,DET0587,Enumeration of User or Account Information Across Platforms,AN1612,Windows,"Process Creation, Group Enumeration",41,91,Anvilogic Forge: 12; Elastic Detection Rules: 11; Sigma Rules: 14; Splunk Security Content: 4,Covered
 T1087,Account Discovery,DET0587,Enumeration of User or Account Information Across Platforms,AN1613,Linux,"File Access, Process Creation",8,91,Anvilogic Forge: 1; Elastic Detection Rules: 3; Splunk Security Content: 4,Covered
 T1087,Account Discovery,DET0587,Enumeration of User or Account Information Across Platforms,AN1614,macOS,"Process Creation, User Account Metadata",5,91,Elastic Detection Rules: 1; Splunk Security Content: 4,Covered
@@ -87,10 +87,10 @@ T1087.002,Domain Account,DET0129,Domain Account Enumeration Across Platforms,AN0
 T1087.002,Domain Account,DET0129,Domain Account Enumeration Across Platforms,AN0365,macOS,"Process Creation, Command Execution",29,80,Elastic Detection Rules: 1; Splunk Security Content: 28,Covered
 T1087.003,Email Account,DET0229,Enumeration of Global Address Lists via Email Account Discovery,AN0641,Windows,"Command Execution, Process Creation",1,1,Anvilogic Forge: 1,Covered
 T1087.003,Email Account,DET0229,Enumeration of Global Address Lists via Email Account Discovery,AN0642,Office Suite,"User Account Metadata, Application Log Content, User Account Authentication",0,1,,Gap (strategy covered)
-T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",AN1088,IaaS,"User Account Authentication, User Account Metadata",23,30,Anvilogic Forge: 3; Elastic Detection Rules: 16; Panther Rules: 2; Sigma Rules: 2,Covered
-T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",AN1090,SaaS,"User Account Metadata, Application Log Content",2,30,Elastic Detection Rules: 2,Covered
-T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",AN1089,Office Suite,"Command Execution, User Account Metadata",0,30,,Gap (strategy covered)
-T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",AN1087,Identity Provider,"User Account Metadata, User Account Authentication, Command Execution",17,30,Elastic Detection Rules: 12; Sigma Rules: 1; Splunk Security Content: 4,Covered
+T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",AN1088,IaaS,"User Account Authentication, User Account Metadata",24,31,Anvilogic Forge: 3; Elastic Detection Rules: 16; Panther Rules: 2; Sigma Rules: 2; ThreatDefence Agentic: 1,Covered
+T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",AN1090,SaaS,"User Account Metadata, Application Log Content",2,31,Elastic Detection Rules: 2,Covered
+T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",AN1089,Office Suite,"Command Execution, User Account Metadata",0,31,,Gap (strategy covered)
+T1087.004,Cloud Account,DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",AN1087,Identity Provider,"User Account Metadata, User Account Authentication, Command Execution",17,31,Elastic Detection Rules: 12; Sigma Rules: 1; Splunk Security Content: 4,Covered
 T1120,Peripheral Device Discovery,DET0491,Peripheral Device Enumeration via System Utilities and API Calls,AN1353,Windows,"Process Creation, Process Access",5,6,Anvilogic Forge: 1; Elastic Detection Rules: 2; Sigma Rules: 2,Covered
 T1120,Peripheral Device Discovery,DET0491,Peripheral Device Enumeration via System Utilities and API Calls,AN1354,Linux,"Process Creation, File Access, Drive Access",0,6,,Gap (strategy covered)
 T1120,Peripheral Device Discovery,DET0491,Peripheral Device Enumeration via System Utilities and API Calls,AN1355,macOS,"Process Creation, Drive Access",0,6,,Gap (strategy covered)
@@ -130,9 +130,9 @@ T1518,Software Discovery,DET0392,Multi-Platform Software Discovery Behavior Chai
 T1518,Software Discovery,DET0392,Multi-Platform Software Discovery Behavior Chain,AN1102,macOS,"Process Creation, Command Execution",2,22,Elastic Detection Rules: 1; Splunk Security Content: 1,Covered
 T1518,Software Discovery,DET0392,Multi-Platform Software Discovery Behavior Chain,AN1104,ESXi,"Command Execution, Application Log Content",0,22,,Gap (strategy covered)
 T1518,Software Discovery,DET0392,Multi-Platform Software Discovery Behavior Chain,AN1103,IaaS,"Cloud Service Enumeration, Command Execution",2,22,Elastic Detection Rules: 1; Panther Rules: 1,Covered
-T1518.001,Security Software Discovery,DET0016,Security Software Discovery Across Platforms,AN0048,Windows,"Process Creation, Module Load",11,22,Anvilogic Forge: 6; Sigma Rules: 4; ThreatDefence Agentic: 1,Covered
-T1518.001,Security Software Discovery,DET0016,Security Software Discovery Across Platforms,AN0049,Linux,Process Creation,2,22,Elastic Detection Rules: 1; Sigma Rules: 1,Covered
-T1518.001,Security Software Discovery,DET0016,Security Software Discovery Across Platforms,AN0050,macOS,"Command Execution, Process Creation",4,22,Elastic Detection Rules: 1; Sigma Rules: 3,Covered
+T1518.001,Security Software Discovery,DET0016,Security Software Discovery Across Platforms,AN0048,Windows,"Process Creation, Module Load",11,23,Anvilogic Forge: 6; Sigma Rules: 4; ThreatDefence Agentic: 1,Covered
+T1518.001,Security Software Discovery,DET0016,Security Software Discovery Across Platforms,AN0049,Linux,Process Creation,2,23,Elastic Detection Rules: 1; Sigma Rules: 1,Covered
+T1518.001,Security Software Discovery,DET0016,Security Software Discovery Across Platforms,AN0050,macOS,"Command Execution, Process Creation",4,23,Elastic Detection Rules: 1; Sigma Rules: 3,Covered
 T1518.002,Backup Software Discovery,DET0088,"Backup Software Discovery via CLI, Registry, and Process Inspection (T1518.002)",AN0240,Windows,"Process Creation, Windows Registry Key Modification, File Creation",0,0,,Gap
 T1518.002,Backup Software Discovery,DET0088,"Backup Software Discovery via CLI, Registry, and Process Inspection (T1518.002)",AN0241,Linux,"Process Creation, File Access",0,0,,Gap
 T1518.002,Backup Software Discovery,DET0088,"Backup Software Discovery via CLI, Registry, and Process Inspection (T1518.002)",AN0242,macOS,"Process Creation, File Access",0,0,,Gap
@@ -144,7 +144,7 @@ T1538,Cloud Service Dashboard,DET0291,Detection of Cloud Service Dashboard Usage
 T1538,Cloud Service Dashboard,DET0291,Detection of Cloud Service Dashboard Usage via GUI-Based Cloud Access,AN0811,SaaS,"Logon Session Creation, User Account Authentication, Application Log Content",0,3,,Gap (strategy covered)
 T1538,Cloud Service Dashboard,DET0291,Detection of Cloud Service Dashboard Usage via GUI-Based Cloud Access,AN0810,Office Suite,"User Account Authentication, Logon Session Creation, Application Log Content",0,3,,Gap (strategy covered)
 T1538,Cloud Service Dashboard,DET0291,Detection of Cloud Service Dashboard Usage via GUI-Based Cloud Access,AN0809,Identity Provider,"User Account Authentication, Logon Session Creation, Application Log Content",0,3,,Gap (strategy covered)
-T1580,Cloud Infrastructure Discovery,DET0169,Detection Strategy for Cloud Infrastructure Discovery,AN0481,IaaS,"Instance Metadata, Cloud Storage Enumeration, Instance Enumeration",43,53,Anvilogic Forge: 11; Elastic Detection Rules: 25; Panther Rules: 2; Sigma Rules: 1; ThreatDefence Agentic: 4,Covered
+T1580,Cloud Infrastructure Discovery,DET0169,Detection Strategy for Cloud Infrastructure Discovery,AN0481,IaaS,"Instance Metadata, Cloud Storage Enumeration, Instance Enumeration",44,55,Anvilogic Forge: 11; Elastic Detection Rules: 25; Panther Rules: 2; Sigma Rules: 1; ThreatDefence Agentic: 5,Covered
 T1613,Container and Resource Discovery,DET0490,Detection Strategy for Container and Resource Discovery,AN1352,Containers,"Pod Enumeration, Container Enumeration",58,65,Elastic Detection Rules: 54; Panther Rules: 3; Sigma Rules: 1,Covered
 T1614,System Location Discovery,DET0043,Detection Strategy for System Location Discovery,AN0119,Windows,"Process Creation, OS API Execution",0,2,,Gap (strategy covered)
 T1614,System Location Discovery,DET0043,Detection Strategy for System Location Discovery,AN0120,Linux,"Command Execution, Process Creation",0,2,,Gap (strategy covered)
@@ -161,11 +161,11 @@ T1622,Debugger Evasion,DET0371,Detection Strategy for Debugger Evasion (T1622),A
 T1652,Device Driver Discovery,DET0579,Detection Strategy for Device Driver Discovery,AN1595,Windows,"Process Creation, Windows Registry Key Modification",1,1,Panther Rules: 1,Covered
 T1652,Device Driver Discovery,DET0579,Detection Strategy for Device Driver Discovery,AN1596,Linux,"Command Execution, File Access",0,1,,Gap (strategy covered)
 T1652,Device Driver Discovery,DET0579,Detection Strategy for Device Driver Discovery,AN1597,macOS,"Process Creation, File Access",0,1,,Gap (strategy covered)
-T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,AN0705,Windows,"Process Creation, File Access",2,3,Splunk Security Content: 2,Covered
-T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,AN0706,Linux,"Command Execution, File Access",2,3,Splunk Security Content: 2,Covered
-T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,AN0707,macOS,"Command Execution, File Access",2,3,Splunk Security Content: 2,Covered
-T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,AN0709,ESXi,"Command Execution, File Access",0,3,,Gap (strategy covered)
-T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,AN0708,IaaS,"Command Execution, File Access",0,3,,Gap (strategy covered)
+T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,AN0705,Windows,"Process Creation, File Access",2,4,Splunk Security Content: 2,Covered
+T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,AN0706,Linux,"Command Execution, File Access",2,4,Splunk Security Content: 2,Covered
+T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,AN0707,macOS,"Command Execution, File Access",2,4,Splunk Security Content: 2,Covered
+T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,AN0709,ESXi,"Command Execution, File Access",0,4,,Gap (strategy covered)
+T1654,Log Enumeration,DET0255,Detection Strategy for Log Enumeration,AN0708,IaaS,"Command Execution, File Access",1,4,ThreatDefence Agentic: 1,Covered
 T1673,Virtual Machine Discovery,DET0199,Detection Strategy for Virtual Machine Discovery,AN0574,Windows,Process Creation,2,4,Splunk Security Content: 2,Covered
 T1673,Virtual Machine Discovery,DET0199,Detection Strategy for Virtual Machine Discovery,AN0573,Linux,Command Execution,2,4,Splunk Security Content: 2,Covered
 T1673,Virtual Machine Discovery,DET0199,Detection Strategy for Virtual Machine Discovery,AN0575,macOS,Process Creation,2,4,Splunk Security Content: 2,Covered
