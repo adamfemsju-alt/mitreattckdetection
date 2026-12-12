@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Persistence.csv` and MITRE ATT&CK Ent
 
 - Detection strategies with at least one rule: **103 of 113**
 - Analytics (strategy x platform) with at least one rule: **192 of 253**
-- Rules that map to a Persistence strategy: 2492 of 2723
+- Rules that map to a Persistence strategy: 2496 of 2727
 
 ## Per platform
 
@@ -33,9 +33,9 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1037.003 Network Logon Script | [DET0367](https://attack.mitre.org/detectionstrategies/DET0367) Detect Network Logon Script Abuse via Multi-Event Correlation on Windows | **0** |  |  |  |  |  |  |  |  |  | **0** |
 | T1037.004 RC Scripts | [DET0237](https://attack.mitre.org/detectionstrategies/DET0237) Detection Strategy for Boot or Logon Initialization Scripts: RC Scripts |  | 13 | 2 | **0** | **0** |  |  |  |  |  | 15 |
 | T1037.005 Startup Items | [DET0429](https://attack.mitre.org/detectionstrategies/DET0429) Detect Modification of macOS Startup Items |  |  | 3 |  |  |  |  |  |  |  | 3 |
-| T1053 Scheduled Task/Job | [DET0094](https://attack.mitre.org/detectionstrategies/DET0094) Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse | 41 | 22 | 11 | **0** |  | 6 |  |  |  |  | 71 |
+| T1053 Scheduled Task/Job | [DET0094](https://attack.mitre.org/detectionstrategies/DET0094) Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse | 41 | 23 | 11 | **0** |  | 6 |  |  |  |  | 72 |
 | T1053.002 At | [DET0333](https://attack.mitre.org/detectionstrategies/DET0333) Cross-Platform Detection of Scheduled Task/Job Abuse via `at` Utility | 7 | 10 | 4 |  |  |  |  |  |  |  | 18 |
-| T1053.003 Cron | [DET0290](https://attack.mitre.org/detectionstrategies/DET0290) Cross-Platform Detection of Cron Job Abuse for Persistence and Execution |  | 24 | 4 | **0** |  |  |  |  |  |  | 37 |
+| T1053.003 Cron | [DET0290](https://attack.mitre.org/detectionstrategies/DET0290) Cross-Platform Detection of Cron Job Abuse for Persistence and Execution |  | 25 | 4 | **0** |  |  |  |  |  |  | 38 |
 | T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 97 |  |  |  |  |  |  |  |  |  | 102 |
 | T1053.006 Systemd Timers | [DET0231](https://attack.mitre.org/detectionstrategies/DET0231) Behavioral Detection of Systemd Timer Abuse for Scheduled Execution |  | 6 |  |  |  |  |  |  |  |  | 6 |
 | T1053.007 Container Orchestration Job | [DET0206](https://attack.mitre.org/detectionstrategies/DET0206) Detection of Malicious Kubernetes CronJob Scheduling |  |  |  |  |  | 4 |  |  |  |  | 5 |
@@ -65,8 +65,8 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1137.004 Outlook Home Page | [DET0177](https://attack.mitre.org/detectionstrategies/DET0177) Detect Persistence via Outlook Home Page Exploitation | 1 |  |  |  |  |  |  |  | **0** |  | 1 |
 | T1137.005 Outlook Rules | [DET0095](https://attack.mitre.org/detectionstrategies/DET0095) Detect Persistence via Malicious Outlook Rules | **0** |  |  |  |  |  |  |  | 3 |  | 4 |
 | T1137.006 Add-ins | [DET0050](https://attack.mitre.org/detectionstrategies/DET0050) Detect Persistence via Malicious Office Add-ins | 6 |  |  |  |  |  |  |  | **0** |  | 6 |
-| T1176 Software Extensions | [DET0092](https://attack.mitre.org/detectionstrategies/DET0092) Detection of Malicious or Unauthorized Software Extensions | 6 | 3 | 5 |  |  |  |  |  |  |  | 10 |
-| T1176.001 Browser Extensions | [DET0044](https://attack.mitre.org/detectionstrategies/DET0044) Detecting Malicious Browser Extensions Across Platforms | 7 | 4 | 5 |  |  |  |  |  |  |  | 8 |
+| T1176 Software Extensions | [DET0092](https://attack.mitre.org/detectionstrategies/DET0092) Detection of Malicious or Unauthorized Software Extensions | 6 | 4 | 5 |  |  |  |  |  |  |  | 11 |
+| T1176.001 Browser Extensions | [DET0044](https://attack.mitre.org/detectionstrategies/DET0044) Detecting Malicious Browser Extensions Across Platforms | 7 | 5 | 5 |  |  |  |  |  |  |  | 9 |
 | T1176.002 IDE Extensions | [DET0561](https://attack.mitre.org/detectionstrategies/DET0561) Detect malicious IDE extension install/usage and IDE tunneling | 3 | 2 | 3 |  |  |  |  |  |  |  | 3 |
 | T1197 BITS Jobs | [DET0098](https://attack.mitre.org/detectionstrategies/DET0098) Detect abuse of Windows BITS Jobs for download, execution and persistence | 29 |  |  |  |  |  |  |  |  |  | 31 |
 | T1205 Traffic Signaling | [DET0524](https://attack.mitre.org/detectionstrategies/DET0524) Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205 | **0** | 2 | **0** |  | **0** |  |  |  |  |  | 2 |
@@ -86,9 +86,9 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1542.003 Bootkit | [DET0150](https://attack.mitre.org/detectionstrategies/DET0150) Detection Strategy for File Creation or Modification of Boot Files | 4 | 1 |  |  |  |  |  |  |  |  | 5 |
 | T1542.004 ROMMONkit | [DET0175](https://attack.mitre.org/detectionstrategies/DET0175) Detection Strategy for T1542.004 Pre-OS Boot: ROMMONkit |  |  |  |  | **0** |  |  |  |  |  | **0** |
 | T1542.005 TFTP Boot | [DET0582](https://attack.mitre.org/detectionstrategies/DET0582) Detection Strategy for T1542.005 Pre-OS Boot: TFTP Boot |  |  |  |  | 1 |  |  |  |  |  | 1 |
-| T1543 Create or Modify System Process | [DET0571](https://attack.mitre.org/detectionstrategies/DET0571) Detection of System Process Creation or Modification Across Platforms | 47 | 62 | 24 |  |  | 3 |  |  |  |  | 114 |
+| T1543 Create or Modify System Process | [DET0571](https://attack.mitre.org/detectionstrategies/DET0571) Detection of System Process Creation or Modification Across Platforms | 47 | 63 | 24 |  |  | 3 |  |  |  |  | 115 |
 | T1543.001 Launch Agent | [DET0434](https://attack.mitre.org/detectionstrategies/DET0434) Detection of Launch Agent Creation or Modification on macOS |  |  | 14 |  |  |  |  |  |  |  | 14 |
-| T1543.002 Systemd Service | [DET0253](https://attack.mitre.org/detectionstrategies/DET0253) Detection of Systemd Service Creation or Modification on Linux |  | 18 |  |  |  |  |  |  |  |  | 18 |
+| T1543.002 Systemd Service | [DET0253](https://attack.mitre.org/detectionstrategies/DET0253) Detection of Systemd Service Creation or Modification on Linux |  | 19 |  |  |  |  |  |  |  |  | 19 |
 | T1543.003 Windows Service | [DET0552](https://attack.mitre.org/detectionstrategies/DET0552) Detection of Windows Service Creation or Modification | 83 |  |  |  |  |  |  |  |  |  | 85 |
 | T1543.004 Launch Daemon | [DET0401](https://attack.mitre.org/detectionstrategies/DET0401) Detection Strategy for Launch Daemon Creation or Modification (macOS) |  |  | 10 |  |  |  |  |  |  |  | 11 |
 | T1543.005 Container Service | [DET0473](https://attack.mitre.org/detectionstrategies/DET0473) Detect persistent or elevated container services via container runtime or cluster manipulation |  |  |  |  |  | 2 |  |  |  |  | 2 |
@@ -130,7 +130,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1556 Modify Authentication Process | [DET0104](https://attack.mitre.org/detectionstrategies/DET0104) Detect Modification of Authentication Processes Across Platforms | 10 | 14 | 1 |  |  |  | 38 |  |  | 57 | 111 |
 | T1556.001 Domain Controller Authentication | [DET0271](https://attack.mitre.org/detectionstrategies/DET0271) Detect Domain Controller Authentication Process Modification (Skeleton Key) | **0** |  |  |  |  |  |  |  |  |  | **0** |
 | T1556.002 Password Filter DLL | [DET0472](https://attack.mitre.org/detectionstrategies/DET0472) Detect Malicious Password Filter DLL Registration | 5 |  |  |  |  |  |  |  |  |  | 7 |
-| T1556.003 Pluggable Authentication Modules | [DET0454](https://attack.mitre.org/detectionstrategies/DET0454) Detect Malicious Modification of Pluggable Authentication Modules (PAM) |  | 5 | **0** |  |  |  |  |  |  |  | 5 |
+| T1556.003 Pluggable Authentication Modules | [DET0454](https://attack.mitre.org/detectionstrategies/DET0454) Detect Malicious Modification of Pluggable Authentication Modules (PAM) |  | 7 | **0** |  |  |  |  |  |  |  | 7 |
 | T1556.004 Network Device Authentication | [DET0272](https://attack.mitre.org/detectionstrategies/DET0272) Detect Modification of Network Device Authentication via Patched System Images |  |  |  |  | 2 |  |  |  |  |  | 3 |
 | T1556.005 Reversible Encryption | [DET0589](https://attack.mitre.org/detectionstrategies/DET0589) Detect Modification of Authentication Process via Reversible Encryption | **0** |  |  |  |  |  |  |  |  |  | **0** |
 | T1556.006 Multi-Factor Authentication | [DET0190](https://attack.mitre.org/detectionstrategies/DET0190) Detect MFA Modification or Disabling Across Platforms | **0** | **0** | **0** |  |  |  | 13 | 1 | 1 | 20 | 38 |
@@ -194,7 +194,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1704 |
+| platform+data component | 1708 |
 | platform | 416 |
 | data component | 82 |
 | technique only | 460 |

@@ -1,124 +1,122 @@
 {
-  "date": "2026-12-11",
-  "period": "2026-12-11",
-  "subject": "Detektionsregler: 47 nya, 3 ändrade, 1 borttagna (2026-12-11)",
-  "new": 47,
-  "changed": 3,
-  "removed": 1,
-  "as_of": "2026-12-11 06:09 UTC",
+  "date": "2026-12-12",
+  "period": "2026-12-12",
+  "subject": "Detektionsregler: 25 nya, 2 ändrade, 0 borttagna (2026-12-12)",
+  "new": 25,
+  "changed": 2,
+  "removed": 0,
+  "as_of": "2026-12-12 06:00 UTC",
   "warnings": [],
   "top": [
-    "Agera i dag: 18 regler med Critical/High att testa och aktivera, t.ex. AWS Role Assumption Spray, AWS Root User Activity, Cloud Metadata or Loopback Address in a Request Parameter.",
-    "Borttagna: 1 regel finns inte längre i källan. Kontrollera om ni har den driftsatt."
+    "Agera i dag: 3 regler med Critical/High att testa och aktivera, t.ex. AutoRedTeam Samba usermap_script Payload Run on a Target, AutoRedTeam Web Exploit Markers in Web Logs, Endpoint Security Software Stopped or Disabled on Linux.",
+    "2 av 27 förändringar är bara metadata och kräver ingen åtgärd."
   ],
   "actions": [
     {
       "action": "Agera i dag",
-      "count": 18,
+      "count": 3,
       "help": "Nya regler med Critical/High, eller regler som höjts till Critical/High. Testa mot egna loggar och aktivera."
     },
     {
       "action": "Granska i veckan",
-      "count": 28,
+      "count": 16,
       "help": "Nya Medium-regler och regler utan allvarlighetsgrad, ändrad titel, teknik eller allvar, samt borttagna regler. Kontrollera om ni använder dem."
     },
     {
       "action": "Logga",
-      "count": 5,
+      "count": 6,
       "help": "Nya Low/Info-regler. Kan aktiveras som loggning utan larm."
+    },
+    {
+      "action": "Ingen åtgärd",
+      "count": 2,
+      "help": "Bara metadata har ändrats (datum, loggkälla, ID-format, länk)."
     }
   ],
   "tactics": [
     {
       "id": "TA0043",
       "name": "Reconnaissance",
-      "new": 0,
-      "changed": 1,
+      "new": 1,
+      "changed": 0,
       "removed": 0
     },
     {
       "id": "TA0001",
       "name": "Initial Access",
-      "new": 8,
-      "changed": 1,
+      "new": 2,
+      "changed": 0,
       "removed": 0
     },
     {
       "id": "TA0002",
       "name": "Execution",
-      "new": 3,
+      "new": 8,
       "changed": 0,
       "removed": 0
     },
     {
       "id": "TA0003",
       "name": "Persistence",
-      "new": 13,
-      "changed": 2,
+      "new": 4,
+      "changed": 0,
       "removed": 0
     },
     {
       "id": "TA0004",
       "name": "Privilege Escalation",
-      "new": 12,
-      "changed": 2,
+      "new": 3,
+      "changed": 0,
       "removed": 0
     },
     {
       "id": "TA0005",
       "name": "Stealth",
-      "new": 5,
-      "changed": 0,
+      "new": 4,
+      "changed": 1,
       "removed": 0
     },
     {
       "id": "TA0112",
       "name": "Defense Impairment",
-      "new": 5,
-      "changed": 0,
+      "new": 2,
+      "changed": 1,
       "removed": 0
     },
     {
       "id": "TA0006",
       "name": "Credential Access",
-      "new": 15,
-      "changed": 2,
+      "new": 5,
+      "changed": 0,
       "removed": 0
     },
     {
       "id": "TA0007",
       "name": "Discovery",
       "new": 5,
-      "changed": 1,
-      "removed": 0
-    },
-    {
-      "id": "TA0008",
-      "name": "Lateral Movement",
-      "new": 4,
       "changed": 0,
       "removed": 0
     },
     {
       "id": "TA0009",
       "name": "Collection",
-      "new": 3,
-      "changed": 1,
+      "new": 2,
+      "changed": 0,
       "removed": 0
     },
     {
-      "id": "TA0010",
-      "name": "Exfiltration",
-      "new": 2,
+      "id": "TA0040",
+      "name": "Impact",
+      "new": 3,
       "changed": 0,
       "removed": 0
     },
     {
       "id": "",
       "name": "Saknar giltig teknik-ID",
-      "new": 0,
+      "new": 1,
       "changed": 0,
-      "removed": 1
+      "removed": 0
     }
   ],
   "gained": [],

@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Credential Access.csv` and MITRE ATT&
 
 - Detection strategies with at least one rule: **61 of 68**
 - Analytics (strategy x platform) with at least one rule: **148 of 201**
-- Rules that map to a Credential Access strategy: 1334 of 1381
+- Rules that map to a Credential Access strategy: 1339 of 1386
 
 ## Per platform
 
@@ -26,7 +26,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 
 | Technique | Detection strategy | Windows | Linux | macOS | Network Devices | Containers | IaaS | SaaS | Office Suite | Identity Provider | Strategy |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| T1003 OS Credential Dumping | [DET0234](https://attack.mitre.org/detectionstrategies/DET0234) Credential Dumping via Sensitive Memory and Registry Access Correlation | 103 | 27 | 14 |  |  |  |  |  |  | 141 |
+| T1003 OS Credential Dumping | [DET0234](https://attack.mitre.org/detectionstrategies/DET0234) Credential Dumping via Sensitive Memory and Registry Access Correlation | 105 | 29 | 16 |  |  |  |  |  |  | 143 |
 | T1003.001 LSASS Memory | [DET0363](https://attack.mitre.org/detectionstrategies/DET0363) Detection of Credential Dumping from LSASS Memory via Access and Dump Sequence | 117 |  |  |  |  |  |  |  |  | 129 |
 | T1003.002 Security Account Manager | [DET0085](https://attack.mitre.org/detectionstrategies/DET0085) Credential Dumping from SAM via Registry Dump and Local File Access | 51 |  |  |  |  |  |  |  |  | 60 |
 | T1003.003 NTDS | [DET0586](https://attack.mitre.org/detectionstrategies/DET0586) Detection of NTDS.dit Credential Dumping from Domain Controllers | 52 |  |  |  |  |  |  |  |  | 66 |
@@ -41,8 +41,8 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1056.002 GUI Input Capture | [DET0521](https://attack.mitre.org/detectionstrategies/DET0521) Behavioral Detection of Spoofed GUI Credential Prompts | 4 | 2 | 4 |  |  |  |  |  |  | 9 |
 | T1056.003 Web Portal Capture | [DET0480](https://attack.mitre.org/detectionstrategies/DET0480) Detection of Credential Harvesting via Web Portal Modification | **0** | **0** | **0** |  |  |  |  |  |  | **0** |
 | T1056.004 Credential API Hooking | [DET0139](https://attack.mitre.org/detectionstrategies/DET0139) Detection of Credential Harvesting via API Hooking | 2 | **0** | **0** |  |  |  |  |  |  | 4 |
-| T1110 Brute Force | [DET0463](https://attack.mitre.org/detectionstrategies/DET0463) Brute Force Authentication Failures with Multi-Platform Log Correlation | 23 | 22 | 16 |  |  |  | 22 |  | 37 | 139 |
-| T1110.001 Password Guessing | [DET0551](https://attack.mitre.org/detectionstrategies/DET0551) Password Guessing via Multi-Source Authentication Failure Correlation | 9 | 10 | 3 | **0** |  |  | 3 |  | 14 | 56 |
+| T1110 Brute Force | [DET0463](https://attack.mitre.org/detectionstrategies/DET0463) Brute Force Authentication Failures with Multi-Platform Log Correlation | 23 | 23 | 17 |  |  |  | 22 |  | 37 | 140 |
+| T1110.001 Password Guessing | [DET0551](https://attack.mitre.org/detectionstrategies/DET0551) Password Guessing via Multi-Source Authentication Failure Correlation | 9 | 11 | 4 | **0** |  |  | 3 |  | 14 | 57 |
 | T1110.002 Password Cracking | [DET0105](https://attack.mitre.org/detectionstrategies/DET0105) Post-Credential Dump Password Cracking Detection via Suspicious File Access and Hash Analysis Tools | 1 | 2 | **0** | **0** |  |  |  |  | **0** | 4 |
 | T1110.003 Password Spraying | [DET0487](https://attack.mitre.org/detectionstrategies/DET0487) Distributed Password Spraying via Authentication Failures Across Multiple Accounts | 26 | 30 | 23 | **0** | **0** |  | 5 | **0** | 26 | 90 |
 | T1110.004 Credential Stuffing | [DET0460](https://attack.mitre.org/detectionstrategies/DET0460) Credential Stuffing Detection via Reused Breached Credentials Across Services | 1 | 1 | 1 | **0** | **0** | 6 | 4 | **0** | 13 | 31 |
@@ -51,8 +51,8 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1212 Exploitation for Credential Access | [DET0174](https://attack.mitre.org/detectionstrategies/DET0174) Detection Strategy for Exploitation for Credential Access | 5 | 5 | 1 |  |  |  |  |  | 1 | 12 |
 | T1528 Steal Application Access Token | [DET0515](https://attack.mitre.org/detectionstrategies/DET0515) Detection Strategy for T1528 - Steal Application Access Token |  |  |  |  | 3 | 50 | 15 | **0** | 45 | 80 |
 | T1539 Steal Web Session Cookie | [DET0509](https://attack.mitre.org/detectionstrategies/DET0509) Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts | 6 | **0** | 4 |  |  |  | 3 | 1 |  | 27 |
-| T1552 Unsecured Credentials | [DET0412](https://attack.mitre.org/detectionstrategies/DET0412) Detect Access or Search for Unsecured Credentials Across Platforms | 31 | 42 | 20 | 6 | 49 |  | 11 |  | 17 | 161 |
-| T1552.001 Credentials In Files | [DET0307](https://attack.mitre.org/detectionstrategies/DET0307) Detect Access to Unsecured Credential Files Across Platforms | 36 | 36 | 17 |  | 15 | 18 |  |  |  | 98 |
+| T1552 Unsecured Credentials | [DET0412](https://attack.mitre.org/detectionstrategies/DET0412) Detect Access or Search for Unsecured Credentials Across Platforms | 31 | 43 | 20 | 6 | 49 |  | 11 |  | 17 | 162 |
+| T1552.001 Credentials In Files | [DET0307](https://attack.mitre.org/detectionstrategies/DET0307) Detect Access to Unsecured Credential Files Across Platforms | 36 | 37 | 17 |  | 15 | 18 |  |  |  | 99 |
 | T1552.002 Credentials in Registry | [DET0250](https://attack.mitre.org/detectionstrategies/DET0250) Detect Credential Discovery via Windows Registry Enumeration | 11 |  |  |  |  |  |  |  |  | 13 |
 | T1552.003 Shell History | [DET0385](https://attack.mitre.org/detectionstrategies/DET0385) Detect Access and Parsing of .bash_history Files for Credential Harvesting |  | 2 | 1 |  |  |  |  |  |  | 4 |
 | T1552.004 Private Keys | [DET0549](https://attack.mitre.org/detectionstrategies/DET0549) Detect Suspicious Access to Private Key Files and Export Attempts Across Platforms | 16 | 12 | 7 | 1 |  |  |  |  |  | 27 |
@@ -70,7 +70,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1556 Modify Authentication Process | [DET0104](https://attack.mitre.org/detectionstrategies/DET0104) Detect Modification of Authentication Processes Across Platforms | 10 | 14 | 1 |  |  | 38 |  |  | 57 | 111 |
 | T1556.001 Domain Controller Authentication | [DET0271](https://attack.mitre.org/detectionstrategies/DET0271) Detect Domain Controller Authentication Process Modification (Skeleton Key) | **0** |  |  |  |  |  |  |  |  | **0** |
 | T1556.002 Password Filter DLL | [DET0472](https://attack.mitre.org/detectionstrategies/DET0472) Detect Malicious Password Filter DLL Registration | 5 |  |  |  |  |  |  |  |  | 7 |
-| T1556.003 Pluggable Authentication Modules | [DET0454](https://attack.mitre.org/detectionstrategies/DET0454) Detect Malicious Modification of Pluggable Authentication Modules (PAM) |  | 5 | **0** |  |  |  |  |  |  | 5 |
+| T1556.003 Pluggable Authentication Modules | [DET0454](https://attack.mitre.org/detectionstrategies/DET0454) Detect Malicious Modification of Pluggable Authentication Modules (PAM) |  | 7 | **0** |  |  |  |  |  |  | 7 |
 | T1556.004 Network Device Authentication | [DET0272](https://attack.mitre.org/detectionstrategies/DET0272) Detect Modification of Network Device Authentication via Patched System Images |  |  |  | 2 |  |  |  |  |  | 3 |
 | T1556.005 Reversible Encryption | [DET0589](https://attack.mitre.org/detectionstrategies/DET0589) Detect Modification of Authentication Process via Reversible Encryption | **0** |  |  |  |  |  |  |  |  | **0** |
 | T1556.006 Multi-Factor Authentication | [DET0190](https://attack.mitre.org/detectionstrategies/DET0190) Detect MFA Modification or Disabling Across Platforms | **0** | **0** | **0** |  |  | 13 | 1 | 1 | 20 | 38 |
@@ -134,7 +134,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 814 |
+| platform+data component | 819 |
 | platform | 258 |
 | data component | 42 |
 | technique only | 248 |

@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Privilege Escalation.csv` and MITRE A
 
 - Detection strategies with at least one rule: **90 of 96**
 - Analytics (strategy x platform) with at least one rule: **150 of 177**
-- Rules that map to a Privilege Escalation strategy: 2414 of 2591
+- Rules that map to a Privilege Escalation strategy: 2417 of 2594
 
 ## Per platform
 
@@ -33,9 +33,9 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1037.003 Network Logon Script | [DET0367](https://attack.mitre.org/detectionstrategies/DET0367) Detect Network Logon Script Abuse via Multi-Event Correlation on Windows | **0** |  |  |  |  |  |  |  |  |  | **0** |
 | T1037.004 RC Scripts | [DET0237](https://attack.mitre.org/detectionstrategies/DET0237) Detection Strategy for Boot or Logon Initialization Scripts: RC Scripts |  | 13 | 2 | **0** | **0** |  |  |  |  |  | 15 |
 | T1037.005 Startup Items | [DET0429](https://attack.mitre.org/detectionstrategies/DET0429) Detect Modification of macOS Startup Items |  |  | 3 |  |  |  |  |  |  |  | 3 |
-| T1053 Scheduled Task/Job | [DET0094](https://attack.mitre.org/detectionstrategies/DET0094) Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse | 41 | 22 | 11 | **0** |  | 6 |  |  |  |  | 71 |
+| T1053 Scheduled Task/Job | [DET0094](https://attack.mitre.org/detectionstrategies/DET0094) Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse | 41 | 23 | 11 | **0** |  | 6 |  |  |  |  | 72 |
 | T1053.002 At | [DET0333](https://attack.mitre.org/detectionstrategies/DET0333) Cross-Platform Detection of Scheduled Task/Job Abuse via `at` Utility | 7 | 10 | 4 |  |  |  |  |  |  |  | 18 |
-| T1053.003 Cron | [DET0290](https://attack.mitre.org/detectionstrategies/DET0290) Cross-Platform Detection of Cron Job Abuse for Persistence and Execution |  | 24 | 4 | **0** |  |  |  |  |  |  | 37 |
+| T1053.003 Cron | [DET0290](https://attack.mitre.org/detectionstrategies/DET0290) Cross-Platform Detection of Cron Job Abuse for Persistence and Execution |  | 25 | 4 | **0** |  |  |  |  |  |  | 38 |
 | T1053.005 Scheduled Task | [DET0441](https://attack.mitre.org/detectionstrategies/DET0441) Detection of Suspicious Scheduled Task Creation and Execution on Windows | 97 |  |  |  |  |  |  |  |  |  | 102 |
 | T1053.006 Systemd Timers | [DET0231](https://attack.mitre.org/detectionstrategies/DET0231) Behavioral Detection of Systemd Timer Abuse for Scheduled Execution |  | 6 |  |  |  |  |  |  |  |  | 6 |
 | T1053.007 Container Orchestration Job | [DET0206](https://attack.mitre.org/detectionstrategies/DET0206) Detection of Malicious Kubernetes CronJob Scheduling |  |  |  |  |  | 4 |  |  |  |  | 5 |
@@ -45,7 +45,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1055.003 Thread Execution Hijacking | [DET0295](https://attack.mitre.org/detectionstrategies/DET0295) Behavioral Detection of Thread Execution Hijacking via Thread Suspension and Context Switching | 4 |  |  |  |  |  |  |  |  |  | 4 |
 | T1055.004 Asynchronous Procedure Call | [DET0100](https://attack.mitre.org/detectionstrategies/DET0100) Behavioral Detection of Asynchronous Procedure Call (APC) Injection via Remote Thread Queuing | 2 |  |  |  |  |  |  |  |  |  | 2 |
 | T1055.005 Thread Local Storage | [DET0467](https://attack.mitre.org/detectionstrategies/DET0467) Detection Strategy for TLS Callback Injection via PE Memory Modification and Hollowing | **0** |  |  |  |  |  |  |  |  |  | **0** |
-| T1055.008 Ptrace System Calls | [DET0203](https://attack.mitre.org/detectionstrategies/DET0203) Detection Strategy for Ptrace-Based Process Injection on Linux |  | 5 |  |  |  |  |  |  |  |  | 5 |
+| T1055.008 Ptrace System Calls | [DET0203](https://attack.mitre.org/detectionstrategies/DET0203) Detection Strategy for Ptrace-Based Process Injection on Linux |  | 6 |  |  |  |  |  |  |  |  | 6 |
 | T1055.009 Proc Memory | [DET0541](https://attack.mitre.org/detectionstrategies/DET0541) Detection Strategy for /proc Memory Injection on Linux |  | 3 |  |  |  |  |  |  |  |  | 3 |
 | T1055.011 Extra Window Memory Injection | [DET0217](https://attack.mitre.org/detectionstrategies/DET0217) Detection Strategy for Extra Window Memory (EWM) Injection on Windows | 1 |  |  |  |  |  |  |  |  |  | 1 |
 | T1055.012 Process Hollowing | [DET0382](https://attack.mitre.org/detectionstrategies/DET0382) Detection Strategy for Process Hollowing on Windows | 9 |  |  |  |  |  |  |  |  |  | 9 |
@@ -75,9 +75,9 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1484 Domain or Tenant Policy Modification | [DET0270](https://attack.mitre.org/detectionstrategies/DET0270) Detection of Domain or Tenant Policy Modifications via AD and Identity Provider | 16 |  |  |  |  |  |  |  |  | 9 | 52 |
 | T1484.001 Group Policy Modification | [DET0305](https://attack.mitre.org/detectionstrategies/DET0305) Detection of Group Policy Modifications via AD Object Changes and File Activity | 20 |  |  |  |  |  |  |  |  |  | 21 |
 | T1484.002 Trust Modification | [DET0458](https://attack.mitre.org/detectionstrategies/DET0458) Detection of Trust Relationship Modifications in Domain or Tenant Policies | **0** |  |  |  |  |  |  |  |  | 4 | 15 |
-| T1543 Create or Modify System Process | [DET0571](https://attack.mitre.org/detectionstrategies/DET0571) Detection of System Process Creation or Modification Across Platforms | 47 | 62 | 24 |  |  | 3 |  |  |  |  | 114 |
+| T1543 Create or Modify System Process | [DET0571](https://attack.mitre.org/detectionstrategies/DET0571) Detection of System Process Creation or Modification Across Platforms | 47 | 63 | 24 |  |  | 3 |  |  |  |  | 115 |
 | T1543.001 Launch Agent | [DET0434](https://attack.mitre.org/detectionstrategies/DET0434) Detection of Launch Agent Creation or Modification on macOS |  |  | 14 |  |  |  |  |  |  |  | 14 |
-| T1543.002 Systemd Service | [DET0253](https://attack.mitre.org/detectionstrategies/DET0253) Detection of Systemd Service Creation or Modification on Linux |  | 18 |  |  |  |  |  |  |  |  | 18 |
+| T1543.002 Systemd Service | [DET0253](https://attack.mitre.org/detectionstrategies/DET0253) Detection of Systemd Service Creation or Modification on Linux |  | 19 |  |  |  |  |  |  |  |  | 19 |
 | T1543.003 Windows Service | [DET0552](https://attack.mitre.org/detectionstrategies/DET0552) Detection of Windows Service Creation or Modification | 83 |  |  |  |  |  |  |  |  |  | 85 |
 | T1543.004 Launch Daemon | [DET0401](https://attack.mitre.org/detectionstrategies/DET0401) Detection Strategy for Launch Daemon Creation or Modification (macOS) |  |  | 10 |  |  |  |  |  |  |  | 11 |
 | T1543.005 Container Service | [DET0473](https://attack.mitre.org/detectionstrategies/DET0473) Detect persistent or elevated container services via container runtime or cluster manipulation |  |  |  |  |  | 2 |  |  |  |  | 2 |
@@ -115,10 +115,10 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1547.013 XDG Autostart Entries | [DET0390](https://attack.mitre.org/detectionstrategies/DET0390) Linux Detection Strategy for T1547.013 - XDG Autostart Entries |  | 5 |  |  |  |  |  |  |  |  | 5 |
 | T1547.014 Active Setup | [DET0312](https://attack.mitre.org/detectionstrategies/DET0312) Detect Active Setup Persistence via StubPath Execution | 4 |  |  |  |  |  |  |  |  |  | 4 |
 | T1547.015 Login Items | [DET0121](https://attack.mitre.org/detectionstrategies/DET0121) Detection Strategy for T1547.015 – Login Items on macOS |  |  | 1 |  |  |  |  |  |  |  | 2 |
-| T1548 Abuse Elevation Control Mechanism | [DET0345](https://attack.mitre.org/detectionstrategies/DET0345) Detection Strategy for Abuse Elevation Control Mechanism (T1548) | 28 | 50 | 18 |  |  |  | 35 |  |  | 8 | 134 |
+| T1548 Abuse Elevation Control Mechanism | [DET0345](https://attack.mitre.org/detectionstrategies/DET0345) Detection Strategy for Abuse Elevation Control Mechanism (T1548) | 28 | 50 | 19 |  |  |  | 35 |  |  | 8 | 135 |
 | T1548.001 Setuid and Setgid | [DET0110](https://attack.mitre.org/detectionstrategies/DET0110) Setuid/Setgid Privilege Abuse Detection (Linux/macOS) |  | 33 | 8 |  |  |  |  |  |  |  | 36 |
 | T1548.002 Bypass User Account Control | [DET0388](https://attack.mitre.org/detectionstrategies/DET0388) Detection Strategy for T1548.002 – Bypass User Account Control (UAC) | 103 |  |  |  |  |  |  |  |  |  | 116 |
-| T1548.003 Sudo and Sudo Caching | [DET0052](https://attack.mitre.org/detectionstrategies/DET0052) Behavioral Detection Strategy for Abuse of Sudo and Sudo Caching |  | 17 | 40 |  |  |  |  |  |  |  | 58 |
+| T1548.003 Sudo and Sudo Caching | [DET0052](https://attack.mitre.org/detectionstrategies/DET0052) Behavioral Detection Strategy for Abuse of Sudo and Sudo Caching |  | 17 | 41 |  |  |  |  |  |  |  | 59 |
 | T1548.004 Elevated Execution with Prompt | [DET0395](https://attack.mitre.org/detectionstrategies/DET0395) macOS AuthorizationExecuteWithPrivileges Elevation Prompt Detection |  |  | 2 |  |  |  |  |  |  |  | 2 |
 | T1548.005 Temporary Elevated Cloud Access | [DET0393](https://attack.mitre.org/detectionstrategies/DET0393) Detection Strategy for Temporary Elevated Cloud Access Abuse (T1548.005) |  |  |  |  |  |  | 5 |  | **0** | 2 | 7 |
 | T1548.006 TCC Manipulation | [DET0534](https://attack.mitre.org/detectionstrategies/DET0534) TCC Database Manipulation via Launchctl and Unprotected SIP |  |  | 3 |  |  |  |  |  |  |  | 3 |
@@ -158,7 +158,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1711 |
+| platform+data component | 1714 |
 | platform | 380 |
 | data component | 20 |
 | technique only | 442 |

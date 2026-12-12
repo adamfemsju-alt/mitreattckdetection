@@ -210,7 +210,7 @@ Securonix,Execution,IaaS,4,0
 Securonix,Execution,SaaS,5,0
 Securonix,Execution,Office Suite,1,0
 Splunk Enterprise Security,Persistence,Windows,79,58
-Splunk Enterprise Security,Persistence,Linux,47,29
+Splunk Enterprise Security,Persistence,Linux,47,30
 Splunk Enterprise Security,Persistence,macOS,46,26
 Splunk Enterprise Security,Persistence,ESXi,12,0
 Splunk Enterprise Security,Persistence,Network Devices,12,3
@@ -240,7 +240,7 @@ Google SecOps,Persistence,SaaS,8,4
 Google SecOps,Persistence,Office Suite,15,4
 Google SecOps,Persistence,Identity Provider,13,8
 Elastic Security,Persistence,Windows,79,65
-Elastic Security,Persistence,Linux,47,37
+Elastic Security,Persistence,Linux,47,38
 Elastic Security,Persistence,macOS,46,32
 Elastic Security,Persistence,ESXi,12,1
 Elastic Security,Persistence,Network Devices,12,2
@@ -310,7 +310,7 @@ Securonix,Persistence,SaaS,8,0
 Securonix,Persistence,Office Suite,15,0
 Securonix,Persistence,Identity Provider,13,0
 Splunk Enterprise Security,Privilege Escalation,Windows,63,55
-Splunk Enterprise Security,Privilege Escalation,Linux,33,23
+Splunk Enterprise Security,Privilege Escalation,Linux,33,24
 Splunk Enterprise Security,Privilege Escalation,macOS,33,22
 Splunk Enterprise Security,Privilege Escalation,ESXi,9,0
 Splunk Enterprise Security,Privilege Escalation,Network Devices,4,0
@@ -410,7 +410,7 @@ Securonix,Privilege Escalation,SaaS,4,0
 Securonix,Privilege Escalation,Office Suite,5,0
 Securonix,Privilege Escalation,Identity Provider,11,0
 Splunk Enterprise Security,Stealth,Windows,132,90
-Splunk Enterprise Security,Stealth,Linux,83,42
+Splunk Enterprise Security,Stealth,Linux,83,43
 Splunk Enterprise Security,Stealth,macOS,77,38
 Splunk Enterprise Security,Stealth,ESXi,13,0
 Splunk Enterprise Security,Stealth,Network Devices,13,3
@@ -510,7 +510,7 @@ Securonix,Stealth,SaaS,7,0
 Securonix,Stealth,Office Suite,8,0
 Securonix,Stealth,Identity Provider,4,0
 Splunk Enterprise Security,Defense Impairment,Windows,30,21
-Splunk Enterprise Security,Defense Impairment,Linux,15,10
+Splunk Enterprise Security,Defense Impairment,Linux,15,11
 Splunk Enterprise Security,Defense Impairment,macOS,18,11
 Splunk Enterprise Security,Defense Impairment,ESXi,4,0
 Splunk Enterprise Security,Defense Impairment,Network Devices,13,3
@@ -610,7 +610,7 @@ Securonix,Defense Impairment,SaaS,5,0
 Securonix,Defense Impairment,Office Suite,3,0
 Securonix,Defense Impairment,Identity Provider,7,0
 Splunk Enterprise Security,Credential Access,Windows,52,41
-Splunk Enterprise Security,Credential Access,Linux,38,23
+Splunk Enterprise Security,Credential Access,Linux,38,24
 Splunk Enterprise Security,Credential Access,macOS,36,19
 Splunk Enterprise Security,Credential Access,Network Devices,12,6
 Splunk Enterprise Security,Credential Access,Containers,6,2
@@ -923,9 +923,9 @@ Google SecOps,Collection,Network Devices,8,3
 Google SecOps,Collection,IaaS,4,1
 Google SecOps,Collection,SaaS,8,2
 Google SecOps,Collection,Office Suite,5,2
-Elastic Security,Collection,Windows,32,25
-Elastic Security,Collection,Linux,27,17
-Elastic Security,Collection,macOS,27,14
+Elastic Security,Collection,Windows,32,26
+Elastic Security,Collection,Linux,27,18
+Elastic Security,Collection,macOS,27,16
 Elastic Security,Collection,ESXi,4,0
 Elastic Security,Collection,Network Devices,8,5
 Elastic Security,Collection,IaaS,4,4

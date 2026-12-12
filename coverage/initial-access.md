@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Initial Access.csv` and MITRE ATT&CK 
 
 - Detection strategies with at least one rule: **18 of 22**
 - Analytics (strategy x platform) with at least one rule: **60 of 86**
-- Rules that map to a Initial Access strategy: 1291 of 1305
+- Rules that map to a Initial Access strategy: 1293 of 1307
 
 ## Per platform
 
@@ -35,7 +35,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1091 Replication Through Removable Media | [DET0301](https://attack.mitre.org/detectionstrategies/DET0301) Removable Media Execution Chain Detection via File and Process Activity | 9 |  |  |  |  |  |  |  |  |  | 9 |
 | T1133 External Remote Services | [DET0354](https://attack.mitre.org/detectionstrategies/DET0354) Behavior-chain detection for T1133 External Remote Services across Windows, Linux, macOS, Containers | 71 | 58 | 54 |  |  | 43 |  |  |  |  | 102 |
 | T1189 Drive-by Compromise | [DET0176](https://attack.mitre.org/detectionstrategies/DET0176) Drive-by Compromise — Behavior-based, Multi-platform Detection Strategy (T1189) | 11 | 7 | 9 |  |  |  |  |  |  | 1 | 14 |
-| T1190 Exploit Public-Facing Application | [DET0080](https://attack.mitre.org/detectionstrategies/DET0080) Exploit Public-Facing Application – multi-signal correlation (request → error → post-exploit process/egress) | 294 | 297 | 269 | 226 | 226 | 232 | 234 |  |  |  | 366 |
+| T1190 Exploit Public-Facing Application | [DET0080](https://attack.mitre.org/detectionstrategies/DET0080) Exploit Public-Facing Application – multi-signal correlation (request → error → post-exploit process/egress) | 295 | 299 | 270 | 227 | 227 | 233 | 235 |  |  |  | 368 |
 | T1195 Supply Chain Compromise | [DET0537](https://attack.mitre.org/detectionstrategies/DET0537) Behavioral detection for Supply Chain Compromise (package/update tamper → install → first-run) | 33 | 29 | 28 |  |  |  |  |  |  |  | 60 |
 | T1195.001 Compromise Software Dependencies and Development Tools | [DET0009](https://attack.mitre.org/detectionstrategies/DET0009) Supply-chain tamper in dependencies/dev-tools (manager→write/install→first-run→egress) | 5 | 5 | 6 |  |  |  |  |  |  |  | 12 |
 | T1195.002 Compromise Software Supply Chain | [DET0309](https://attack.mitre.org/detectionstrategies/DET0309) Compromised software/update chain (installer/write → first-run/child → egress/signature anomaly) | 18 | 13 | 11 |  |  |  |  |  |  |  | 40 |
@@ -72,9 +72,9 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 721 |
+| platform+data component | 722 |
 | platform | 49 |
-| data component | 276 |
+| data component | 277 |
 | technique only | 250 |
 | no strategy | 9 |
 

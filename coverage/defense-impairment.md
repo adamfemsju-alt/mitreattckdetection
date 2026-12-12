@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Defense Impairment.csv` and MITRE ATT
 
 - Detection strategies with at least one rule: **49 of 57**
 - Analytics (strategy x platform) with at least one rule: **75 of 111**
-- Rules that map to a Defense Impairment strategy: 1068 of 1094
+- Rules that map to a Defense Impairment strategy: 1070 of 1096
 
 ## Per platform
 
@@ -45,7 +45,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1556 Modify Authentication Process | [DET0104](https://attack.mitre.org/detectionstrategies/DET0104) Detect Modification of Authentication Processes Across Platforms | 10 | 14 | 1 |  |  |  | 38 |  |  | 57 | 111 |
 | T1556.001 Domain Controller Authentication | [DET0271](https://attack.mitre.org/detectionstrategies/DET0271) Detect Domain Controller Authentication Process Modification (Skeleton Key) | **0** |  |  |  |  |  |  |  |  |  | **0** |
 | T1556.002 Password Filter DLL | [DET0472](https://attack.mitre.org/detectionstrategies/DET0472) Detect Malicious Password Filter DLL Registration | 5 |  |  |  |  |  |  |  |  |  | 7 |
-| T1556.003 Pluggable Authentication Modules | [DET0454](https://attack.mitre.org/detectionstrategies/DET0454) Detect Malicious Modification of Pluggable Authentication Modules (PAM) |  | 5 | **0** |  |  |  |  |  |  |  | 5 |
+| T1556.003 Pluggable Authentication Modules | [DET0454](https://attack.mitre.org/detectionstrategies/DET0454) Detect Malicious Modification of Pluggable Authentication Modules (PAM) |  | 7 | **0** |  |  |  |  |  |  |  | 7 |
 | T1556.004 Network Device Authentication | [DET0272](https://attack.mitre.org/detectionstrategies/DET0272) Detect Modification of Network Device Authentication via Patched System Images |  |  |  |  | 2 |  |  |  |  |  | 3 |
 | T1556.005 Reversible Encryption | [DET0589](https://attack.mitre.org/detectionstrategies/DET0589) Detect Modification of Authentication Process via Reversible Encryption | **0** |  |  |  |  |  |  |  |  |  | **0** |
 | T1556.006 Multi-Factor Authentication | [DET0190](https://attack.mitre.org/detectionstrategies/DET0190) Detect MFA Modification or Disabling Across Platforms | **0** | **0** | **0** |  |  |  | 13 | 1 | 1 | 20 | 38 |
@@ -123,7 +123,7 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 716 |
+| platform+data component | 718 |
 | platform | 195 |
 | data component | 20 |
 | technique only | 138 |

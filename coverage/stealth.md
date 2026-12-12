@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Stealth.csv` and MITRE ATT&CK Enterpr
 
 - Detection strategies with at least one rule: **110 of 151**
 - Analytics (strategy x platform) with at least one rule: **202 of 346**
-- Rules that map to a Stealth strategy: 2584 of 3176
+- Rules that map to a Stealth strategy: 2588 of 3183
 
 ## Per platform
 
@@ -28,7 +28,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | Technique | Detection strategy | Windows | Linux | macOS | ESXi | Network Devices | Containers | IaaS | SaaS | Office Suite | Identity Provider | Strategy |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | T1006 Direct Volume Access | [DET0426](https://attack.mitre.org/detectionstrategies/DET0426) Detection of Direct Volume Access for File System Evasion | 4 |  |  |  | **0** |  |  |  |  |  | 8 |
-| T1014 Rootkit | [DET0377](https://attack.mitre.org/detectionstrategies/DET0377) Detection of Kernel/User-Level Rootkit Behavior Across Platforms | 5 | 30 | 5 |  |  |  |  |  |  |  | 30 |
+| T1014 Rootkit | [DET0377](https://attack.mitre.org/detectionstrategies/DET0377) Detection of Kernel/User-Level Rootkit Behavior Across Platforms | 6 | 31 | 6 |  |  |  |  |  |  |  | 31 |
 | T1027 Obfuscated Files or Information | [DET0378](https://attack.mitre.org/detectionstrategies/DET0378) Behavioral Detection of Obfuscated Files or Information | 150 | 26 | 15 | **0** | 3 |  |  |  |  |  | 187 |
 | T1027.001 Binary Padding | [DET0553](https://attack.mitre.org/detectionstrategies/DET0553) Detection Strategy for Obfuscated Files or Information: Binary Padding | 4 | 1 | 1 |  |  |  |  |  |  |  | 8 |
 | T1027.002 Software Packing | [DET0023](https://attack.mitre.org/detectionstrategies/DET0023) Obfuscated Binary Unpacking Detection via Behavioral Patterns | 1 | 2 | **0** |  |  |  |  |  |  |  | 5 |
@@ -48,7 +48,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1027.016 Junk Code Insertion | [DET0322](https://attack.mitre.org/detectionstrategies/DET0322) Detection Strategy for Junk Code Obfuscation with Suspicious Execution Patterns | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1027.017 SVG Smuggling | [DET0510](https://attack.mitre.org/detectionstrategies/DET0510) Detection Strategy for SVG Smuggling with Script Execution and Delivery Behavior | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
 | T1027.018 Invisible Unicode | [DET0920](https://attack.mitre.org/detectionstrategies/DET0920) Detection Strategy for Invisible Unicode | **0** | **0** | **0** |  |  |  |  |  |  |  | **0** |
-| T1036 Masquerading | [DET0127](https://attack.mitre.org/detectionstrategies/DET0127) Behavioral Detection of Masquerading Across Platforms via Metadata and Execution Discrepancy | 116 | 42 | 19 | **0** |  | 2 |  |  |  |  | 163 |
+| T1036 Masquerading | [DET0127](https://attack.mitre.org/detectionstrategies/DET0127) Behavioral Detection of Masquerading Across Platforms via Metadata and Execution Discrepancy | 116 | 43 | 19 | **0** |  | 2 |  |  |  |  | 164 |
 | T1036.001 Invalid Code Signature | [DET0031](https://attack.mitre.org/detectionstrategies/DET0031) Invalid Code Signature Execution Detection via Metadata and Behavioral Context | 11 |  | **0** |  |  |  |  |  |  |  | 11 |
 | T1036.002 Right-to-Left Override | [DET0527](https://attack.mitre.org/detectionstrategies/DET0527) Right-to-Left Override Masquerading Detection via Filename and Execution Context | 6 | 2 | 2 |  |  |  |  |  |  |  | 6 |
 | T1036.003 Rename Legitimate Utilities | [DET0005](https://attack.mitre.org/detectionstrategies/DET0005) Renamed Legitimate Utility Execution with Metadata Mismatch and Suspicious Path | 47 | 15 | 12 |  |  |  |  |  |  |  | 55 |
@@ -56,7 +56,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1036.005 Match Legitimate Resource Name or Location | [DET0347](https://attack.mitre.org/detectionstrategies/DET0347) Detection Strategy for Masquerading via Legitimate Resource Name or Location | 43 | 15 | 1 | **0** |  | 2 |  |  |  |  | 57 |
 | T1036.006 Space after Filename | [DET0292](https://attack.mitre.org/detectionstrategies/DET0292) Masquerading via Space After Filename - Behavioral Detection Strategy |  | 2 | 3 |  |  |  |  |  |  |  | 3 |
 | T1036.007 Double File Extension | [DET0366](https://attack.mitre.org/detectionstrategies/DET0366) Detection Strategy for Double File Extension Masquerading | 6 |  |  |  |  |  |  |  |  |  | 8 |
-| T1036.008 Masquerade File Type | [DET0226](https://attack.mitre.org/detectionstrategies/DET0226) Detection Strategy for Masquerading via File Type Modification | 2 | 3 | 2 |  |  |  |  |  |  |  | 4 |
+| T1036.008 Masquerade File Type | [DET0226](https://attack.mitre.org/detectionstrategies/DET0226) Detection Strategy for Masquerading via File Type Modification | 2 | 4 | 2 |  |  |  |  |  |  |  | 5 |
 | T1036.009 Break Process Trees | [DET0443](https://attack.mitre.org/detectionstrategies/DET0443) Detection Strategy for Masquerading via Breaking Process Trees |  | 6 | 3 |  |  |  |  |  |  |  | 7 |
 | T1036.010 Masquerade Account Name | [DET0383](https://attack.mitre.org/detectionstrategies/DET0383) Detection Strategy for Masquerading via Account Name Similarity | 1 | 1 |  |  |  | **0** |  |  |  | **0** | 1 |
 | T1036.011 Overwrite Process Arguments | [DET0164](https://attack.mitre.org/detectionstrategies/DET0164) Detection Strategy for Overwritten Process Arguments Masquerading |  | **0** |  |  |  |  |  |  |  |  | **0** |
@@ -67,14 +67,14 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1055.003 Thread Execution Hijacking | [DET0295](https://attack.mitre.org/detectionstrategies/DET0295) Behavioral Detection of Thread Execution Hijacking via Thread Suspension and Context Switching | 4 |  |  |  |  |  |  |  |  |  | 4 |
 | T1055.004 Asynchronous Procedure Call | [DET0100](https://attack.mitre.org/detectionstrategies/DET0100) Behavioral Detection of Asynchronous Procedure Call (APC) Injection via Remote Thread Queuing | 2 |  |  |  |  |  |  |  |  |  | 2 |
 | T1055.005 Thread Local Storage | [DET0467](https://attack.mitre.org/detectionstrategies/DET0467) Detection Strategy for TLS Callback Injection via PE Memory Modification and Hollowing | **0** |  |  |  |  |  |  |  |  |  | **0** |
-| T1055.008 Ptrace System Calls | [DET0203](https://attack.mitre.org/detectionstrategies/DET0203) Detection Strategy for Ptrace-Based Process Injection on Linux |  | 5 |  |  |  |  |  |  |  |  | 5 |
+| T1055.008 Ptrace System Calls | [DET0203](https://attack.mitre.org/detectionstrategies/DET0203) Detection Strategy for Ptrace-Based Process Injection on Linux |  | 6 |  |  |  |  |  |  |  |  | 6 |
 | T1055.009 Proc Memory | [DET0541](https://attack.mitre.org/detectionstrategies/DET0541) Detection Strategy for /proc Memory Injection on Linux |  | 3 |  |  |  |  |  |  |  |  | 3 |
 | T1055.011 Extra Window Memory Injection | [DET0217](https://attack.mitre.org/detectionstrategies/DET0217) Detection Strategy for Extra Window Memory (EWM) Injection on Windows | 1 |  |  |  |  |  |  |  |  |  | 1 |
 | T1055.012 Process Hollowing | [DET0382](https://attack.mitre.org/detectionstrategies/DET0382) Detection Strategy for Process Hollowing on Windows | 9 |  |  |  |  |  |  |  |  |  | 9 |
 | T1055.013 Process Doppelgänging | [DET0544](https://attack.mitre.org/detectionstrategies/DET0544) Detection Strategy for Process Doppelgänging on Windows | 1 |  |  |  |  |  |  |  |  |  | 1 |
 | T1055.014 VDSO Hijacking | [DET0448](https://attack.mitre.org/detectionstrategies/DET0448) Detection Strategy for VDSO Hijacking on Linux |  | **0** |  |  |  |  |  |  |  |  | **0** |
 | T1055.015 ListPlanting | [DET0331](https://attack.mitre.org/detectionstrategies/DET0331) Detection Strategy for ListPlanting Injection on Windows | **0** |  |  |  |  |  |  |  |  |  | **0** |
-| T1070 Indicator Removal | [DET0184](https://attack.mitre.org/detectionstrategies/DET0184) Behavioral Detection of Indicator Removal Across Platforms | 45 | 30 | 13 | **0** |  | 6 |  |  | 2 |  | 90 |
+| T1070 Indicator Removal | [DET0184](https://attack.mitre.org/detectionstrategies/DET0184) Behavioral Detection of Indicator Removal Across Platforms | 45 | 31 | 13 | **0** |  | 6 |  |  | 2 |  | 91 |
 | T1070.003 Clear Command History | [DET0165](https://attack.mitre.org/detectionstrategies/DET0165) Behavioral Detection of Command History Clearing | 10 | 9 | 3 | **0** | 1 |  |  |  |  |  | 24 |
 | T1070.004 File Deletion | [DET0140](https://attack.mitre.org/detectionstrategies/DET0140) Behavioral Detection of Malicious File Deletion | 33 | 27 | 17 | **0** |  |  |  |  |  |  | 51 |
 | T1070.005 Network Share Connection Removal | [DET0103](https://attack.mitre.org/detectionstrategies/DET0103) Behavioral Detection of Network Share Connection Removal via CLI and SMB Disconnects | 6 |  |  |  |  |  |  |  |  |  | 7 |
@@ -266,11 +266,11 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 2155 |
-| platform | 268 |
+| platform+data component | 2160 |
+| platform | 269 |
 | data component | 22 |
 | technique only | 446 |
-| no strategy | 285 |
+| no strategy | 286 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.
 - *platform*: the OS matches, but the log source is not one the analytic lists.

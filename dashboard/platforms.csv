@@ -89,9 +89,9 @@ Lateral Movement,IaaS,6,6
 Lateral Movement,SaaS,7,6
 Lateral Movement,Office Suite,6,1
 Lateral Movement,Identity Provider,3,2
-Collection,Windows,32,27
-Collection,Linux,27,19
-Collection,macOS,27,17
+Collection,Windows,32,28
+Collection,Linux,27,20
+Collection,macOS,27,18
 Collection,ESXi,4,0
 Collection,Network Devices,8,5
 Collection,IaaS,4,4
