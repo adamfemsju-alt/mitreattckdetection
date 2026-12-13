@@ -32,7 +32,7 @@ Securonix,3,Initial Access,22,0,86,0,0
 Splunk Enterprise Security,4,Execution,66,50,127,82,1516
 Microsoft Sentinel,4,Execution,66,40,127,52,805
 Google SecOps,4,Execution,66,40,127,52,805
-Elastic Security,4,Execution,66,52,127,95,1435
+Elastic Security,4,Execution,66,52,127,95,1436
 IBM QRadar,4,Execution,66,40,127,52,805
 CrowdStrike Falcon Next-Gen SIEM,4,Execution,66,40,127,52,805
 Palo Alto Cortex XSIAM,4,Execution,66,40,127,52,805
@@ -42,7 +42,7 @@ Securonix,4,Execution,66,0,127,0,0
 Splunk Enterprise Security,5,Persistence,113,86,253,145,1558
 Microsoft Sentinel,5,Persistence,113,73,253,102,730
 Google SecOps,5,Persistence,113,73,253,102,730
-Elastic Security,5,Persistence,113,101,253,182,1542
+Elastic Security,5,Persistence,113,101,253,182,1543
 IBM QRadar,5,Persistence,113,73,253,102,730
 CrowdStrike Falcon Next-Gen SIEM,5,Persistence,113,73,253,102,730
 Palo Alto Cortex XSIAM,5,Persistence,113,73,253,102,730
@@ -52,7 +52,7 @@ Securonix,5,Persistence,113,0,253,0,0
 Splunk Enterprise Security,6,Privilege Escalation,96,79,177,121,1429
 Microsoft Sentinel,6,Privilege Escalation,96,67,177,86,658
 Google SecOps,6,Privilege Escalation,96,67,177,86,658
-Elastic Security,6,Privilege Escalation,96,89,177,144,1504
+Elastic Security,6,Privilege Escalation,96,89,177,144,1505
 IBM QRadar,6,Privilege Escalation,96,67,177,86,658
 CrowdStrike Falcon Next-Gen SIEM,6,Privilege Escalation,96,67,177,86,658
 Palo Alto Cortex XSIAM,6,Privilege Escalation,96,67,177,86,658
@@ -62,7 +62,7 @@ Securonix,6,Privilege Escalation,96,0,177,0,0
 Splunk Enterprise Security,7,Stealth,151,102,346,185,1821
 Microsoft Sentinel,7,Stealth,151,81,346,113,951
 Google SecOps,7,Stealth,151,81,346,113,951
-Elastic Security,7,Stealth,151,102,346,169,1949
+Elastic Security,7,Stealth,151,102,346,169,1952
 IBM QRadar,7,Stealth,151,81,346,113,951
 CrowdStrike Falcon Next-Gen SIEM,7,Stealth,151,81,346,113,951
 Palo Alto Cortex XSIAM,7,Stealth,151,81,346,113,951
@@ -72,7 +72,7 @@ Securonix,7,Stealth,151,0,346,0,0
 Splunk Enterprise Security,8,Defense Impairment,57,41,111,60,825
 Microsoft Sentinel,8,Defense Impairment,57,33,111,42,387
 Google SecOps,8,Defense Impairment,57,33,111,42,387
-Elastic Security,8,Defense Impairment,57,45,111,63,585
+Elastic Security,8,Defense Impairment,57,45,111,63,586
 IBM QRadar,8,Defense Impairment,57,33,111,42,387
 CrowdStrike Falcon Next-Gen SIEM,8,Defense Impairment,57,33,111,42,387
 Palo Alto Cortex XSIAM,8,Defense Impairment,57,33,111,42,387

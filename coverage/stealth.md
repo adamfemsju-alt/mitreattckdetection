@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Stealth.csv` and MITRE ATT&CK Enterpr
 
 - Detection strategies with at least one rule: **110 of 151**
 - Analytics (strategy x platform) with at least one rule: **202 of 346**
-- Rules that map to a Stealth strategy: 2588 of 3183
+- Rules that map to a Stealth strategy: 2588 of 3186
 
 ## Per platform
 
@@ -266,11 +266,11 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 2160 |
+| platform+data component | 2162 |
 | platform | 269 |
 | data component | 22 |
 | technique only | 446 |
-| no strategy | 286 |
+| no strategy | 287 |
 
 - *platform+data component*: the rule's OS and log source match the analytic.
 - *platform*: the OS matches, but the log source is not one the analytic lists.

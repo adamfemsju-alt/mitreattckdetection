@@ -4,7 +4,7 @@ Built from `MITRE ATT&CK Detection Rules - Privilege Escalation.csv` and MITRE A
 
 - Detection strategies with at least one rule: **90 of 96**
 - Analytics (strategy x platform) with at least one rule: **150 of 177**
-- Rules that map to a Privilege Escalation strategy: 2417 of 2594
+- Rules that map to a Privilege Escalation strategy: 2420 of 2597
 
 ## Per platform
 
@@ -81,7 +81,7 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1543.003 Windows Service | [DET0552](https://attack.mitre.org/detectionstrategies/DET0552) Detection of Windows Service Creation or Modification | 83 |  |  |  |  |  |  |  |  |  | 85 |
 | T1543.004 Launch Daemon | [DET0401](https://attack.mitre.org/detectionstrategies/DET0401) Detection Strategy for Launch Daemon Creation or Modification (macOS) |  |  | 10 |  |  |  |  |  |  |  | 11 |
 | T1543.005 Container Service | [DET0473](https://attack.mitre.org/detectionstrategies/DET0473) Detect persistent or elevated container services via container runtime or cluster manipulation |  |  |  |  |  | 2 |  |  |  |  | 2 |
-| T1546 Event Triggered Execution | [DET0010](https://attack.mitre.org/detectionstrategies/DET0010) Behavioral Detection of Event Triggered Execution Across Platforms | 33 | 38 | 19 |  |  |  | 11 | 1 | **0** |  | 90 |
+| T1546 Event Triggered Execution | [DET0010](https://attack.mitre.org/detectionstrategies/DET0010) Behavioral Detection of Event Triggered Execution Across Platforms | 33 | 39 | 20 |  |  |  | 11 | 1 | **0** |  | 92 |
 | T1546.001 Change Default File Association | [DET0061](https://attack.mitre.org/detectionstrategies/DET0061) Detect Default File Association Hijack via Registry & Execution Correlation on Windows | 7 |  |  |  |  |  |  |  |  |  | 7 |
 | T1546.002 Screensaver | [DET0154](https://attack.mitre.org/detectionstrategies/DET0154) Detect Screensaver-Based Persistence via Registry and Execution Chains | 6 |  |  |  |  |  |  |  |  |  | 8 |
 | T1546.003 Windows Management Instrumentation Event Subscription | [DET0086](https://attack.mitre.org/detectionstrategies/DET0086) Detect WMI Event Subscription for Persistence via WmiPrvSE Process and MOF Compilation | 19 |  |  |  |  |  |  |  |  |  | 21 |
@@ -100,8 +100,8 @@ Number of rules per analytic. **0** is a gap; a blank cell means ATT&CK has no a
 | T1546.016 Installer Packages | [DET0330](https://attack.mitre.org/detectionstrategies/DET0330) Detection Strategy for T1546.016 - Event Triggered Execution via Installer Packages | **0** | 8 | 1 |  |  |  |  |  |  |  | 9 |
 | T1546.017 Udev Rules | [DET0375](https://attack.mitre.org/detectionstrategies/DET0375) Detection Strategy for T1546.017 - Udev Rules (Linux) |  | 3 |  |  |  |  |  |  |  |  | 3 |
 | T1546.018 Python Startup Hooks | [DET0258](https://attack.mitre.org/detectionstrategies/DET0258) Linux Python Startup Hook Persistence via .pth and Customize Files (T1546.018) |  | 2 |  |  |  |  |  |  |  |  | 2 |
-| T1547 Boot or Logon Autostart Execution | [DET0274](https://attack.mitre.org/detectionstrategies/DET0274) Boot or Logon Autostart Execution Detection Strategy | 37 | 25 | 14 |  |  |  |  |  |  |  | 67 |
-| T1547.001 Registry Run Keys / Startup Folder | [DET0365](https://attack.mitre.org/detectionstrategies/DET0365) Detect Registry and Startup Folder Persistence (Windows) | 80 |  |  |  |  |  |  |  |  |  | 89 |
+| T1547 Boot or Logon Autostart Execution | [DET0274](https://attack.mitre.org/detectionstrategies/DET0274) Boot or Logon Autostart Execution Detection Strategy | 38 | 25 | 14 |  |  |  |  |  |  |  | 68 |
+| T1547.001 Registry Run Keys / Startup Folder | [DET0365](https://attack.mitre.org/detectionstrategies/DET0365) Detect Registry and Startup Folder Persistence (Windows) | 81 |  |  |  |  |  |  |  |  |  | 90 |
 | T1547.002 Authentication Package | [DET0207](https://attack.mitre.org/detectionstrategies/DET0207) Detect LSA Authentication Package Persistence via Registry and LSASS DLL Load | 7 |  |  |  |  |  |  |  |  |  | 12 |
 | T1547.003 Time Providers | [DET0122](https://attack.mitre.org/detectionstrategies/DET0122) Detect Abuse of Windows Time Providers for Persistence | 3 |  |  |  |  |  |  |  |  |  | 3 |
 | T1547.004 Winlogon Helper DLL | [DET0404](https://attack.mitre.org/detectionstrategies/DET0404) Detect Winlogon Helper DLL Abuse via Registry and Process Artifacts on Windows | 7 |  |  |  |  |  |  |  |  |  | 10 |
@@ -158,8 +158,8 @@ See `scripts/attack_mapping.py` for the method and the log source table.
 
 | Mapping basis | Rules |
 |---|---|
-| platform+data component | 1714 |
-| platform | 380 |
+| platform+data component | 1715 |
+| platform | 382 |
 | data component | 20 |
 | technique only | 442 |
 | no strategy | 38 |

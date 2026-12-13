@@ -125,8 +125,8 @@ Execution,T1053.003,Cron,DET0290,Cross-Platform Detection of Cron Job Abuse for 
 Execution,T1053.005,Scheduled Task,DET0441,Detection of Suspicious Scheduled Task Creation and Execution on Windows,102,1,1,,Full
 Execution,T1053.006,Systemd Timers,DET0231,Behavioral Detection of Systemd Timer Abuse for Scheduled Execution,6,1,1,,Full
 Execution,T1053.007,Container Orchestration Job,DET0206,Detection of Malicious Kubernetes CronJob Scheduling,5,1,1,,Full
-Execution,T1059,Command and Scripting Interpreter,DET0516,Behavioral Detection of Command and Scripting Interpreter Abuse,638,5,4,ESXi,Partial
-Execution,T1059.001,PowerShell,DET0455,Abuse of PowerShell for Arbitrary Execution,472,1,1,,Full
+Execution,T1059,Command and Scripting Interpreter,DET0516,Behavioral Detection of Command and Scripting Interpreter Abuse,639,5,4,ESXi,Partial
+Execution,T1059.001,PowerShell,DET0455,Abuse of PowerShell for Arbitrary Execution,473,1,1,,Full
 Execution,T1059.002,AppleScript,DET0414,Detection of AppleScript-Based Execution on macOS,32,1,1,,Full
 Execution,T1059.003,Windows Command Shell,DET0202,Behavioral Detection of Windows Command Shell Execution,161,1,1,,Full
 Execution,T1059.004,Unix Shell,DET0384,Behavioral Detection of Unix Shell Execution,273,4,3,ESXi,Partial
@@ -209,7 +209,7 @@ Persistence,T1098.004,SSH Authorized Keys,DET0126,Detection Strategy for SSH Key
 Persistence,T1098.005,Device Registration,DET0036,Suspicious Device Registration via Entra ID or MFA Platform,36,2,1,Windows,Partial
 Persistence,T1098.006,Additional Container Cluster Roles,DET0572,Suspicious RoleBinding or ClusterRoleBinding Assignment in Kubernetes,33,1,1,,Full
 Persistence,T1098.007,Additional Local or Domain Groups,DET0310,Suspicious Addition to Local or Domain Groups,10,3,3,,Full
-Persistence,T1112,Modify Registry,DET0280,Behavior-Based Registry Modification Detection on Windows,248,1,1,,Full
+Persistence,T1112,Modify Registry,DET0280,Behavior-Based Registry Modification Detection on Windows,249,1,1,,Full
 Persistence,T1133,External Remote Services,DET0354,"Behavior-chain detection for T1133 External Remote Services across Windows, Linux, macOS, Containers",102,4,4,,Full
 Persistence,T1136,Create Account,DET0583,Detection Strategy for T1136 - Create Account across platforms,64,5,5,,Full
 Persistence,T1136.001,Local Account,DET0447,T1136.001 Detection Strategy - Local Account Creation Across Platforms,52,6,4,"ESXi, Containers",Partial
@@ -249,7 +249,7 @@ Persistence,T1543.002,Systemd Service,DET0253,Detection of Systemd Service Creat
 Persistence,T1543.003,Windows Service,DET0552,Detection of Windows Service Creation or Modification,85,1,1,,Full
 Persistence,T1543.004,Launch Daemon,DET0401,Detection Strategy for Launch Daemon Creation or Modification (macOS),11,1,1,,Full
 Persistence,T1543.005,Container Service,DET0473,Detect persistent or elevated container services via container runtime or cluster manipulation,2,1,1,,Full
-Persistence,T1546,Event Triggered Execution,DET0010,Behavioral Detection of Event Triggered Execution Across Platforms,90,6,5,Office Suite,Partial
+Persistence,T1546,Event Triggered Execution,DET0010,Behavioral Detection of Event Triggered Execution Across Platforms,92,6,5,Office Suite,Partial
 Persistence,T1546.001,Change Default File Association,DET0061,Detect Default File Association Hijack via Registry & Execution Correlation on Windows,7,1,1,,Full
 Persistence,T1546.002,Screensaver,DET0154,Detect Screensaver-Based Persistence via Registry and Execution Chains,8,1,1,,Full
 Persistence,T1546.003,Windows Management Instrumentation Event Subscription,DET0086,Detect WMI Event Subscription for Persistence via WmiPrvSE Process and MOF Compilation,21,1,1,,Full
@@ -268,8 +268,8 @@ Persistence,T1546.015,Component Object Model Hijacking,DET0481,Windows COM Hijac
 Persistence,T1546.016,Installer Packages,DET0330,Detection Strategy for T1546.016 - Event Triggered Execution via Installer Packages,9,3,2,Windows,Partial
 Persistence,T1546.017,Udev Rules,DET0375,Detection Strategy for T1546.017 - Udev Rules (Linux),3,1,1,,Full
 Persistence,T1546.018,Python Startup Hooks,DET0258,Linux Python Startup Hook Persistence via .pth and Customize Files (T1546.018),2,1,1,,Full
-Persistence,T1547,Boot or Logon Autostart Execution,DET0274,Boot or Logon Autostart Execution Detection Strategy,67,3,3,,Full
-Persistence,T1547.001,Registry Run Keys / Startup Folder,DET0365,Detect Registry and Startup Folder Persistence (Windows),89,1,1,,Full
+Persistence,T1547,Boot or Logon Autostart Execution,DET0274,Boot or Logon Autostart Execution Detection Strategy,68,3,3,,Full
+Persistence,T1547.001,Registry Run Keys / Startup Folder,DET0365,Detect Registry and Startup Folder Persistence (Windows),90,1,1,,Full
 Persistence,T1547.002,Authentication Package,DET0207,Detect LSA Authentication Package Persistence via Registry and LSASS DLL Load,12,1,1,,Full
 Persistence,T1547.003,Time Providers,DET0122,Detect Abuse of Windows Time Providers for Persistence,3,1,1,,Full
 Persistence,T1547.004,Winlogon Helper DLL,DET0404,Detect Winlogon Helper DLL Abuse via Registry and Process Artifacts on Windows,10,1,1,,Full
@@ -351,7 +351,7 @@ Privilege Escalation,T1543.002,Systemd Service,DET0253,Detection of Systemd Serv
 Privilege Escalation,T1543.003,Windows Service,DET0552,Detection of Windows Service Creation or Modification,85,1,1,,Full
 Privilege Escalation,T1543.004,Launch Daemon,DET0401,Detection Strategy for Launch Daemon Creation or Modification (macOS),11,1,1,,Full
 Privilege Escalation,T1543.005,Container Service,DET0473,Detect persistent or elevated container services via container runtime or cluster manipulation,2,1,1,,Full
-Privilege Escalation,T1546,Event Triggered Execution,DET0010,Behavioral Detection of Event Triggered Execution Across Platforms,90,6,5,Office Suite,Partial
+Privilege Escalation,T1546,Event Triggered Execution,DET0010,Behavioral Detection of Event Triggered Execution Across Platforms,92,6,5,Office Suite,Partial
 Privilege Escalation,T1546.001,Change Default File Association,DET0061,Detect Default File Association Hijack via Registry & Execution Correlation on Windows,7,1,1,,Full
 Privilege Escalation,T1546.002,Screensaver,DET0154,Detect Screensaver-Based Persistence via Registry and Execution Chains,8,1,1,,Full
 Privilege Escalation,T1546.003,Windows Management Instrumentation Event Subscription,DET0086,Detect WMI Event Subscription for Persistence via WmiPrvSE Process and MOF Compilation,21,1,1,,Full
@@ -370,8 +370,8 @@ Privilege Escalation,T1546.015,Component Object Model Hijacking,DET0481,Windows 
 Privilege Escalation,T1546.016,Installer Packages,DET0330,Detection Strategy for T1546.016 - Event Triggered Execution via Installer Packages,9,3,2,Windows,Partial
 Privilege Escalation,T1546.017,Udev Rules,DET0375,Detection Strategy for T1546.017 - Udev Rules (Linux),3,1,1,,Full
 Privilege Escalation,T1546.018,Python Startup Hooks,DET0258,Linux Python Startup Hook Persistence via .pth and Customize Files (T1546.018),2,1,1,,Full
-Privilege Escalation,T1547,Boot or Logon Autostart Execution,DET0274,Boot or Logon Autostart Execution Detection Strategy,67,3,3,,Full
-Privilege Escalation,T1547.001,Registry Run Keys / Startup Folder,DET0365,Detect Registry and Startup Folder Persistence (Windows),89,1,1,,Full
+Privilege Escalation,T1547,Boot or Logon Autostart Execution,DET0274,Boot or Logon Autostart Execution Detection Strategy,68,3,3,,Full
+Privilege Escalation,T1547.001,Registry Run Keys / Startup Folder,DET0365,Detect Registry and Startup Folder Persistence (Windows),90,1,1,,Full
 Privilege Escalation,T1547.002,Authentication Package,DET0207,Detect LSA Authentication Package Persistence via Registry and LSASS DLL Load,12,1,1,,Full
 Privilege Escalation,T1547.003,Time Providers,DET0122,Detect Abuse of Windows Time Providers for Persistence,3,1,1,,Full
 Privilege Escalation,T1547.004,Winlogon Helper DLL,DET0404,Detect Winlogon Helper DLL Abuse via Registry and Process Artifacts on Windows,10,1,1,,Full
@@ -544,7 +544,7 @@ Stealth,T1684.002,Email Spoofing,DET0431,Detection Strategy for Email Spoofing,0
 Stealth,T1696,Anti-Automation Evasion,DET0939,Detection of Anti-Automation Evasion,0,1,0,SaaS,No rule
 Stealth,T1696.001,Automate CAPTCHA Completion,DET0937,Detection of Automated CAPTCHA,0,1,0,SaaS,No rule
 Stealth,T1696.002,Avoid CAPTCHA,DET0938,Detection of Avoid CAPTCHA,0,1,0,SaaS,No rule
-Defense Impairment,T1112,Modify Registry,DET0280,Behavior-Based Registry Modification Detection on Windows,248,1,1,,Full
+Defense Impairment,T1112,Modify Registry,DET0280,Behavior-Based Registry Modification Detection on Windows,249,1,1,,Full
 Defense Impairment,T1207,Rogue Domain Controller,DET0276,Detection Strategy for Rogue Domain Controller (DCShadow) Registration and Replication Abuse,8,1,1,,Full
 Defense Impairment,T1222,File and Directory Permissions Modification,DET0299,Multi-Platform File and Directory Permissions Modification Detection Strategy,34,4,3,ESXi,Partial
 Defense Impairment,T1222.001,Windows Permissions,DET0418,Windows DACL Manipulation Behavioral Chain Detection Strategy,40,1,1,,Full
